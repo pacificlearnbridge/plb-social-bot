@@ -1,0 +1,15 @@
+{
+  "name": "plb-social-bot",
+  "private": true,
+  "description": "Automatischer Instagram/Facebook-Bot für Pacific Learn Bridge",
+  "scripts": {
+    "erstellen": "node src/generate.js",
+    "posten": "node src/publish.js",
+    "vorschau": "node src/generate.js --vorschau"
+  },
+  "engines": { "node": ">=20" },
+  "dependencies": {
+    "@anthropic-ai/sdk": "latest",
+    "playwright": "latest"
+  }
+}

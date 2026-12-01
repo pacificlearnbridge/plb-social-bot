@@ -1,0 +1,44 @@
+name: Posts erstellen
+# Erstellt jeden Abend die Posts für den nächsten Tag (Texte mit Claude, Bilder/Reels aus den Vorlagen).
+on:
+  schedule:
+    - cron: "0 17 * * *"   # 17:00 UTC = 18:00 (Winter) / 19:00 (Sommer) in Wien
+  workflow_dispatch:
+    inputs:
+      datum:
+        description: "Datum JJJJ-MM-TT (leer = morgen)"
+        required: false
+      format:
+        description: "Nur ein Format testen (reel, karussell, destination, tipp, fakt, angebot, campus), leer = Wochenplan"
+        required: false
+permissions:
+  contents: write
+  issues: write
+concurrency: { group: bot, cancel-in-progress: false }
+jobs:
+  erstellen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - name: Werkzeuge installieren
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-noto-color-emoji
+          npm install --no-audit --no-fund
+          npx playwright install --with-deps chromium
+      - name: Posts erstellen
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          ARGS=""
+          [ -n "${{ inputs.datum }}" ] && ARGS="$ARGS --datum ${{ inputs.datum }}"
+          [ -n "${{ inputs.format }}" ] && ARGS="$ARGS --format ${{ inputs.format }}"
+          node src/generate.js $ARGS
+      - name: Speichern
+        run: |
+          git config user.name "plb-bot" && git config user.email "bot@users.noreply.github.com"
+          git add queue photos/katalog.json && git commit -m "Posts erstellt" || echo "nichts Neues"
+          git pull --rebase && git push

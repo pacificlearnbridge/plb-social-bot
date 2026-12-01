@@ -1,0 +1,4 @@
+node_modules/
+vorschau/
+*.tmp.html
+.env
