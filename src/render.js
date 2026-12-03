@@ -38,24 +38,47 @@ class Renderer {
     return files;
   }
 
-  // Reel: szenen = [{foto, titel, kicker, logo}] -> MP4 mit langsamem Zoom, 3 s pro Szene
-  async reel(szenen, out, { sek = 3, fps = 30 } = {}) {
+  // Reel: szenen = [{foto, titel, kicker, logo}] -> MP4 mit langsamem Zoom, weichen Übergängen und Musik
+  // Querformat-Fotos werden nicht hart beschnitten: das ganze Foto steht in der Mitte, dahinter eine
+  // unscharfe, abgedunkelte Vergrößerung (so bleiben Gesichter und Gruppen vollständig im Bild).
+  async reel(szenen, out, { sek = 3, fps = 30, uebergang = 0.4, musik } = {}) {
     const dir = path.dirname(out), base = path.basename(out, '.mp4'), parts = [];
     for (const [i, s] of szenen.entries()) {
       const layer = await this.shot(templates.reel_text({ ...s, oben: true }, null, logo), path.join(dir, `${base}-t${i}.png`), { w: 1080, h: 1920, transparent: true });
       const clip = path.join(dir, `${base}-c${i}.mp4`);
-      const z = i % 2 ? `'1.12-0.0012*on'` : `'1+0.0012*on'`;
-      execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-loop', '1', '-i', path.resolve(ROOT, s.foto), '-i', layer, '-filter_complex',
-        `[0:v]scale=2160:3840:force_original_aspect_ratio=increase,crop=2160:3840,zoompan=z=${z}:x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=${sek * fps}:s=1080x1920:fps=${fps}[bg];[bg][1:v]overlay=0:0,format=yuv420p`,
-        '-t', String(sek), '-r', String(fps), '-c:v', 'libx264', '-preset', 'medium', '-crf', '20', clip]);
+      const foto = path.resolve(ROOT, s.foto);
+      const [w, h] = execFileSync('ffprobe', ['-v', 'error', '-select_streams', 'v:0', '-show_entries', 'stream=width,height', '-of', 'csv=p=0', foto]).toString().trim().split(',').map(Number);
+      const hoch = w / h <= 0.8;
+      const bg = hoch
+        ? `[0:v]scale=2160:3840:force_original_aspect_ratio=increase,crop=2160:3840[still]`
+        : `[0:v]split[a][b];[a]scale=2160:3840:force_original_aspect_ratio=increase,crop=2160:3840,boxblur=40:2,eq=brightness=-0.12:saturation=1.1[blur];` +
+          `[b]scale=2160:-2[fg];[blur][fg]overlay=0:(H-h)/2+260[still]`;
+      const z = i % 2 ? `'1.10-0.0010*on'` : `'1+0.0010*on'`;
+      const d = sek + uebergang;
+      execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-loop', '1', '-i', foto, '-i', layer, '-filter_complex',
+        `${bg};[still]zoompan=z=${z}:x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=${Math.ceil(d * fps)}:s=1080x1920:fps=${fps}[v];[v][1:v]overlay=0:0,format=yuv420p`,
+        '-t', String(d), '-r', String(fps), '-c:v', 'libx264', '-preset', 'medium', '-crf', '20', clip]);
       parts.push(clip); fs.unlinkSync(layer);
     }
-    const list = path.join(dir, `${base}-list.txt`);
-    fs.writeFileSync(list, parts.map(f => `file '${path.resolve(f)}'`).join('\n'));
-    // Instagram verlangt eine Tonspur nicht, aber manche Player schon: stille AAC-Spur anhängen
-    execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'concat', '-safe', '0', '-i', list, '-f', 'lavfi', '-i', 'anullsrc=r=44100:cl=stereo',
-      '-shortest', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '128k', '-movflags', '+faststart', out]);
-    for (const f of [...parts, list]) fs.unlinkSync(f);
+    // Szenen mit kurzer Überblendung verbinden
+    const inputs = parts.flatMap(f => ['-i', f]);
+    let chain = '', prev = '[0:v]';
+    for (let i = 1; i < parts.length; i++) {
+      const lbl = i === parts.length - 1 ? '[vout]' : `[x${i}]`;
+      chain += `${prev}[${i}:v]xfade=transition=fade:duration=${uebergang}:offset=${(i * sek).toFixed(2)}${lbl};`;
+      prev = lbl;
+    }
+    if (parts.length === 1) chain = '[0:v]null[vout];';
+    const gesamt = parts.length * sek + uebergang;
+    const audio = musik && fs.existsSync(path.resolve(ROOT, musik))
+      ? ['-i', path.resolve(ROOT, musik)]
+      : ['-f', 'lavfi', '-i', 'anullsrc=r=44100:cl=stereo'];
+    const ai = parts.length;
+    execFileSync('ffmpeg', ['-y', '-loglevel', 'error', ...inputs, ...audio, '-filter_complex',
+      `${chain}[${ai}:a]atrim=0:${gesamt},afade=t=out:st=${(gesamt - 1.2).toFixed(2)}:d=1.2,asetpts=PTS-STARTPTS[aout]`,
+      '-map', '[vout]', '-map', '[aout]', '-t', String(gesamt), '-c:v', 'libx264', '-preset', 'medium', '-crf', '20', '-pix_fmt', 'yuv420p',
+      '-c:a', 'aac', '-b:a', '160k', '-movflags', '+faststart', out]);
+    for (const f of parts) fs.unlinkSync(f);
     const cover = out.replace(/\.mp4$/, '-cover.jpg');
     execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-ss', '1.5', '-i', out, '-frames:v', '1', '-q:v', '2', cover]);
     return { video: out, cover };

@@ -43,8 +43,9 @@ async function main() {
       let medien, fotos;
       if (format === 'reel') {
         const szenen = d.szenen.map((s, k) => ({ foto: foto(s.foto_id), titel: s.titel, kicker: s.kicker, logo: k === d.szenen.length - 1 }));
-        const { video, cover } = await r.reel(szenen, base + '.mp4');
-        medien = { typ: 'reel', video: rel(video), cover: rel(cover) };
+        const musik = waehleMusik(verlauf.posts.filter(p => p.format === 'reel').length);
+        const { video, cover } = await r.reel(szenen, base + '.mp4', { musik });
+        medien = { typ: 'reel', video: rel(video), cover: rel(cover), musik };
         fotos = d.szenen.map(s => s.foto_id);
       } else if (format === 'karussell') {
         const n = d.punkte.length + 2;
@@ -76,5 +77,12 @@ async function main() {
 }
 
 const rel = f => path.relative(ROOT, f);
+
+// Lizenzfreie Musik aus assets/musik/ (selbst erzeugt, siehe tools/musik_erzeugen.py), reihum
+function waehleMusik(n) {
+  const dir = path.join(ROOT, 'assets/musik');
+  const tracks = fs.existsSync(dir) ? fs.readdirSync(dir).filter(f => /\.(m4a|mp3|wav)$/i.test(f)).sort() : [];
+  return tracks.length ? `assets/musik/${tracks[n % tracks.length]}` : undefined;
+}
 
 main().catch(e => { console.error(e); process.exit(1); });

@@ -30,7 +30,14 @@ Strenge Regeln:
 - Fotos mit eigenes_foto=true sind echte Fotos von Bahar: bevorzuge sie, wenn sie passen.
 - Wähle Fotos nur aus dem Fotokatalog (über die id) und nur passend zur Beschreibung. Nimm keine Fotos aus der Liste "kürzlich benutzt".
 - Für Vollbild-Formate (Reel, Destination, Karussell-Titel, Angebot) bevorzuge Fotos mit hd=true.
-- Halte dich genau an die Längenangaben, die Texte stehen auf Grafiken.`;
+- Halte dich genau an die Längenangaben, die Texte stehen auf Grafiken.
+Fotoauswahl (sehr wichtig für die Wirkung):
+- Jedes Foto muss genau das zeigen, was der Text auf derselben Grafik oder Szene sagt. "Strand" braucht ein Strandfoto,
+  "Unterricht" ein Unterrichtsfoto, "Pool" ein Poolfoto. Wenn kein passendes Foto da ist, formuliere den Text um, damit er zum Foto passt.
+- Menschen auf dem Foto sollen zur Zielgruppe passen. Es gibt kaum Fotos von Familien mit Kindern: zeige für Familien lieber
+  Orte (Strand, Pool, Zimmer, Mensa, Campus) als Gruppen junger Erwachsener.
+- Für Reels und Vollbild-Formate nur Fotos mit hd=true. Nimm im Reel kein Foto zweimal und wechsle die Motive (Insel, Unterricht, Campus, Menschen).
+- Die erste Reel-Szene braucht das stärkste, farbigste Foto (z. B. Luftbild, Strand, Pool), weil sie über das Weiterscrollen entscheidet.`;
 
 const s = (description) => ({ type: 'string', description });
 const obj = (properties) => ({ type: 'object', properties, required: Object.keys(properties), additionalProperties: false });
@@ -40,7 +47,7 @@ const BASIS = { thema: s('Thema in wenigen Worten (zur Vermeidung von Wiederholu
 const FORMATE = {
   reel: {
     info: 'Reel (Kurzvideo, 4 bis 5 Szenen à 3 Sekunden, Text groß im Bild). Erste Szene ist ein starker Hook (z. B. "POV: ...", "Niemand sagt dir, dass ...", "So sieht ein Tag ... aus"). Letzte Szene ist ein Aufruf.',
-    schema: obj({ ...BASIS, szenen: arr(obj({ kicker: s('optional, max. 3 Wörter, sonst leer'), titel: s('max. 45 Zeichen'), foto_id: s('id aus dem Fotokatalog') }), '4 bis 5 Szenen') }),
+    schema: obj({ ...BASIS, szenen: arr(obj({ kicker: s('optional, max. 3 Wörter, sonst leer'), titel: s('max. 45 Zeichen'), foto_id: s('id aus dem Fotokatalog, hd=true, zeigt genau das, was der Titel sagt') }), '4 bis 5 Szenen') }),
   },
   karussell: {
     info: 'Karussell mit Titelfolie (Hook), 4 bis 5 Inhaltsfolien (nummerierte Punkte, z. B. "5 Gründe ...", "4 Fehler ...", "Checkliste ...") und Schlussfolie mit Aufruf. Inhalte sollen nützlich sein, damit sie gespeichert werden.',
@@ -63,7 +70,7 @@ const FORMATE = {
   },
   angebot: {
     info: 'Bildpost Angebot/Aufruf: Leistungen des Sprachaufenthalts und Aufruf zur kostenlosen Beratung (keine Preise).',
-    schema: obj({ ...BASIS, kicker: s('max. 3 Wörter'), titel: s('max. 50 Zeichen'), punkte: arr(s('max. 24 Zeichen'), 'genau 6 Leistungen'), cta: s('max. 24 Zeichen'), foto_id: s('id, gern Menschen') }),
+    schema: obj({ ...BASIS, kicker: s('max. 3 Wörter'), titel: s('max. 50 Zeichen'), punkte: arr(s('max. 24 Zeichen'), 'genau 6 Leistungen'), cta: s('max. 24 Zeichen'), foto_id: s('id, passend zur Zielgruppe (für Familien lieber Ort/Campus als junge Gruppen)') }),
   },
   campus: {
     info: 'Bildpost Campusleben: Wohnen, Essen, Freizeit am Campus; spricht auch Familien an.',

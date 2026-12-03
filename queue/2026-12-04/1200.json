@@ -8,7 +8,8 @@
   "medien": {
     "typ": "reel",
     "video": "queue/2026-12-04/1200.mp4",
-    "cover": "queue/2026-12-04/1200-cover.jpg"
+    "cover": "queue/2026-12-04/1200-cover.jpg",
+    "musik": "assets/musik/sonnig.m4a"
   },
   "fotos": [
     "boracay-luftbild",

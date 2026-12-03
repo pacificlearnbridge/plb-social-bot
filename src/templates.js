@@ -12,6 +12,7 @@ body{font-family:'Plus Jakarta Sans',sans-serif;color:var(--ink);position:relati
 .photo{position:absolute;background-size:cover;background-position:center}
 .brand{display:flex;align-items:center;gap:16px;font-weight:600;font-size:26px;letter-spacing:.01em}
 .brand svg{height:44px;width:auto}
+.photo~.top .brand,.photo~.shade~.top .brand{text-shadow:0 2px 12px rgba(0,0,0,.45);filter:drop-shadow(0 2px 6px rgba(0,0,0,.35))}
 .hand{font-family:'Caveat',cursive;font-weight:600}
 .pill{display:inline-block;padding:12px 26px;border-radius:999px;font-weight:600;font-size:26px}
 </style>`;
@@ -72,7 +73,7 @@ const templates = {
 
   // 4) Angebot / Aufruf: Hochformat-Foto, Karte mit Leistungen
   angebot: (d, img, logo) => `${BASE}<style>
-    .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.25),rgba(0,0,0,0) 25%)}
+    .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(6,40,38,.55),rgba(6,40,38,0) 30%)}
     .top{position:absolute;top:56px;left:64px;color:#fff}
     .card{position:absolute;left:48px;right:48px;bottom:48px;background:#fff;border-radius:32px;padding:40px 52px 36px;box-shadow:0 30px 80px rgba(0,0,0,.25)}
     .kicker{font-size:46px;color:var(--teal)}
