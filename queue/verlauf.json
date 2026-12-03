@@ -1,1 +1,26 @@
-{ "posts": [] }
+{
+  "posts": [
+    {
+      "datum": "2026-12-04",
+      "slot": "12:00",
+      "format": "reel",
+      "thema": "Gap Year nach der Matura jetzt im Winter planen",
+      "fotos": [
+        "boracay-luftbild",
+        "cebu-cg-banilad-gruppe2",
+        "cebu-cg-sparta-pool",
+        "cebu-cg-sparta-selfie",
+        "cebu-cg-sparta-schild"
+      ]
+    },
+    {
+      "datum": "2026-12-04",
+      "slot": "18:00",
+      "format": "angebot",
+      "thema": "Familien-Sprachreise in den Sommerferien schon im Advent planen",
+      "fotos": [
+        "cebu-cg-sparta-pool-gruppe"
+      ]
+    }
+  ]
+}
