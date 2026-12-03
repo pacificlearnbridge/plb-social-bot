@@ -13,7 +13,7 @@ const KAMERA = {
 const POS = {
   vollbild: { hook: 640, gross: 1060, zeile: 'unten', label: 'oben', zeit: 'oben', notiz: 1240, falsch: 560, richtig: 740 },
   breit: { hook: 300, gross: 330, zeile: 560, label: 'oben', zeit: 'oben', notiz: 600 },
-  rahmen: { hook: 640, gross: 1180, zeile: 1420, label: 'oben', zeit: 'oben', notiz: 1300 },
+  rahmen: { hook: 640, gross: 1300, zeile: 1310, label: 'oben', zeit: 'oben', notiz: 1300 },
   unscharf: { hook: 640, gross: 640, falsch: 560, richtig: 740, zeile: 1120, label: 'oben', zeit: 'oben', notiz: 1300 },
   ende: { abschluss: 720, label: 1080, zeile: 1000, gross: 720 },
 };

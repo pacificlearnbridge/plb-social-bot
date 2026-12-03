@@ -126,7 +126,12 @@ async function rendereReel(renderer, plan, out) {
   // Ton: Musik im Tempo des Schnitts + Sounddesign, dann Lautheit auf -14 LUFS (Instagram-Referenz)
   const tonPlan = path.join(tmp, 'ton.json'), tonWav = path.join(tmp, 'ton.wav');
   fs.writeFileSync(tonPlan, JSON.stringify({ bpm: plan.bpm, dauer: za.dauer, stimmung: plan.stimmung || 'warm', drop: za.drop, sfx: za.sfx, seed: plan.seed || 7 }));
-  execFileSync('python3', [path.join(ROOT, 'tools/ton.py'), '--plan', tonPlan, '--out', tonWav]);
+  if (plan.musik?.datei) {
+    // Lizenzierte Musik (z. B. aus medien/musik mit Lizenznachweis): ab plan.musik.start, Schnitte liegen auf den
+    // per tools/beat.py erkannten Beats (bpm/erster_beat kommen aus der Analyse).
+    execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-ss', String(plan.musik.start || 0), '-t', String(za.dauer), '-i', path.resolve(ROOT, plan.musik.datei),
+      '-af', `afade=t=out:st=${Math.max(0, za.dauer - 0.6)}:d=0.6`, '-ar', '48000', '-ac', '2', tonWav]);
+  } else execFileSync('python3', [path.join(ROOT, 'tools/ton.py'), '--plan', tonPlan, '--out', tonWav]);
   execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-i', stumm, '-i', tonWav, '-filter_complex', '[1:a]loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000[a]',
     '-map', '0:v', '-map', '[a]', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k', '-shortest', '-movflags', '+faststart', out]);
 

@@ -126,6 +126,15 @@ const SCHEMA = obj({
   begruendung: s('2 bis 4 Sätze zur Bewertung'),
 });
 
+// Referenz-Reels (strategie/referenzen.json) als Maßstab für die Creative Review
+function referenzen() {
+  try {
+    const r = JSON.parse(fs.readFileSync(path.join(ROOT, 'strategie/referenzen.json'), 'utf8')).referenzen;
+    return r.filter(x => x.hook || x.struktur || x.rhythmus).slice(0, 12)
+      .map(x => `- ${x.kategorie} (${x.konto || x.plattform}, ${x.datum}${x.kennzahlen ? ', ' + x.kennzahlen : ''}): ${[x.hook && 'Hook: ' + x.hook, x.rhythmus && 'Rhythmus: ' + x.rhythmus, x.struktur && 'Struktur: ' + x.struktur].filter(Boolean).join('; ')}`).join('\n');
+  } catch { return '(keine Referenzen gefunden)'; }
+}
+
 // ---------- Stufe 2: visuelle Prüfung + Gesamtergebnis ----------
 async function pruefe(renderer, { brief, post, inhalt, ergebnis, katalog, qcDir }) {
   const tech = technisch(post, ergebnis, katalog);
@@ -150,6 +159,11 @@ den Frames derselben Szene (Kamerafahrt, Text-Animation) und auf Übergänge mit
   content.push({ type: 'text', text: `Caption:\n${post.caption}\n\nBrief (nur Kontext): ${JSON.stringify(brief)}
 Technische Prüfung (Code): Blocker ${JSON.stringify(tech.blocker)}, Hinweise ${JSON.stringify(tech.hinweise)}
 Verwendete Fotos laut Katalog: ${JSON.stringify(katalog.filter(k => post.fotos.includes(k.id)))}
+
+${ergebnis.medien.typ === 'reel' ? `Vergleiche mit diesen dokumentierten Referenzen erfolgreicher Reels (Kennzahlen laut Quelle, nicht selbst angesehen):
+${referenzen()}
+Frage dich: Würde dieses Reel neben ihnen im Feed bestehen (Hook im ersten Frame, Bewegung, Tempo, Wiedererkennung, Teilbarkeit)?
+Ein Reel aus Standbildern mit Zoom gilt als Diashow und bekommt bei professionalitaet und originalitaet höchstens die Hälfte.` : ''}
 
 Bewerte streng wie eine Creative Directorin einer guten Agentur, nur nach dem, was du siehst und was gemessen wurde.
 90 Punkte heißt: würde so von einer professionellen Agentur veröffentlicht. Typische Abzüge: Text schlecht lesbar,

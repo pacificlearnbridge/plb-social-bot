@@ -8,7 +8,7 @@ const SAEULEN = { lifestyle: 0.40, trend: 0.25, bildung: 0.20, vertrauen: 0.10, 
 const VORLAGEN = {
   bild: ['titelbild', 'rahmen', 'statement'],
   karussell: ['lektion-karussell', 'geschichte-karussell'],
-  reel: ['tagebuch', 'kino', 'lektion', 'pov', 'trend'],
+  reel: ['tagebuch', 'kino', 'lektion', 'pov', 'humor', 'geschichte', 'trend'],
 };
 
 function mixStand(historie) {

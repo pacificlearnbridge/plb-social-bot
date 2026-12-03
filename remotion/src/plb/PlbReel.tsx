@@ -3,7 +3,7 @@
 // Motion-Typo und Korn. Gestaltung (Schriften, Farben, Safe Zones) kommt als CSS aus src/design/reel-stil.js,
 // damit Feed, Reels und Qualitätskontrolle dasselbe Designsystem nutzen.
 import React from 'react';
-import {AbsoluteFill, Img, OffthreadVideo, staticFile, useCurrentFrame} from 'remotion';
+import {AbsoluteFill, Img, OffthreadVideo, Sequence, staticFile, useCurrentFrame} from 'remotion';
 import type {PlbReelProps, Szene, Text} from './typen';
 
 const W = 1080;
@@ -24,23 +24,30 @@ const pfad = (p?: string) => (p ? staticFile(p) : undefined);
 
 // "Ich war *nie* allein" -> Wörter, *…* kursiv
 const woerter = (s: string) => {
-  const out: {w: string; em: boolean}[] = [];
-  let em = false;
+  const out: {w: string; em: boolean; nach?: string}[] = [];
+  let em = false, offen = false; // offen: vorheriger Teil endete ohne Leerzeichen
   for (const teil of s.split(/(\*)/)) {
     if (teil === '*') { em = !em; continue; }
-    for (const w of teil.split(' ').filter(Boolean)) out.push({w, em});
+    if (!teil) continue;
+    const tokens = teil.split(' ');
+    // Satzzeichen direkt nach einer Betonung ("*Gähnen*?") hängt am Wort, ohne Leerzeichen
+    if (offen && out.length && tokens[0]) { out[out.length - 1].nach = (out[out.length - 1].nach ?? '') + tokens.shift(); }
+    for (const w of tokens.filter(Boolean)) out.push({w, em});
+    offen = !teil.endsWith(' ');
   }
   return out;
 };
 
-const Medium = ({sz, lokal, fps, klasse}: {sz: Szene; lokal: number; fps: number; klasse?: string}) => {
+const Medium = ({sz, lokal, fps, klasse, ab}: {sz: Szene; lokal: number; fps: number; klasse?: string; ab: number}) => {
   const m = sz.medium;
   if (!m?.src) return null;
   const pos = `${(m.fokus?.[0] ?? 0.5) * 100}% ${(m.fokus?.[1] ?? 0.5) * 100}%`;
   const style: React.CSSProperties = {width: '100%', height: '100%', objectFit: 'cover', objectPosition: pos};
   if (m.typ === 'video') {
     // Clip läuft echt mit: Startpunkt im Quellclip + Tempo (Zeitlupe/Zeitraffer). Kein Ton aus dem Clip.
+    // Eigene Zeitachse je Szene: der Clip startet, wenn die Szene (inkl. Übergang) beginnt
     return (
+      <Sequence from={ab} layout="none">
       <OffthreadVideo
         className={klasse}
         data-qc="foto"
@@ -51,6 +58,7 @@ const Medium = ({sz, lokal, fps, klasse}: {sz: Szene; lokal: number; fps: number
         style={style}
         pauseWhenBuffering
       />
+      </Sequence>
     );
   }
   return <Img className={klasse} data-qc="foto" src={pfad(m.src)!} style={style} />;
@@ -85,7 +93,7 @@ const TextEl = ({t, lokal, dauer}: {t: Text; lokal: number; dauer: number}) => {
     <div className={cls} data-qc="text" style={style}>
       {woerter(t.text).map((x, i) => {
         const kk = (k - i * (t.takt ?? 0.07)) / 0.32, e = expoOut(kk);
-        const inhalt = x.em ? <em>{x.w}</em> : x.w;
+        const inhalt = <>{x.em ? <em>{x.w}</em> : x.w}{x.nach}</>;
         return (
           <React.Fragment key={i}>
             <span className="w" style={{opacity: clamp(kk * 2.2), transform: `translateY(${(1 - e) * 42}px) scale(${lerp(0.96, 1, e)})`, filter: `blur(${(1 - e) * 6}px)`}}>{inhalt}</span>{' '}
@@ -129,8 +137,9 @@ export const PlbReel = (p: PlbReelProps) => {
 
     const kam: React.CSSProperties = {transform: `translate(${x + wx}px, ${y + wy}px) scale(${s}) rotate(${wr}deg)`};
     const dar = sz.darstellung ?? 'vollbild';
-    const bild = <Medium sz={sz} lokal={lokal} fps={fps} klasse="grade" />;
-    const hinter = <Medium sz={sz} lokal={lokal} fps={fps} />;
+    const ab = Math.max(0, Math.round((sz.start - finFenster) * fps));
+    const bild = <Medium sz={sz} lokal={lokal} fps={fps} klasse="grade" ab={ab} />;
+    const hinter = <Medium sz={sz} lokal={lokal} fps={fps} ab={ab} />;
     let inhalt: React.ReactNode;
     if (dar === 'rahmen') inhalt = <><div className="hinter">{hinter}</div><div className="kamera" style={kam}><div className="karte" style={{transform: `rotate(${sz.drehung ?? -1.2}deg)`}}>{bild}</div></div></>;
     else if (dar === 'breit') inhalt = <><div className="hinter">{hinter}</div><div className="kamera" style={kam}><div className="band">{bild}</div></div></>;

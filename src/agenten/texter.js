@@ -21,7 +21,9 @@ const SCHEMAS = {
     szenen: arr(obj({
       beats: n('Dauer in Beats: 1 (sehr kurz), 2, 3, 4 oder bis 6 bei Lektionen'),
       darstellung: en(['vollbild', 'breit', 'rahmen', 'unscharf', 'ende'], 'vollbild nur bei Fotos/Videos mit mindestens 1100 px Höhe; breit = Querformat-Foto als Kinoband, Text darüber (gut für Hooks); rahmen = Foto als Karte; unscharf = Hintergrund für Text; ende = Abschlusskarte (letzte Szene)'),
-      foto_id: s('Foto-ID, leer bei ende'), ...FOKUS,
+      foto_id: s('Foto- oder Clip-ID, leer bei ende. Echte Clips (typ video) zuerst, Fotos nur ergänzend'), ...FOKUS,
+      von_s: n('nur Clips: Startpunkt im Clip in Sekunden (0 = Anfang); Clip muss ab dort lang genug für die Szene sein'),
+      tempo: n('nur Clips: 1 = normal, 0.5 bis 0.8 = Zeitlupe für ruhige Momente (Drohne, Wasser), sonst 1'),
       kamera: en(['push-in', 'pull-out', 'pan-links', 'pan-rechts', 'drift'], 'Kamerabewegung'),
       rein: en(['schnitt', 'whip', 'zoom', 'blitz'], 'Übergang in diese Szene (blitz höchstens einmal)'),
       texte: arr(obj({ art: en(['label', 'zeit', 'hook', 'gross', 'zeile', 'falsch', 'richtig', 'notiz', 'abschluss'], 'Textart'),
@@ -47,10 +49,12 @@ Erstelle jetzt den Inhalt als JSON.`;
 
 const REEL_HINWEISE = {
   tagebuch: 'Ein Tag in Zeitstempeln (Textart zeit), Szenen 2 bis 3 Beats, am Wochenende eine Montage aus 3 bis 4 Szenen à 1 Beat (darstellung rahmen).',
-  kino: 'Wenige, ruhige Szenen à 3 bis 4 Beats, push-in/drift, je ein Satz (gross), keine Zeitstempel.',
+  kino: 'Wenige, ruhige Szenen à 2 bis 4 Beats aus echten Clips (Drohne, Gimbal, Fenster), fast ohne Text: Hook, ein Satz (gross) in der Mitte, Ende. Bewegung im ersten Frame.',
   lektion: 'Hook, dann 3 Lektionen à 6 Beats (darstellung unscharf): label "01 / 03", falsch (ab 0), richtig (ab 2), zeile mit Erklärung (ab 3.5).',
   pov: 'Hook beginnt mit "POV:", danach 4 bis 6 schnelle Szenen à 2 Beats mit je einer kurzen Zeile.',
-  trend: 'Struktur des Trends aus dem Brief übernehmen, aber mit eigenem Material und eigener Sprache.',
+  trend: 'Struktur des Trends aus dem Brief übernehmen, aber mit eigenem Material und eigener Sprache. Nummerierte Stufen als Textart zeit ("Stage 1").',
+  geschichte: 'Emotionale Geschichte in Du-Form (nie als erfundenes Zitat eines echten Schülers): Anfang (Unsicherheit), Wendepunkt, Ende (Ankommen). Echte Menschen-Fotos als rahmen, Clips dazwischen, 3 bis 4 Beats pro Szene, ruhige Musik.',
+  humor: 'Erwartung vs. Realität: Erwartung auf unscharf mit durchgestrichenem Text (falsch), auf dem Drop (rein blitz) echte Clips im Takt à 2 Beats mit kurzen Zeilen. Ende mit Aufforderung zum Teilen.',
 };
 
 module.exports = { schreibe, SCHEMAS };

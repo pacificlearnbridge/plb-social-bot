@@ -1,0 +1,800 @@
+{
+ "_hinweis": "Fünf Test-Reels aus echtem Material (Schulclips CIA/Coco, Pexels-Stock). Stock-Material zeigt nie angebliche Schüler*innen.",
+ "posts": [
+  {
+   "brief": {
+    "slot": "R1-kino",
+    "saeule": "lifestyle",
+    "format": "reel",
+    "vorlage": "kino",
+    "idee": "Cinematic Travel: vom Flugzeugfenster auf den Campus-Pool, fast ohne Text."
+   },
+   "inhalt": {
+    "bpm": 96,
+    "stimmung": "warm",
+    "szenen": [
+     {
+      "beats": 4,
+      "darstellung": "vollbild",
+      "foto_id": "stock-3740041",
+      "fokus_x": 0.55,
+      "kamera": "push-in",
+      "rein": "schnitt",
+      "texte": [
+       {
+        "art": "hook",
+        "text": "Ein langer Flug. *Dann das.*",
+        "ab_beats": 0
+       }
+      ]
+     },
+     {
+      "beats": 4,
+      "darstellung": "vollbild",
+      "foto_id": "cia-drone-pool-reveal",
+      "fokus_x": 0.42,
+      "kamera": "push-in",
+      "rein": "blitz",
+      "texte": []
+     },
+     {
+      "beats": 2,
+      "darstellung": "vollbild",
+      "foto_id": "stock-36658257",
+      "fokus_x": 0.5,
+      "kamera": "drift",
+      "rein": "whip",
+      "texte": []
+     },
+     {
+      "beats": 3,
+      "darstellung": "vollbild",
+      "foto_id": "cia-pool-glide",
+      "fokus_x": 0.35,
+      "kamera": "drift",
+      "rein": "schnitt",
+      "texte": [
+       {
+        "art": "label",
+        "text": "Cebu",
+        "ab_beats": 0.5
+       }
+      ]
+     },
+     {
+      "beats": 2,
+      "darstellung": "vollbild",
+      "foto_id": "stock-19128114",
+      "fokus_x": 0.55,
+      "kamera": "drift",
+      "rein": "schnitt",
+      "tempo": 0.8,
+      "texte": []
+     },
+     {
+      "beats": 2,
+      "darstellung": "vollbild",
+      "foto_id": "cia-drone-pool-topdown",
+      "fokus_x": 0.5,
+      "kamera": "push-in",
+      "rein": "zoom",
+      "texte": []
+     },
+     {
+      "beats": 4,
+      "darstellung": "vollbild",
+      "foto_id": "stock-36758176",
+      "fokus_x": 0.5,
+      "kamera": "drift",
+      "rein": "schnitt",
+      "texte": [
+       {
+        "art": "gross",
+        "text": "Vormittags Englisch. *Danach das hier.*",
+        "ab_beats": 0.5
+       }
+      ]
+     },
+     {
+      "beats": 3,
+      "darstellung": "vollbild",
+      "foto_id": "cia-drone-night",
+      "fokus_x": 0.38,
+      "kamera": "push-in",
+      "rein": "schnitt",
+      "texte": []
+     },
+     {
+      "beats": 5,
+      "darstellung": "ende",
+      "foto_id": "",
+      "rein": "schnitt",
+      "texte": [
+       {
+        "art": "abschluss",
+        "text": "Wohin geht *deine* Reise?",
+        "ab_beats": 0
+       },
+       {
+        "art": "label",
+        "text": "Cebu & Boracay · Link in Bio",
+        "ab_beats": 1
+       }
+      ]
+     }
+    ],
+    "hook": "Ein langer Flug. Dann das.",
+    "caption": "Irgendwann hört der Flug auf und das Abenteuer fängt an.\n\nEnglisch lernen auf Cebu: vormittags Unterricht, danach Meer, Inseln und Sonnenuntergänge.\n\nSpeichern, wenn das dein nächstes Jahr wird. Infos: Link in Bio.\n\n#sprachreise #gapyear #philippinen #cebu #englischlernen"
+   }
+  },
+  {
+   "brief": {
+    "slot": "R2-humor",
+    "saeule": "trends",
+    "format": "reel",
+    "vorlage": "pov",
+    "idee": "Relatable: Erwartung vs. Realität Sprachkurs, harter Kontrast auf den Drop."
+   },
+   "inhalt": {
+    "bpm": 110,
+    "stimmung": "energie",
+    "szenen": [
+     {
+      "beats": 4,
+      "darstellung": "unscharf",
+      "foto_id": "cebu-cia-lernsaal",
+      "kamera": "push-in",
+      "rein": "schnitt",
+      "texte": [
+       {
+        "art": "hook",
+        "text": "Sprachkurs: Erwartung vs. *Realität*",
+        "ab_beats": 0
+       }
+      ]
+     },
+     {
+      "beats": 5,
+      "darstellung": "unscharf",
+      "foto_id": "cebu-cia-lernsaal",
+      "kamera": "drift",
+      "rein": "schnitt",
+      "texte": [
+       {
+        "art": "label",
+        "text": "Erwartung",
+        "ab_beats": 0
+       },
+       {
+        "art": "falsch",
+        "text": "Neonlicht. Vokabeltest. Gähnen.",
+        "ab_beats": 0.3
+       }
+      ]
+     },
+     {
+      "beats": 3,
+      "darstellung": "vollbild",
+      "foto_id": "cia-drone-pool-reveal",
+      "fokus_x": 0.42,
+      "kamera": "push-in",
+      "rein": "blitz",
+      "texte": [
+       {
+        "art": "zeit",
+        "text": "Realität",
+        "ab_beats": 0
+       }
+      ]
+     },
+     {
+      "beats": 2,
+      "darstellung": "vollbild",
+      "foto_id": "cia-buffet-food",
+      "fokus_x": 0.4,
+      "kamera": "drift",
+      "rein": "schnitt",
+      "texte": [
+       {
+        "art": "zeile",
+        "text": "Mittagessen: Buffet.",
+        "ab_beats": 0.2
+       }
+      ]
+     },
+     {
+      "beats": 2,
+      "darstellung": "vollbild",
+      "foto_id": "cia-foosball",
+      "fokus_x": 0.5,
+      "kamera": "drift",
+      "rein": "whip",
+      "texte": [
+       {
+        "art": "zeile",
+        "text": "Pause: Kicker.",
+        "ab_beats": 0.2
+       }
+      ]
+     },
+     {
+      "beats": 2,
+      "darstellung": "vollbild",
+      "foto_id": "cia-gym-weights",
+      "fokus_x": 0.45,
+      "kamera": "drift",
+      "rein": "schnitt",
+      "texte": [
+       {
+        "art": "zeile",
+        "text": "Nach dem Unterricht: Gym.",
+        "ab_beats": 0.2
+       }
+      ]
+     },
+     {
+      "beats": 4,
+      "darstellung": "vollbild",
+      "foto_id": "cia-pool-glide",
+      "fokus_x": 0.4,
+      "kamera": "drift",
+      "rein": "schnitt",
+      "texte": [
+       {
+        "art": "gross",
+        "text": "Und das *Gähnen*? Fehlanzeige.",
+        "ab_beats": 0.5
+       }
+      ]
+     },
+     {
+      "beats": 5,
+      "darstellung": "ende",
+      "foto_id": "",
+      "rein": "schnitt",
+      "texte": [
+       {
+        "art": "abschluss",
+        "text": "Schick das deinem *Gap-Year-Buddy.*",
+        "ab_beats": 0
+       },
+       {
+        "art": "label",
+        "text": "Cebu & Boracay · Link in Bio",
+        "ab_beats": 1
+       }
+      ]
+     }
+    ],
+    "hook": "Sprachkurs: Erwartung vs. Realität",
+    "caption": "Wir haben auch mit Neonlicht gerechnet.\n\nStattdessen: Unterricht am Vormittag, Buffet, Kicker, Gym und ein Pool, den man von oben sehen muss.\n\nSchick das der Person, mit der du dein Gap Year planst. Infos: Link in Bio.\n\n#sprachreise #gapyear #cebu #englischlernen"
+   }
+  },
+  {
+   "brief": {
+    "slot": "R3-geschichte",
+    "saeule": "vertrauen",
+    "format": "reel",
+    "vorlage": "geschichte",
+    "idee": "Emotionale Geschichte in Du-Form: Angst vor dem Sprechen → Ankommen → du redest einfach."
+   },
+   "inhalt": {
+    "bpm": 84,
+    "stimmung": "leicht",
+    "szenen": [
+     {
+      "beats": 4,
+      "darstellung": "vollbild",
+      "foto_id": "stock-13879888",
+      "fokus_x": 0.5,
+      "kamera": "push-in",
+      "rein": "schnitt",
+      "texte": [
+       {
+        "art": "hook",
+        "text": "Du hattest Angst, *kein Wort* zu verstehen.",
+        "ab_beats": 0
+       }
+      ]
+     },
+     {
+      "beats": 3,
+      "darstellung": "vollbild",
+      "foto_id": "stock-35839565",
+      "fokus_x": 0.5,
+      "kamera": "drift",
+      "rein": "schnitt",
+      "texte": [
+       {
+        "art": "zeile",
+        "text": "Du bist trotzdem geflogen.",
+        "ab_beats": 0.3
+       }
+      ]
+     },
+     {
+      "beats": 2,
+      "darstellung": "vollbild",
+      "foto_id": "stock-34467289",
+      "fokus_x": 0.5,
+      "kamera": "push-in",
+      "rein": "zoom",
+      "tempo": 0.7,
+      "texte": []
+     },
+     {
+      "beats": 4,
+      "darstellung": "vollbild",
+      "foto_id": "coco-img2122",
+      "fokus_x": 0.5,
+      "kamera": "drift",
+      "rein": "blitz",
+      "texte": [
+       {
+        "art": "zeit",
+        "text": "Tag 1",
+        "ab_beats": 0
+       },
+       {
+        "art": "zeile",
+        "text": "Neue Gesichter. Neue Sprache.",
+        "ab_beats": 0.5
+       }
+      ]
+     },
+     {
+      "beats": 4,
+      "darstellung": "rahmen",
+      "foto_id": "cebu-cg-sparta-einzel",
+      "fokus_x": 0.5,
+      "kamera": "drift",
+      "rein": "whip",
+      "texte": [
+       {
+        "art": "zeit",
+        "text": "Woche 2",
+        "ab_beats": 0
+       },
+       {
+        "art": "zeile",
+        "text": "Du fragst nach. Auf Englisch.",
+        "ab_beats": 0.5
+       }
+      ]
+     },
+     {
+      "beats": 3,
+      "darstellung": "vollbild",
+      "foto_id": "coco-img5464",
+      "von_s": 1,
+      "fokus_x": 0.5,
+      "kamera": "drift",
+      "rein": "whip",
+      "texte": [
+       {
+        "art": "zeit",
+        "text": "Woche 3",
+        "ab_beats": 0
+       },
+       {
+        "art": "zeile",
+        "text": "Du findest dich zurecht.",
+        "ab_beats": 0.5
+       }
+      ]
+     },
+     {
+      "beats": 3,
+      "darstellung": "vollbild",
+      "foto_id": "coco-tauchen",
+      "von_s": 6,
+      "tempo": 0.8,
+      "fokus_x": 0.45,
+      "kamera": "drift",
+      "rein": "schnitt",
+      "texte": []
+     },
+     {
+      "beats": 4,
+      "darstellung": "rahmen",
+      "foto_id": "boracay-coco-abschluss",
+      "fokus_x": 0.5,
+      "fokus_y": 0.4,
+      "kamera": "push-in",
+      "rein": "schnitt",
+      "texte": [
+       {
+        "art": "gross",
+        "text": "Und plötzlich *redest du einfach.*",
+        "ab_beats": 0.5
+       }
+      ]
+     },
+     {
+      "beats": 5,
+      "darstellung": "ende",
+      "foto_id": "",
+      "rein": "schnitt",
+      "texte": [
+       {
+        "art": "abschluss",
+        "text": "Für alle, die noch *zögern.*",
+        "ab_beats": 0
+       },
+       {
+        "art": "label",
+        "text": "Cebu & Boracay · Link in Bio",
+        "ab_beats": 1
+       }
+      ]
+     }
+    ],
+    "hook": "Du hattest Angst, kein Wort zu verstehen.",
+    "caption": "Fast alle haben vor dem ersten Tag dieselbe Angst: nichts zu verstehen und nichts zu sagen.\n\nNach ein paar Wochen Unterricht und Alltag auf Englisch merkst du irgendwann, dass du einfach redest.\n\nSchick das jemandem, der noch zögert. Infos: Link in Bio.\n\n#sprachreise #gapyear #englischlernen #boracay #auslandserfahrung"
+   }
+  },
+  {
+   "brief": {
+    "slot": "R4-vlog",
+    "saeule": "lifestyle",
+    "format": "reel",
+    "vorlage": "tagebuch",
+    "idee": "Mini-Vlog: Ein Tag an der Sprachschule auf Boracay, hochkant gefilmt, Zeitstempel."
+   },
+   "inhalt": {
+    "bpm": 102,
+    "stimmung": "sonnig",
+    "szenen": [
+     {
+      "beats": 3,
+      "darstellung": "vollbild",
+      "foto_id": "coco-rundgang",
+      "von_s": 2,
+      "fokus_x": 0.5,
+      "kamera": "drift",
+      "rein": "schnitt",
+      "texte": [
+       {
+        "art": "hook",
+        "text": "POV: Dein Alltag *auf Boracay.*",
+        "ab_beats": 0
+       }
+      ]
+     },
+     {
+      "beats": 2,
+      "darstellung": "vollbild",
+      "foto_id": "coco-rundgang",
+      "von_s": 11.6,
+      "fokus_x": 0.5,
+      "kamera": "drift",
+      "rein": "schnitt",
+      "texte": [
+       {
+        "art": "zeit",
+        "text": "07:00",
+        "ab_beats": 0
+       },
+       {
+        "art": "zeile",
+        "text": "Aufwachen. Draußen Palmen.",
+        "ab_beats": 0.4
+       }
+      ]
+     },
+     {
+      "beats": 2,
+      "darstellung": "vollbild",
+      "foto_id": "coco-rundgang",
+      "von_s": 13.6,
+      "fokus_x": 0.5,
+      "kamera": "drift",
+      "rein": "whip",
+      "texte": [
+       {
+        "art": "zeit",
+        "text": "07:30",
+        "ab_beats": 0
+       },
+       {
+        "art": "zeile",
+        "text": "Frühstück.",
+        "ab_beats": 0.4
+       }
+      ]
+     },
+     {
+      "beats": 3,
+      "darstellung": "rahmen",
+      "foto_id": "boracay-coco-klasse",
+      "fokus_x": 0.5,
+      "kamera": "drift",
+      "rein": "schnitt",
+      "texte": [
+       {
+        "art": "zeit",
+        "text": "08:30",
+        "ab_beats": 0
+       },
+       {
+        "art": "zeile",
+        "text": "Unterricht. Fehler sind erlaubt.",
+        "ab_beats": 0.4
+       }
+      ]
+     },
+     {
+      "beats": 2,
+      "darstellung": "vollbild",
+      "foto_id": "coco-img5106",
+      "von_s": 3,
+      "fokus_x": 0.5,
+      "kamera": "drift",
+      "rein": "whip",
+      "texte": [
+       {
+        "art": "zeit",
+        "text": "12:30",
+        "ab_beats": 0
+       },
+       {
+        "art": "zeile",
+        "text": "Mittagspause am Koi-Teich.",
+        "ab_beats": 0.4
+       }
+      ]
+     },
+     {
+      "beats": 2,
+      "darstellung": "vollbild",
+      "foto_id": "coco-img2094",
+      "von_s": 5.2,
+      "fokus_x": 0.5,
+      "kamera": "drift",
+      "rein": "schnitt",
+      "texte": [
+       {
+        "art": "zeit",
+        "text": "15:00",
+        "ab_beats": 0
+       },
+       {
+        "art": "zeile",
+        "text": "Pool.",
+        "ab_beats": 0.4
+       }
+      ]
+     },
+     {
+      "beats": 2,
+      "darstellung": "vollbild",
+      "foto_id": "coco-rundgang",
+      "von_s": 17.4,
+      "fokus_x": 0.5,
+      "kamera": "drift",
+      "rein": "schnitt",
+      "texte": [
+       {
+        "art": "zeit",
+        "text": "16:30",
+        "ab_beats": 0
+       },
+       {
+        "art": "zeile",
+        "text": "Gym.",
+        "ab_beats": 0.4
+       }
+      ]
+     },
+     {
+      "beats": 2,
+      "darstellung": "vollbild",
+      "foto_id": "coco-img5464",
+      "von_s": 2,
+      "fokus_x": 0.5,
+      "kamera": "drift",
+      "rein": "whip",
+      "texte": [
+       {
+        "art": "zeit",
+        "text": "18:00",
+        "ab_beats": 0
+       },
+       {
+        "art": "zeile",
+        "text": "Raus auf die Insel.",
+        "ab_beats": 0.4
+       }
+      ]
+     },
+     {
+      "beats": 4,
+      "darstellung": "vollbild",
+      "foto_id": "coco-rundgang",
+      "von_s": 20,
+      "fokus_x": 0.5,
+      "kamera": "push-in",
+      "rein": "blitz",
+      "texte": [
+       {
+        "art": "gross",
+        "text": "Und morgen *das Ganze nochmal.*",
+        "ab_beats": 0.5
+       }
+      ]
+     },
+     {
+      "beats": 5,
+      "darstellung": "ende",
+      "foto_id": "",
+      "rein": "schnitt",
+      "texte": [
+       {
+        "art": "abschluss",
+        "text": "Welche Uhrzeit *wäre deine?*",
+        "ab_beats": 0
+       },
+       {
+        "art": "label",
+        "text": "Cebu & Boracay · Link in Bio",
+        "ab_beats": 1
+       }
+      ]
+     }
+    ],
+    "hook": "POV: Dein Alltag auf Boracay.",
+    "caption": "Ein ganz normaler Tag an der Sprachschule auf Boracay, hochkant gefilmt.\n\nVormittags Unterricht, mittags Koi-Teich, nachmittags Pool und Gym, abends raus auf die Insel.\n\nSpeichern für dein Gap Year. Infos: Link in Bio.\n\n#sprachreise #gapyear #boracay #englischlernen #philippinen"
+   }
+  },
+  {
+   "brief": {
+    "slot": "R5-trend",
+    "saeule": "trends",
+    "format": "reel",
+    "vorlage": "trend",
+    "idee": "Trend '5 Stages of …' (NewEngen, 01.12.2026): 5 Stages deiner ersten Woche auf Cebu. Eigene Musik statt des Trend-Songs."
+   },
+   "inhalt": {
+    "bpm": 100,
+    "stimmung": "sonnig",
+    "szenen": [
+     {
+      "beats": 4,
+      "darstellung": "vollbild",
+      "foto_id": "stock-35839565",
+      "fokus_x": 0.5,
+      "kamera": "push-in",
+      "rein": "schnitt",
+      "texte": [
+       {
+        "art": "hook",
+        "text": "5 Stages deiner *ersten Woche* auf Cebu",
+        "ab_beats": 0
+       }
+      ]
+     },
+     {
+      "beats": 4,
+      "darstellung": "vollbild",
+      "foto_id": "stock-13390651",
+      "fokus_x": 0.6,
+      "kamera": "drift",
+      "rein": "blitz",
+      "texte": [
+       {
+        "art": "zeit",
+        "text": "Stage 1",
+        "ab_beats": 0
+       },
+       {
+        "art": "zeile",
+        "text": "Ankommen. Alles ist warm, laut und neu.",
+        "ab_beats": 0.5
+       }
+      ]
+     },
+     {
+      "beats": 4,
+      "darstellung": "rahmen",
+      "foto_id": "cebu-cg-banilad-gruppe",
+      "fokus_x": 0.5,
+      "kamera": "drift",
+      "rein": "whip",
+      "texte": [
+       {
+        "art": "zeit",
+        "text": "Stage 2",
+        "ab_beats": 0
+       },
+       {
+        "art": "zeile",
+        "text": "Erster Unterricht. Du sagst fast nichts.",
+        "ab_beats": 0.5
+       }
+      ]
+     },
+     {
+      "beats": 4,
+      "darstellung": "rahmen",
+      "foto_id": "cebu-cg-banilad-tafel",
+      "fokus_x": 0.5,
+      "kamera": "drift",
+      "rein": "whip",
+      "texte": [
+       {
+        "art": "zeit",
+        "text": "Stage 3",
+        "ab_beats": 0
+       },
+       {
+        "art": "zeile",
+        "text": "Dein erster Witz auf Englisch. Alle lachen.",
+        "ab_beats": 0.5
+       }
+      ]
+     },
+     {
+      "beats": 4,
+      "darstellung": "rahmen",
+      "foto_id": "cebu-cg-sparta-selfie",
+      "fokus_x": 0.5,
+      "kamera": "drift",
+      "rein": "whip",
+      "texte": [
+       {
+        "art": "zeit",
+        "text": "Stage 4",
+        "ab_beats": 0
+       },
+       {
+        "art": "zeile",
+        "text": "Neue Freunde. Von überall.",
+        "ab_beats": 0.5
+       }
+      ]
+     },
+     {
+      "beats": 5,
+      "darstellung": "vollbild",
+      "foto_id": "stock-36758176",
+      "fokus_x": 0.5,
+      "kamera": "push-in",
+      "rein": "blitz",
+      "texte": [
+       {
+        "art": "zeit",
+        "text": "Stage 5",
+        "ab_beats": 0
+       },
+       {
+        "art": "gross",
+        "text": "Du willst *nicht mehr heim.*",
+        "ab_beats": 0.5
+       }
+      ]
+     },
+     {
+      "beats": 5,
+      "darstellung": "ende",
+      "foto_id": "",
+      "rein": "schnitt",
+      "texte": [
+       {
+        "art": "abschluss",
+        "text": "Bei welcher Stage *bist du* gerade?",
+        "ab_beats": 0
+       },
+       {
+        "art": "label",
+        "text": "Cebu & Boracay · Link in Bio",
+        "ab_beats": 1
+       }
+      ]
+     }
+    ],
+    "hook": "5 Stages deiner ersten Woche auf Cebu",
+    "caption": "Stage 1 bis 5 in sieben Tagen. Stage 5 ist die gefährlichste.\n\nSpeichern für später und an die Person schicken, die mitkommen soll. Infos: Link in Bio.\n\n#sprachreise #gapyear #cebu #philippinen #englischlernen"
+   }
+  }
+ ]
+}

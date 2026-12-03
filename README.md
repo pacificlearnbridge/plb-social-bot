@@ -33,9 +33,12 @@ wöchentliche Auswertung.
 | Ablauf | `src/pipeline.js` |
 | Agenten mit Modell | `src/agenten/` (Creative Director, Trends, Texter, Qualität, Analyse; `ki.js` lädt Guidelines + Rolle) |
 | Feed-Layouts 1080×1350 | `src/design/feed.js`, Tokens in `src/design/marke.js`, Schriften in `assets/fonts/` |
-| Reels 1080×1920 | `src/video/reel.js` (Frames per Playwright, H.264 per FFmpeg), `src/design/reel-laufzeit.js` (Kamera, Übergänge, Motion-Typo), `tools/ton.py` (Musik + Sounddesign) |
+| Reels 1080×1920 | Remotion: `remotion/src/plb/PlbReel.tsx` (Kamera, Übergänge, Motion-Typo), aufgerufen von `src/video/reel.js`; `tools/ton.py` (Musik + Sounddesign), `tools/beat.py` (Beat-Erkennung für lizenzierte Musik) |
+| Videomaterial | Schulclips aus Google Drive (`tools/drive_holen.sh`, Liste als Secret `DRIVE_CLIPS`), Pexels (`tools/material_holen.js`); nie im Repo, nur im Actions-Cache |
+| Referenzen | `strategie/referenzen.json` (Reels mit Link, Datum, Quelle) |
 | Veröffentlichen | `src/publish.js`, `src/meta.js` |
 | Testlauf ohne API | `npm run testlauf` → `vorschau/testlauf/` (Inhalte aus `test/testlauf.json`) |
 
 Secrets: `ANTHROPIC_API_KEY` (Erstellen), `META_TOKEN`, `FB_PAGE_ID`, `IG_USER_ID` (Posten und Kennzahlen).
-Lokal rendern: `CHROMIUM_PATH=/pfad/zu/chrome npm run testlauf` (braucht ffmpeg und python3 mit numpy).
+Lokal rendern: `(cd remotion && npm ci)`, dann `CHROMIUM_PATH=/pfad/zu/chrome npm run testlauf` (braucht ffmpeg und python3 mit numpy).
+Optionale Secrets: `DRIVE_CLIPS` (Liste der Drive-Clips), `PEXELS_API_KEY`.

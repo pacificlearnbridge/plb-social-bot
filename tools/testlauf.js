@@ -13,9 +13,9 @@ const arg = k => { const i = args.indexOf('--' + k); return i >= 0 ? args[i + 1]
 
 (async () => {
   const katalog = ladeJson('photos/katalog.json');
-  const { posts } = ladeJson('test/testlauf.json');
+  const { posts } = ladeJson(arg('datei') || 'test/testlauf.json');
   const nur = arg('nur') ? arg('nur').split(',') : null;
-  const out = path.join(ROOT, 'vorschau/testlauf');
+  const out = path.join(ROOT, arg('out') || 'vorschau/testlauf');
   fs.mkdirSync(out, { recursive: true });
   const r = new Renderer(); await r.start();
   const bericht = [], fertige = [];

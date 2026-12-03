@@ -116,6 +116,5 @@ Quelle: https://newengen.com/insights/instagram-trends/
   geschätzt 8 bis 15 Minuten, also rund 250 bis 450 Minuten im Monat).
 - Claude API (Opus 5.5): geschätzt 0,30 bis 0,80 USD pro Tag, je nach Revisionen. Die Pipeline schreibt die tatsächlichen
   Tokens und eine Kostenschätzung in jedes Log.
-- Remotion wurde bewusst nicht eingesetzt: Die Reel-Engine nutzt Playwright + FFmpeg (beides schon im Projekt) mit
-  demselben Prinzip (deterministisch gerenderte HTML-Frames). Remotion wäre für eine Firma mit bis zu 3 Personen
-  kostenlos, hätte aber React und einen Bundler als zusätzliche Abhängigkeit gebracht.
+- Remotion: Erst war die Engine Playwright + FFmpeg. Am 03.12.2026 hat Bahar Remotion als Render-Engine gewählt; die
+  Reels laufen jetzt über `remotion/` (Remotion ist für Firmen mit bis zu 3 Personen kostenlos).

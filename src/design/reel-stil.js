@@ -10,7 +10,7 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#0d1514}
 .dimmer{position:absolute;inset:0;background:linear-gradient(180deg,rgba(13,21,20,.35) 0%,rgba(13,21,20,0) 28%,rgba(13,21,20,0) 55%,rgba(13,21,20,.55) 100%)}
 .rahmen .hinter{position:absolute;inset:-80px}
 .rahmen .hinter img{width:100%;height:100%;object-fit:cover;filter:blur(46px) brightness(.5) saturate(.8)}
-.rahmen .karte{position:absolute;left:110px;top:330px;width:860px;height:1060px;background:var(--papier);padding:18px 18px 18px;box-shadow:0 40px 90px rgba(0,0,0,.45);transform:rotate(-1.2deg)}
+.rahmen .karte{position:absolute;left:110px;top:310px;width:860px;height:960px;background:var(--papier);padding:18px 18px 18px;box-shadow:0 40px 90px rgba(0,0,0,.45);transform:rotate(-1.2deg)}
 .rahmen .karte img{width:100%;height:100%;object-fit:cover;display:block}
 .breit .hinter{position:absolute;inset:-80px}
 .breit .hinter img{width:100%;height:100%;object-fit:cover;filter:blur(50px) brightness(.38) saturate(.8)}
