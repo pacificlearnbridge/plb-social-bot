@@ -1,0 +1,26 @@
+name: Drive-Material
+# Holt Clips der Partnerschulen aus Google Drive (Liste: medien/drive/wunschliste.json).
+# Das Material landet NICHT im Repo (öffentlich), sondern als Artefakt (7 Tage) bzw. im Actions-Cache.
+on:
+  workflow_dispatch:
+  push:
+    branches: ["claude/**"]
+    paths: ["medien/drive/wunschliste.json", "tools/drive_holen.sh", ".github/workflows/drive.yml"]
+permissions:
+  contents: read
+concurrency: { group: drive, cancel-in-progress: false }
+jobs:
+  holen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - uses: actions/cache@v4
+        with:
+          path: drive-material
+          key: drive-${{ hashFiles('medien/drive/wunschliste.json') }}
+          restore-keys: drive-
+      - run: bash tools/drive_holen.sh
+      - uses: actions/upload-artifact@v4
+        with: { name: drive-material, path: drive-material, retention-days: 7 }

@@ -1,0 +1,25 @@
+{
+  "_hinweis": "Clips aus den Drive-Ordnern der Partnerschulen (für Bahar freigegeben über 'For Agents'). Rohdateien bleiben im Drive und werden NIE ins (öffentliche) Repo committet. Der Workflow 'Drive-Material' lädt sie, schneidet Proxys und legt sie als Actions-Artefakt ab. Felder: id (Drive), name, schule, start/dauer in s (optional).",
+  "clips": [
+    {"id": "1wJHt2IqHr6wez5bHNmmm1DbDayUuJHmz", "name": "coco-rundgang", "schule": "Boracay Coco English"},
+    {"id": "1joUcw1AYpdXkVNSFzFJ_HH-6bIklcH2D", "name": "coco-drohne", "schule": "Boracay Coco English"},
+    {"id": "1gA3kvRoSxLS9-magmwUkkToZ_nsiUihr", "name": "coco-tauchen", "schule": "Boracay Coco English"},
+    {"id": "1IQknZzXOAcLsES4DXIGgNNKgff0IUxgA", "name": "coco-img2057", "schule": "Boracay Coco English"},
+    {"id": "1U5mpDJMWwLla33QSO8v2Wfnr0dHIXepL", "name": "coco-img2061", "schule": "Boracay Coco English"},
+    {"id": "1EOwa1tEGqE7XjhWRYq4A-djV5zh76AW9", "name": "coco-img2063", "schule": "Boracay Coco English"},
+    {"id": "1LSWDH2_evGykSvjGODT5TcazKlQyAYHG", "name": "coco-img2086", "schule": "Boracay Coco English"},
+    {"id": "1qJNuuUlAUK4OgXiA_YtRC1pVzpyh4gQy", "name": "coco-img2094", "schule": "Boracay Coco English"},
+    {"id": "1bBs_cleew5KdIl3CNPmjK9zcjZZJZH5N", "name": "coco-img2123", "schule": "Boracay Coco English"},
+    {"id": "1Y1AyMLhme7JlTy9P-E29Qn6ulhdLjABW", "name": "coco-img2158", "schule": "Boracay Coco English"},
+    {"id": "1cGIAY3EQsEzBGtAoMDDwG8cyNvqe6TQo", "name": "coco-img5106", "schule": "Boracay Coco English"},
+    {"id": "1z142XU2QnMkJackq_GPs7Rlk4MY89X_8", "name": "coco-img5464", "schule": "Boracay Coco English"},
+    {"id": "1TYS7cIpMUTPxaNSwrpKPiQsVyvITRW4T", "name": "coco-img2054", "schule": "Boracay Coco English"},
+    {"id": "1KPwNFtfOjUlLrfsN6UXfRBDXb8CJB_PK", "name": "coco-img2062", "schule": "Boracay Coco English"},
+    {"id": "1dyeU61r1gwCp16kVKVrgIEw9vF0fTkjN", "name": "coco-img2083", "schule": "Boracay Coco English"},
+    {"id": "19drJNkx0JsqoVjBBAqVO8NgHcGTqb-6H", "name": "coco-img2110", "schule": "Boracay Coco English"},
+    {"id": "1SMNDk6MV1CZtz-yZu-NYTbKEM3UeDRWV", "name": "coco-img2106", "schule": "Boracay Coco English"},
+    {"id": "1ThIlKLN2oGzXNdRfVMF2JswKtDwxWDN9", "name": "coco-img2122", "schule": "Boracay Coco English"},
+    {"id": "1VH4rNzPU6Kxmi8VF3A7EaIA8Xdr4DfPu", "name": "cia-drohne-pool", "schule": "CIA"},
+    {"id": "1VxJTxT_mCy2oIvuJ7koWYK5PhE73cTzj", "name": "cia-drohne-pool2", "schule": "CIA"}
+  ]
+}
