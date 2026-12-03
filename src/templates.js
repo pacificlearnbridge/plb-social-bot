@@ -3,7 +3,7 @@
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
 const BASE = `
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;800&family=Caveat:wght@600&display=block" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;800&family=Caveat:wght@600&family=Fraunces:ital,opsz,wght@0,9..144,500;1,9..144,400;1,9..144,500&display=block" rel="stylesheet">
 <style>
 :root{--teal:#0d9488;--deep:#0b4f4a;--sand:#c1b5a4;--sandlight:#f4efe7;--blue:#93a7a8;--ink:#10201f}
 *{box-sizing:border-box;margin:0;padding:0}
@@ -14,6 +14,7 @@ body{font-family:'Plus Jakarta Sans',sans-serif;color:var(--ink);position:relati
 .brand svg{height:44px;width:auto}
 .photo~.top .brand,.photo~.shade~.top .brand{text-shadow:0 2px 12px rgba(0,0,0,.45);filter:drop-shadow(0 2px 6px rgba(0,0,0,.35))}
 .hand{font-family:'Caveat',cursive;font-weight:600}
+.serif{font-family:'Fraunces',serif;font-optical-sizing:auto}
 .pill{display:inline-block;padding:12px 26px;border-radius:999px;font-weight:600;font-size:26px}
 </style>`;
 
@@ -150,19 +151,35 @@ const templates = {
   <div class="c">${logo}<div class="hand kicker">${esc(d.kicker)}</div><h1>${esc(d.titel)}</h1>
   <div class="actions">${(d.aktionen || []).map(a => `<span>${esc(a)}</span>`).join('')}</div><div class="handle">pacificlearnbridge.com</div></div>`,
 
-  // 9) Reel-Textebene (1080x1920, transparent) über bewegtem Foto
+  // 9) Reel-Textebene (1080x1920, transparent) über bewegtem Foto: Reise-Magazin-Stil, weiße Schrift, kein Kasten
   reel_text: (d, img, logo) => `${BASE}<style>
     html,body{width:1080px;height:1920px;background:transparent}
-    .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.55),rgba(0,0,0,.15) 30%,rgba(0,0,0,0) 50%,rgba(0,0,0,.6) 100%)}
-    .box{position:absolute;left:70px;right:70px;top:${d.oben ? '300px' : 'auto'};bottom:${d.oben ? 'auto' : '420px'};color:#fff;text-align:center}
-    .kicker{font-size:76px;color:#fff;text-shadow:0 4px 24px rgba(0,0,0,.6)}
-    h1{display:inline;font-weight:800;font-size:84px;line-height:1.35;letter-spacing:-.015em;background:var(--teal);box-decoration-break:clone;-webkit-box-decoration-break:clone;padding:4px 22px;border-radius:14px}
-    .brand{position:absolute;left:0;right:0;bottom:200px;justify-content:center;color:#fff;font-size:30px}
+    .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.45),rgba(0,0,0,.1) 28%,rgba(0,0,0,0) 48%,rgba(0,0,0,.1) 70%,rgba(0,0,0,.55) 100%)}
+    .box{position:absolute;left:90px;right:90px;top:260px;color:#fff;text-align:center;text-shadow:0 4px 30px rgba(0,0,0,.55),0 1px 3px rgba(0,0,0,.4)}
+    .kicker{font-size:40px;font-weight:600;letter-spacing:.22em;text-transform:uppercase;margin-bottom:22px;opacity:.95}
+    h1{font-weight:800;font-size:92px;line-height:1.06;letter-spacing:-.02em;text-wrap:balance}
+    .brand{position:absolute;left:0;right:0;bottom:190px;justify-content:center;color:#fff;font-size:30px;text-shadow:0 2px 12px rgba(0,0,0,.5)}
     .brand svg{height:52px}
   </style>
   <div class="shade"></div>
-  <div class="box">${d.kicker ? `<div class="hand kicker">${esc(d.kicker)}</div>` : ''}<h1>${esc(d.titel)}</h1></div>
+  <div class="box">${d.kicker ? `<div class="kicker">${esc(d.kicker)}</div>` : ''}<h1>${esc(d.titel)}</h1></div>
   ${d.logo ? `<div class="brand">${logo}<span>Pacific Learn Bridge</span></div>` : ''}`,
+
+  // 10) Moment: Vollbild-Foto wie im Reisemagazin, eine Zeile mit Gefühl
+  moment: (d, img, logo) => `${BASE}<style>
+    .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.30) 0%,rgba(0,0,0,0) 20%,rgba(0,0,0,0) 50%,rgba(0,0,0,.62) 100%)}
+    .loc{position:absolute;top:64px;left:72px;color:#fff;font-size:24px;font-weight:600;letter-spacing:.24em;text-transform:uppercase;display:flex;align-items:center;gap:18px;text-shadow:0 2px 12px rgba(0,0,0,.4)}
+    .loc::before{content:"";width:56px;height:2px;background:#fff}
+    .bottom{position:absolute;left:72px;right:72px;bottom:150px;color:#fff;text-shadow:0 4px 30px rgba(0,0,0,.45)}
+    h1{font-weight:400;font-style:italic;font-size:104px;line-height:1.02;letter-spacing:-.02em;text-wrap:balance}
+    p{font-size:32px;line-height:1.4;margin-top:24px;max-width:820px;opacity:.95}
+    .foot{position:absolute;left:72px;right:72px;bottom:56px;display:flex;justify-content:flex-end;color:#fff;opacity:.9}
+    .foot .brand{font-size:22px}.foot .brand svg{height:34px}
+  </style>
+  <div class="photo" style="inset:0;background-image:url('${img}')"></div><div class="shade"></div>
+  <div class="loc">${esc(d.ort)}</div>
+  <div class="bottom"><h1 class="serif">${esc(d.titel)}</h1>${d.text ? `<p>${esc(d.text)}</p>` : ''}</div>
+  <div class="foot"><div class="brand">${logo}<span>Pacific Learn Bridge</span></div></div>`,
 };
 
 module.exports = { templates };

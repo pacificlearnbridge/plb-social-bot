@@ -12,7 +12,7 @@ const args = process.argv.slice(2);
 const arg = n => { const i = args.indexOf('--' + n); return i >= 0 ? args[i + 1] : undefined; };
 const vorschau = args.includes('--vorschau');
 
-const ZIELGRUPPEN = ['Schüler/Gap Year (16 bis 20 Jahre)', 'Studierende', 'Familien (Eltern mit Kindern)'];
+const ZIELGRUPPEN = ['Gap Year nach der Matura (18 bis 21 Jahre)', 'Gap Year oder Auszeit nach dem Studium (21 bis 28 Jahre)', 'Junge Erwachsene, die sich weiterbilden wollen (Studium im Ausland, IELTS, Beruf)'];
 
 async function main() {
   const datum = arg('datum') || plusTage(heuteWien(), 1);
@@ -42,7 +42,7 @@ async function main() {
       const base = path.join(outDir, slotName);
       let medien, fotos;
       if (format === 'reel') {
-        const szenen = d.szenen.map((s, k) => ({ foto: foto(s.foto_id), titel: s.titel, kicker: s.kicker, logo: k === d.szenen.length - 1 }));
+        const szenen = d.szenen.map((s, k) => ({ foto: foto(s.foto_id), kategorie: katalog.find(x => x.id === s.foto_id)?.kategorie, titel: s.titel, kicker: s.kicker, logo: k === d.szenen.length - 1 }));
         const musik = waehleMusik(verlauf.posts.filter(p => p.format === 'reel').length);
         const { video, cover } = await r.reel(szenen, base + '.mp4', { musik });
         medien = { typ: 'reel', video: rel(video), cover: rel(cover), musik };

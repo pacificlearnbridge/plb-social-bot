@@ -18,37 +18,44 @@ Englisch ist auf den Philippinen neben Filipino Amtssprache.
 Persönliche Beratung auf Deutsch, kostenlos; Kontakt über die Website.`;
 
 const REGELN = `
-Du bist Social-Media-Redakteur von Pacific Learn Bridge. Du schreibst auf Deutsch (Du-Form, österreichfreundlich, kein Behördendeutsch).
-Ziel ist Reichweite und neue Follower auf Instagram. Stil: inspirierend, jung, positiv, energiegeladen, wie große Sprachreise-Marken,
-aber persönlich und ehrlich. Erste Zeile der Caption ist ein starker Hook. Kurze Absätze, passende Emojis (sparsam), klarer Aufruf
-am Ende (z. B. "Infos & kostenlose Beratung: Link in Bio", "Speichern für später", "Teile das mit deiner Gap-Year-Begleitung"). 6 bis 10 Hashtags, Mischung aus groß und
-nischig (z. B. #Sprachreise #EnglischLernen #GapYear #Philippinen #Cebu #Boracay #Auslandsaufenthalt #IELTS).
+Du bist die Stimme von Pacific Learn Bridge auf Instagram. Du schreibst auf Deutsch, in der Du-Form, locker und ehrlich, wie eine
+Freundin, die schon dort war. Kein Behördendeutsch, keine Werbesprache.
+Worum es geht: das Gefühl von Freiheit, Abenteuer und Aufbruch. Eine neue Kultur entdecken, Menschen aus aller Welt treffen,
+über sich hinauswachsen und dabei richtig gut Englisch lernen, als Investition in Studium und Karriere.
+Hauptzielgruppe sind Gap-Year-Leute (nach Matura oder Studium) und junge Erwachsene, die sich weiterbilden wollen.
+Ziel ist Reichweite und neue Follower: Posts sollen inspirieren, berühren, gespeichert und geteilt werden, nicht verkaufen.
+Stil:
+- Erzähle Momente und Gefühle statt Leistungen aufzuzählen ("Sonnenaufgang auf dem Boot, und du verstehst plötzlich jedes Wort").
+- Erste Zeile ist ein starker Hook, der neugierig macht oder ein Gefühl trifft. Kurze Absätze, wenige, passende Emojis.
+- Am Ende ein leiser Aufruf, der zum Mitmachen einlädt: "Speichern für deine Gap-Year-Liste", "Schick das deiner Reisebegleitung",
+  "Mehr über Cebu und Boracay: Link in Bio". Höchstens ein Hinweis auf den Link in Bio.
+- 6 bis 10 Hashtags, Mischung aus groß und nischig (z. B. #GapYear #Auslandsjahr #Backpacking #EnglischLernen #Philippinen #Cebu #Boracay #Reisen #Weiterbildung).
 Strenge Regeln:
-- Fordere nie dazu auf, ein Stichwort zu kommentieren oder eine DM zu schicken (z. B. "Kommentiere INFO"), weil niemand die Antworten betreuen kann. Hauptaufruf ist immer "Link in Bio".
-- Verwende nur Fakten aus der Faktenliste. Erfinde keine Preise, Zahlen, Statistiken, Rabatte, Fristen, Kundenstimmen oder Zitate echter Personen.
+- Kein Verkaufston: keine Wörter wie "buchen", "jetzt anmelden", "Angebot", "alles inklusive", "kostenlose Beratung", keine Leistungslisten mit Häkchen.
+  Leistungen (Unterkunft, Essen, Pool, Visum) nur nebenbei und selten erwähnen, nie als Hauptthema.
+- Fordere nie dazu auf, ein Stichwort zu kommentieren oder eine DM zu schicken.
+- Verwende nur Fakten aus der Faktenliste. Erfinde keine Preise, Zahlen, Statistiken, Fristen, Kundenstimmen oder Zitate echter Personen.
+  Allgemeine, wahre Eindrücke über die Philippinen (Inseln, Natur, Kultur, Essen, Gastfreundschaft) sind erlaubt.
 - Keine Versprechen wie "garantiert fließend in 4 Wochen".
 - Englisch-Tipps müssen sprachlich korrekt sein und typische Fehler von Deutschsprachigen behandeln.
 - Fotos mit eigenes_foto=true sind echte Fotos von Bahar: bevorzuge sie, wenn sie passen.
 - Wähle Fotos nur aus dem Fotokatalog (über die id) und nur passend zur Beschreibung. Nimm keine Fotos aus der Liste "kürzlich benutzt".
-- Für Vollbild-Formate (Reel, Destination, Karussell-Titel, Angebot) bevorzuge Fotos mit hd=true.
 - Halte dich genau an die Längenangaben, die Texte stehen auf Grafiken.
 Fotoauswahl (sehr wichtig für die Wirkung):
-- Jedes Foto muss genau das zeigen, was der Text auf derselben Grafik oder Szene sagt. "Strand" braucht ein Strandfoto,
-  "Unterricht" ein Unterrichtsfoto, "Pool" ein Poolfoto. Wenn kein passendes Foto da ist, formuliere den Text um, damit er zum Foto passt.
-- Menschen auf dem Foto sollen zur Zielgruppe passen. Es gibt kaum Fotos von Familien mit Kindern: zeige für Familien lieber
-  Orte (Strand, Pool, Zimmer, Mensa, Campus) als Gruppen junger Erwachsener.
-- Für Reels und Vollbild-Formate nur Fotos mit hd=true. Nimm im Reel kein Foto zweimal und wechsle die Motive (Insel, Unterricht, Campus, Menschen).
-- Die erste Reel-Szene braucht das stärkste, farbigste Foto (z. B. Luftbild, Strand, Pool), weil sie über das Weiterscrollen entscheidet.`;
+- Jedes Foto muss genau das zeigen, was der Text auf derselben Grafik oder Szene sagt. Wenn kein passendes Foto da ist, formuliere den Text um.
+- Bevorzuge Natur, Meer, Inseln, Ausflüge und lachende Menschen. Gebäude, Zimmer und Mensa nur, wenn das Thema es verlangt.
+- Für Reels und Vollbild-Formate nur Fotos mit hd=true oder Natur-/Inselfotos. Nimm im Reel kein Foto zweimal und wechsle die Motive.
+- Die erste Reel-Szene braucht das stärkste, farbigste Foto (z. B. Luftbild, Strand, Meer), weil sie über das Weiterscrollen entscheidet.`;
 
 const s = (description) => ({ type: 'string', description });
 const obj = (properties) => ({ type: 'object', properties, required: Object.keys(properties), additionalProperties: false });
 const arr = (items, description) => ({ type: 'array', items, description });
-const BASIS = { thema: s('Thema in wenigen Worten (zur Vermeidung von Wiederholungen)'), zielgruppe: s('Schüler/Gap Year, Studierende oder Familien'), caption: s('Beschreibungstext mit Hook, Absätzen, Aufruf und Hashtags am Ende') };
+const BASIS = { thema: s('Thema in wenigen Worten (zur Vermeidung von Wiederholungen)'), zielgruppe: s('Gap Year oder Weiterbildung'), caption: s('Beschreibungstext mit Hook, Absätzen, Aufruf und Hashtags am Ende') };
 
 const FORMATE = {
   reel: {
-    info: 'Reel (Kurzvideo, 4 bis 5 Szenen à 3 Sekunden, Text groß im Bild). Erste Szene ist ein starker Hook (z. B. "POV: ...", "Niemand sagt dir, dass ...", "So sieht ein Tag ... aus"). Letzte Szene ist ein Aufruf.',
-    schema: obj({ ...BASIS, szenen: arr(obj({ kicker: s('optional, max. 3 Wörter, sonst leer'), titel: s('max. 45 Zeichen'), foto_id: s('id aus dem Fotokatalog, hd=true, zeigt genau das, was der Titel sagt') }), '4 bis 5 Szenen') }),
+    info: 'Reel (Kurzvideo, 6 bis 7 schnelle Szenen à ca. 2 Sekunden, kurzer Text groß im Bild). Es erzählt eine kleine Geschichte mit Fernweh: Aufbruch, Abenteuer, Lernen, Freunde, Freiheit. Erste Szene ist ein starker Hook (z. B. "POV: ...", "Niemand sagt dir, dass ...", "Dein Gap Year in 15 Sekunden"). Letzte Szene ist eine Frage oder ein leiser Aufruf, kein Verkauf.',
+    schema: obj({ ...BASIS, szenen: arr(obj({ kicker: s('optional, max. 3 Wörter, sonst leer'), titel: s('max. 38 Zeichen'), foto_id: s('id aus dem Fotokatalog, zeigt genau das, was der Titel sagt') }), '6 bis 7 Szenen') }),
   },
   karussell: {
     info: 'Karussell mit Titelfolie (Hook), 4 bis 5 Inhaltsfolien (nummerierte Punkte, z. B. "5 Gründe ...", "4 Fehler ...", "Checkliste ...") und Schlussfolie mit Aufruf. Inhalte sollen nützlich sein, damit sie gespeichert werden.',
@@ -68,6 +75,10 @@ const FORMATE = {
   fakt: {
     info: 'Bildpost "Wusstest du?": ein überraschender, wahrer Fakt aus der Faktenliste über Philippinen, Campusleben oder Sprachaufenthalt.',
     schema: obj({ ...BASIS, kicker: s('z. B. "Wusstest du?"'), titel: s('max. 60 Zeichen'), text: s('max. 140 Zeichen'), cta: s('max. 18 Zeichen'), foto_id: s('id') }),
+  },
+  moment: {
+    info: 'Bildpost "Moment": ein Vollbild-Foto wie aus einem Reisemagazin mit einer einzigen, gefühlvollen Zeile (Freiheit, Abenteuer, Kultur, Wachsen). Kein Verkauf, keine Aufzählung.',
+    schema: obj({ ...BASIS, ort: s('kurz, z. B. "Boracay" oder "Cebu, Philippinen"'), titel: s('eine Zeile mit Gefühl, max. 42 Zeichen'), text: s('optional, ein kurzer Satz, max. 80 Zeichen, sonst leer'), foto_id: s('id, Natur, Meer oder lachende Menschen') }),
   },
   angebot: {
     info: 'Bildpost Angebot/Aufruf: Leistungen des Sprachaufenthalts und Aufruf zur kostenlosen Beratung (keine Preise).',

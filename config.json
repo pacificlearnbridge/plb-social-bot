@@ -3,10 +3,10 @@
   "slots": ["12:00", "18:00"],
   "wochenplan": {
     "montag":     ["reel", "tipp"],
-    "dienstag":   ["karussell", "destination"],
+    "dienstag":   ["karussell", "moment"],
     "mittwoch":   ["reel", "fakt"],
-    "donnerstag": ["karussell", "campus"],
-    "freitag":    ["reel", "angebot"],
+    "donnerstag": ["karussell", "moment"],
+    "freitag":    ["reel", "moment"],
     "samstag":    ["karussell", "destination"],
     "sonntag":    ["reel", "tipp"]
   },

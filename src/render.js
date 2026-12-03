@@ -41,19 +41,19 @@ class Renderer {
   // Reel: szenen = [{foto, titel, kicker, logo}] -> MP4 mit langsamem Zoom, weichen Übergängen und Musik
   // Querformat-Fotos werden nicht hart beschnitten: das ganze Foto steht in der Mitte, dahinter eine
   // unscharfe, abgedunkelte Vergrößerung (so bleiben Gesichter und Gruppen vollständig im Bild).
-  async reel(szenen, out, { sek = 3, fps = 30, uebergang = 0.4, musik } = {}) {
+  async reel(szenen, out, { sek = 2.1, fps = 30, uebergang = 0.3, musik } = {}) {
     const dir = path.dirname(out), base = path.basename(out, '.mp4'), parts = [];
     for (const [i, s] of szenen.entries()) {
       const layer = await this.shot(templates.reel_text({ ...s, oben: true }, null, logo), path.join(dir, `${base}-t${i}.png`), { w: 1080, h: 1920, transparent: true });
       const clip = path.join(dir, `${base}-c${i}.mp4`);
       const foto = path.resolve(ROOT, s.foto);
       const [w, h] = execFileSync('ffprobe', ['-v', 'error', '-select_streams', 'v:0', '-show_entries', 'stream=width,height', '-of', 'csv=p=0', foto]).toString().trim().split(',').map(Number);
-      const hoch = w / h <= 0.8;
+      const hoch = w / h <= 0.8 || (['insel', 'natur'].includes(s.kategorie) && h >= 700);
       const bg = hoch
         ? `[0:v]scale=2160:3840:force_original_aspect_ratio=increase,crop=2160:3840[still]`
         : `[0:v]split[a][b];[a]scale=2160:3840:force_original_aspect_ratio=increase,crop=2160:3840,boxblur=40:2,eq=brightness=-0.12:saturation=1.1[blur];` +
           `[b]scale=2160:-2[fg];[blur][fg]overlay=0:(H-h)/2+260[still]`;
-      const z = i % 2 ? `'1.10-0.0010*on'` : `'1+0.0010*on'`;
+      const z = i % 2 ? `'1.10-0.0015*on'` : `'1+0.0015*on'`;
       const d = sek + uebergang;
       execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-loop', '1', '-i', foto, '-i', layer, '-filter_complex',
         `${bg};[still]zoompan=z=${z}:x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=${Math.ceil(d * fps)}:s=1080x1920:fps=${fps}[v];[v][1:v]overlay=0:0,format=yuv420p`,

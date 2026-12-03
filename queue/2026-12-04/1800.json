@@ -1,47 +1,17 @@
 {
   "datum": "2026-12-04",
   "slot": "18:00",
-  "format": "angebot",
-  "zielgruppe": "Familien (Eltern mit Kindern)",
-  "thema": "Familien-Sprachreise in den Sommerferien schon im Advent planen",
-  "caption": "Was wäre, wenn eure Familie nächsten Sommer gemeinsam Englisch lernt, unter Palmen? 🌴\n\nWährend draußen der Advent beginnt, ist jetzt der perfekte Moment, um den Sommer zu planen. Kekse backen, Kalender aufmachen und gemeinsam träumen ✨\n\nAuf den Philippinen ist Englisch neben Filipino Amtssprache. Ihr hört und sprecht es also nicht nur im Unterricht, sondern den ganzen Tag.\n\nDas erwartet euch in Cebu oder Boracay:\n📚 Einzelunterricht (1:1) und Kleingruppen, für alle Altersgruppen\n🏡 Zimmer direkt am Campus, einzeln oder geteilt\n🍽️ 3 Mahlzeiten am Tag als Buffet, 7 Tage die Woche\n🏊 Pool, Gym, Freizeitraum, Bibliothek und Krankenstation kostenlos nutzen\n📝 Studienerlaubnis und Visumverlängerung werden für euch erledigt\n\nUnd am Wochenende? Strände, tropische Natur und Ausflüge, gemeinsam mit Mitschülern aus der ganzen Welt 🌏\n\nStart ist das ganze Jahr möglich, ab 4 Wochen. Ideal also für die Sommerferien.\n\nBahar berät euch persönlich, auf Deutsch und kostenlos. Welche Schule passt zu euren Kindern, welcher Kurs zu euch?\n\n👉 Alle Infos und kostenlose Beratung: Link in Bio. Und speichern nicht vergessen, für den nächsten Familienrat! 💛\n\n#Sprachreise #EnglischLernen #Familienurlaub #SprachreiseFamilie #Philippinen #Cebu #Boracay #Auslandsaufenthalt #Sommerferien",
+  "format": "moment",
+  "zielgruppe": "Gap Year oder Auszeit nach dem Studium (21 bis 28 Jahre)",
+  "thema": "Fernweh: Meer und Lagunen auf Cebu",
+  "caption": "Manche Orte verändern dich, bevor du überhaupt angekommen bist. 🌿\n\nTürkises Wasser, Dschungel bis an die Felsen, und eine Stille, in der du endlich mal deine eigenen Gedanken hörst.\n\nEin paar Wochen auf Cebu heißt: Englisch lernen, über dich hinauswachsen und an Orte kommen, die du sonst nur von Bildschirmhintergründen kennst.\n\nWohin würdest du als Erstes fahren? 👇\n\n📤 Schick das jemandem, der dringend Fernweh braucht\n\n#Fernweh #GapYear #Cebu #Philippinen #Auslandsjahr #Reisen #EnglischLernen #Weiterbildung #Inselleben",
   "medien": {
     "typ": "bild",
     "bild": "queue/2026-12-04/1800.jpg"
   },
   "fotos": [
-    "cebu-cia-campus"
+    "cebu-lagune"
   ],
   "status": "geplant",
-  "erstellt": "2026-12-03T07:02:48.605Z",
-  "tokens": {
-    "input_tokens": 7163,
-    "cache_creation_input_tokens": 0,
-    "cache_read_input_tokens": 0,
-    "cache_creation": {
-      "ephemeral_5m_input_tokens": 0,
-      "ephemeral_1h_input_tokens": 0
-    },
-    "iterations": [
-      {
-        "input_tokens": 7163,
-        "output_tokens": 1441,
-        "cache_read_input_tokens": 0,
-        "cache_creation_input_tokens": 0,
-        "cache_creation": {
-          "ephemeral_5m_input_tokens": 0,
-          "ephemeral_1h_input_tokens": 0
-        },
-        "type": "message",
-        "model": null
-      }
-    ],
-    "output_tokens": 1441,
-    "output_tokens_details": {
-      "thinking_tokens": 529
-    },
-    "service_tier": "standard",
-    "inference_geo": "global",
-    "speed": "standard"
-  }
+  "erstellt": "2026-12-03T07:02:48.605Z"
 }
