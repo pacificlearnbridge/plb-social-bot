@@ -24,7 +24,7 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#0d1514}
 .papier .papierbild{position:absolute;left:72px;right:72px;top:${S.oben}px;height:1000px;overflow:hidden;border-radius:6px}
 .papier .papierbild img{width:100%;height:100%;object-fit:cover}
 .ende{background:var(--tinte)}
-.ende .txt{left:72px;right:72px}
+.ende .txt{left:170px;right:170px} /* symmetrisch, frei von der IG-Buttonleiste rechts */
 .ende .logo{position:absolute;left:0;right:0;top:${S.oben + 60}px;display:flex;justify-content:center}
 .ende .logo svg{height:120px;width:auto}
 .txt{position:absolute;left:${S.links}px;right:${S.rechts}px;color:#fff}

@@ -39,6 +39,7 @@ async function dateiUrl(id) {
       fs.unlinkSync(tmp);
       const info = JSON.parse(execFileSync('ffprobe', ['-v', 'error', '-select_streams', 'v:0', '-show_entries', 'stream=width,height:format=duration', '-of', 'json', ziel]).toString());
       const { width, height } = info.streams[0];
+      { const alt = katalog.findIndex(k => k.id === kid); if (alt >= 0) katalog.splice(alt, 1); }
       katalog.push({ id: kid, datei: `medien/stock/${kid}.mp4`, typ: 'video', von: 0, dauer: +(+info.format.duration).toFixed(1), ort: w.ort || 'Philippinen', ort_bestaetigt: !!w.ort_bestaetigt,
         kategorie: w.kategorie || 'natur', beschreibung: w.beschreibung, groesse: `${width}x${height}`, hd: Math.min(width, height) >= 1080, personen: !!w.personen,
         quelle: `Pexels (${seite || w.url})${urheber ? ', Video: ' + urheber : ''}, Pexels-Lizenz`, stock: true, ...(w.personen ? { einverstaendnis: 'Stock-Model-Release laut Pexels; nie als Schüler*innen darstellen' } : {}) });

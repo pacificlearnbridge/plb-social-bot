@@ -71,7 +71,10 @@ function technisch(post, ergebnis, katalog) {
       }
       const w = f.texte.reduce((a, t) => a + woerter(t.text), 0);
       if (w > 22) warn(`Viel Text (${w} Wörter) bei ${f.t}s`);
-      for (const ft of f.fotos) if (ft.vergroesserung > 1.75 && ft.w >= 1000) blocker(`Foto ${ft.quelle} ist ${ft.vergroesserung}-fach vergrößert (Vollbild, max. 1,75)`);
+      for (const ft of f.fotos) if (ft.video) { // Video: Bewegung kaschiert etwas mehr; 1080p quer -> hochkant = 1,78
+          if (ft.vergroesserung > 2.0 && ft.w >= 1000) blocker(`Clip ist ${ft.vergroesserung}-fach vergrößert (max. 2,0)`);
+          else if (ft.vergroesserung > 1.5 && ft.w >= 1000) warn(`Clip ${ft.vergroesserung}-fach vergrößert (Querformat hochkant beschnitten)`);
+        } else if (ft.vergroesserung > 1.75 && ft.w >= 1000) blocker(`Foto ${ft.quelle} ist ${ft.vergroesserung}-fach vergrößert (Vollbild, max. 1,75)`);
         else if (ft.vergroesserung > 2.0) warn(`Foto ${ft.quelle} ${ft.vergroesserung}-fach vergrößert`);
     }
   } else {

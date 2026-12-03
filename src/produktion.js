@@ -33,12 +33,13 @@ function reelPlan(inhalt, katalog) {
     let kamera = KAMERA[sz.kamera] || KAMERA.drift;
     if (dar === 'rahmen') kamera = { von: [1.0, 0, 12], nach: [1.05, 0, -12] };
     if (dar === 'unscharf') kamera = { von: [1.05, 0, 0], nach: [1.12, 0, 0] };
+    if (k?.typ === 'video' && dar === 'vollbild') kamera = { von: [1.02, 0, 0], nach: [1.07, 0, 0] }; // Clip bewegt sich selbst
     if (dar === 'breit') kamera = { ...kamera, von: [Math.min(kamera.von[0], 1.08), kamera.von[1] / 2, 0], nach: [Math.min(kamera.nach[0], 1.08), kamera.nach[1] / 2, 0] };
     return {
       dauer: +(sz.beats * beat).toFixed(3), darstellung: dar, rein: i === 0 ? 'schnitt' : sz.rein,
       drehung: dar === 'rahmen' ? [-1.5, 1.4, -2.4, 2.0, -0.8, 2.6][rahmenNr++ % 6] : undefined,
-      medium: k ? { typ: k.typ === 'video' ? 'video' : 'foto', datei: k.datei, von: k.von || 0, fokus: [sz.fokus_x ?? .5, sz.fokus_y ?? .5] } : undefined,
-      kamera, wackeln: dar === 'vollbild' || dar === 'breit' ? 5 : 2, dimmen: i === 0 ? .32 : .18,
+      medium: k ? { typ: k.typ === 'video' ? 'video' : 'foto', datei: k.datei, von: sz.von_s ?? k.von ?? 0, tempo: sz.tempo, fokus: [sz.fokus_x ?? .5, sz.fokus_y ?? .5] } : undefined,
+      kamera, wackeln: k?.typ === 'video' ? 0 : dar === 'vollbild' || dar === 'breit' ? 5 : 2, dimmen: i === 0 ? .32 : .18,
       texte: (sz.texte || []).map(t => {
         const p = (POS[dar] || POS.vollbild)[t.art] ?? 'mitte';
         return { art: t.art, text: t.text, ab: i === 0 && ['hook', 'label'].includes(t.art) && !t.ab_beats ? (t.art === 'hook' ? -0.3 : 0) : +(t.ab_beats * beat).toFixed(3),

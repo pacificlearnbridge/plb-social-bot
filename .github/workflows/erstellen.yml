@@ -36,6 +36,22 @@ jobs:
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg python3-numpy
           npm install --no-audit --no-fund
           npx playwright install --with-deps chromium
+          (cd remotion && npm ci --no-audit --no-fund)
+      # Videomaterial liegt nie im (öffentlichen) Repo: Schulvideos aus Google Drive, Stock-Clips von Pexels, beides im Actions-Cache.
+      - uses: actions/cache@v4
+        with:
+          path: |
+            medien/schulen
+            medien/stock/*.mp4
+          key: material-v1-${{ hashFiles('medien/stock/wunschliste.json') }}-${{ github.run_id }}
+          restore-keys: material-v1-
+      - name: Videomaterial holen
+        env:
+          DRIVE_CLIPS: ${{ secrets.DRIVE_CLIPS }}
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+        run: |
+          bash tools/drive_holen.sh
+          node tools/material_holen.js
       - name: Posts erstellen
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}

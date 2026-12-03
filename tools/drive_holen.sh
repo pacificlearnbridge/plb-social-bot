@@ -1,10 +1,12 @@
 #!/usr/bin/env bash
-# Lädt Clips aus medien/drive/wunschliste.json (per Link freigegebene Drive-Dateien),
+# Lädt Clips der Partnerschulen aus Google Drive. Die Liste (Drive-IDs) ist vertraulich: sie kommt aus dem
+# Secret DRIVE_CLIPS (GitHub Actions) oder lokal aus medien/drive/wunschliste.json (gitignored), nie aus dem Repo.
 # schneidet Proxys (kurze Seite 1080, 30 fps, ohne Ton, max. 20 s) nach $OUT/clips und
 # Kontaktbögen (6 Frames) nach $OUT/blick. Rohdateien werden danach gelöscht.
 set -uo pipefail
-OUT="${OUT:-drive-material}"; mkdir -p "$OUT/clips" "$OUT/blick"; RAW="$(mktemp -d)"
-node -e 'for (const c of require("./medien/drive/wunschliste.json").clips) console.log([c.id,c.name,c.start||0,c.dauer||20].join(" "))' |
+OUT="${OUT:-medien/schulen}"; mkdir -p "$OUT/clips" "$OUT/blick"; RAW="$(mktemp -d)"
+if [ -z "${DRIVE_CLIPS:-}" ] && [ ! -f medien/drive/wunschliste.json ]; then echo "Keine Drive-Liste (Secret DRIVE_CLIPS fehlt) – Schulvideos werden übersprungen."; exit 0; fi
+node -e 'const l = process.env.DRIVE_CLIPS ? JSON.parse(process.env.DRIVE_CLIPS) : require("./medien/drive/wunschliste.json"); for (const c of l.clips) console.log([c.id,c.name,c.start||0,c.dauer||20].join(" "))' |
 while read -r ID NAME SS T; do
   [ -f "$OUT/clips/$NAME.mp4" ] && continue
   if ! curl -sSL --fail -o "$RAW/$NAME" "https://drive.usercontent.google.com/download?id=$ID&export=download&confirm=t"; then echo "FEHLER Download $NAME"; continue; fi
