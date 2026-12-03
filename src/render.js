@@ -52,11 +52,11 @@ class Renderer {
       const bg = hoch
         ? `[0:v]scale=2160:3840:force_original_aspect_ratio=increase,crop=2160:3840[still]`
         : `[0:v]split[a][b];[a]scale=2160:3840:force_original_aspect_ratio=increase,crop=2160:3840,boxblur=40:2,eq=brightness=-0.12:saturation=1.1[blur];` +
-          `[b]scale=2160:-2[fg];[blur][fg]overlay=0:(H-h)/2+260[still]`;
+          `[b]scale=2160:-2[fg];[blur][fg]overlay=0:(H-h)/2-160[still]`;
       const z = i % 2 ? `'1.10-0.0015*on'` : `'1+0.0015*on'`;
       const d = sek + uebergang;
       execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-loop', '1', '-i', foto, '-i', layer, '-filter_complex',
-        `${bg};[still]zoompan=z=${z}:x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=${Math.ceil(d * fps)}:s=1080x1920:fps=${fps}[v];[v][1:v]overlay=0:0,format=yuv420p`,
+        `${bg};[still]colorbalance=rs=.07:gs=.02:bs=-.07:rm=.04:bm=-.05:rh=.04:bh=-.04,eq=saturation=1.12:contrast=.97[warm];[warm]zoompan=z=${z}:x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=${Math.ceil(d * fps)}:s=1080x1920:fps=${fps}[v];[v][1:v]overlay=0:0,format=yuv420p`,
         '-t', String(d), '-r', String(fps), '-c:v', 'libx264', '-preset', 'medium', '-crf', '20', clip]);
       parts.push(clip); fs.unlinkSync(layer);
     }

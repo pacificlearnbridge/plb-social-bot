@@ -24,14 +24,14 @@ Worum es geht: das Gefühl von Freiheit, Abenteuer und Aufbruch. Eine neue Kultu
 über sich hinauswachsen und dabei richtig gut Englisch lernen, als Investition in Studium und Karriere.
 Hauptzielgruppe sind Gap-Year-Leute (nach Matura oder Studium) und junge Erwachsene, die sich weiterbilden wollen.
 Ziel ist Reichweite und neue Follower: Posts sollen inspirieren, berühren, gespeichert und geteilt werden, nicht verkaufen.
-Stil:
+Stil (orientiert an Bahars eigenem Feed: warm, Golden Hour, Fernweh, Lifestyle, elegante Schreibschrift):
 - Erzähle Momente und Gefühle statt Leistungen aufzuzählen ("Sonnenaufgang auf dem Boot, und du verstehst plötzlich jedes Wort").
 - Erste Zeile ist ein starker Hook, der neugierig macht oder ein Gefühl trifft. Kurze Absätze, wenige, passende Emojis.
 - Am Ende ein leiser Aufruf, der zum Mitmachen einlädt: "Speichern für deine Gap-Year-Liste", "Schick das deiner Reisebegleitung",
   "Mehr über Cebu und Boracay: Link in Bio". Höchstens ein Hinweis auf den Link in Bio.
 - 6 bis 10 Hashtags, Mischung aus groß und nischig (z. B. #GapYear #Auslandsjahr #Backpacking #EnglischLernen #Philippinen #Cebu #Boracay #Reisen #Weiterbildung).
 Strenge Regeln:
-- Kein Verkaufston: keine Wörter wie "buchen", "jetzt anmelden", "Angebot", "alles inklusive", "kostenlose Beratung", keine Leistungslisten mit Häkchen.
+- Kein Verkaufston: keine Wörter wie "buchen", "jetzt anmelden", "Angebot", "alles inklusive", "kostenlose Beratung", keine Preis- oder Leistungstabellen. Kurze Punkte (z. B. "Neue Kultur erleben") sind erlaubt, wenn sie ein Erlebnis beschreiben.
   Leistungen (Unterkunft, Essen, Pool, Visum) nur nebenbei und selten erwähnen, nie als Hauptthema.
 - Fordere nie dazu auf, ein Stichwort zu kommentieren oder eine DM zu schicken.
 - Verwende nur Fakten aus der Faktenliste. Erfinde keine Preise, Zahlen, Statistiken, Fristen, Kundenstimmen oder Zitate echter Personen.
@@ -77,8 +77,11 @@ const FORMATE = {
     schema: obj({ ...BASIS, kicker: s('z. B. "Wusstest du?"'), titel: s('max. 60 Zeichen'), text: s('max. 140 Zeichen'), cta: s('max. 18 Zeichen'), foto_id: s('id') }),
   },
   moment: {
-    info: 'Bildpost "Moment": ein Vollbild-Foto wie aus einem Reisemagazin mit einer einzigen, gefühlvollen Zeile (Freiheit, Abenteuer, Kultur, Wachsen). Kein Verkauf, keine Aufzählung.',
-    schema: obj({ ...BASIS, ort: s('kurz, z. B. "Boracay" oder "Cebu, Philippinen"'), titel: s('eine Zeile mit Gefühl, max. 42 Zeichen'), text: s('optional, ein kurzer Satz, max. 80 Zeichen, sonst leer'), foto_id: s('id, Natur, Meer oder lachende Menschen') }),
+    info: 'Bildpost im Stil des eigenen Feeds: warmes Golden-Hour-Foto, oben ein kurzer Titel in Schreibschrift (kicker) und eine Zeile in Serifenschrift (titel), unten optional 3 bis 4 kurze Punkte in hellen Pillen mit Linien-Icons und ein kleiner Akzent in Schreibschrift (z. B. "Yes, you can!"). Gefühl: Fernweh, Freiheit, Englisch lernen, Kultur, persönliches Wachsen.',
+    schema: obj({ ...BASIS, kicker: s('Schreibschrift, 1 bis 3 Wörter, max. 18 Zeichen, z. B. "Englisch lernen", "Nächster Halt:"'), titel: s('Serifenzeile, max. 32 Zeichen, z. B. "auf den Philippinen?"'),
+      punkte: arr(obj({ text: s('max. 26 Zeichen'), icon: { type: 'string', enum: ['hut', 'haus', 'menschen', 'palme', 'welt', 'herz', 'buch', 'flugzeug', 'sonne', 'stern'] } }), '0 bis 4 Punkte'),
+      akzent: s('optional, Schreibschrift, max. 18 Zeichen, sonst leer'), ausrichtung: { type: 'string', enum: ['links', 'rechts'], description: 'Textseite, dort wo das Foto ruhig ist (Himmel, Meer)' },
+      foto_id: s('id, warmes Licht, Strand, Sonnenuntergang, Palmen oder lachende Menschen') }),
   },
   angebot: {
     info: 'Bildpost Angebot/Aufruf: Leistungen des Sprachaufenthalts und Aufruf zur kostenlosen Beratung (keine Preise).',
