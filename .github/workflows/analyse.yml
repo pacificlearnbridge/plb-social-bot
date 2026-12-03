@@ -1,0 +1,29 @@
+name: Performance holen
+# Jeden Montag: Kennzahlen der veröffentlichten Posts holen und Empfehlungen für den Creative Director ableiten.
+on:
+  schedule:
+    - cron: "0 6 * * 1"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: { group: bot, cancel-in-progress: false }
+jobs:
+  analyse:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: npm install --no-audit --no-fund
+      - name: Kennzahlen holen
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          META_TOKEN: ${{ secrets.META_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+        run: node src/agenten/analyse.js
+      - name: Speichern
+        run: |
+          git config user.name "plb-bot" && git config user.email "bot@users.noreply.github.com"
+          git add strategie && git commit -m "Performance aktualisiert" || echo "nichts Neues"
+          git pull --rebase && git push

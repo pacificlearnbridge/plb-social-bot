@@ -76,9 +76,10 @@ async function igKarussell(urls, text) {
   const c = await api('POST', `/${ig}/media`, { media_type: 'CAROUSEL', children: kinder.join(','), caption: text });
   return igVeroeffentlichen(c.id);
 }
-async function igReel(rel, text) {
+async function igReel(rel, text, coverUrl) {
   const ig = need('IG_USER_ID');
-  const c = await api('POST', `/${ig}/media`, { media_type: 'REELS', upload_type: 'resumable', caption: text, share_to_feed: 'true', thumb_offset: '1500' });
+  // Eigenes Cover (gestalteter Frame mit Hook) statt eines zufälligen Standbilds
+  const c = await api('POST', `/${ig}/media`, { media_type: 'REELS', upload_type: 'resumable', caption: text, share_to_feed: 'true', ...(coverUrl ? { cover_url: coverUrl } : { thumb_offset: '1000' }) });
   const buf = fs.readFileSync(path.resolve(ROOT, rel));
   const up = await fetch(`https://rupload.facebook.com/ig-api-upload/${V}/${c.id}`, { method: 'POST', headers: { Authorization: `OAuth ${TOKEN()}`, offset: '0', file_size: String(buf.length) }, body: buf });
   if (!up.ok) throw new Error('IG Reel Upload: ' + await up.text());
@@ -99,7 +100,9 @@ async function veroeffentliche(post) {
     if (fb) ergebnis.facebook = await fbBeitragMehrereFotos(ids, text);
     if (ig) { const urls = []; for (const id of ids) urls.push(await fbFotoUrl(id)); ergebnis.instagram = await igKarussell(urls, text); }
   } else if (m.typ === 'reel') {
-    if (ig) ergebnis.instagram = await igReel(m.video, text);
+    let coverUrl;
+    if (ig && m.cover) { try { coverUrl = await fbFotoUrl(await fbFoto(m.cover, { veroeffentlicht: false })); } catch (e) { console.log('Cover-Upload fehlgeschlagen, nehme Standbild:', e.message); } }
+    if (ig) ergebnis.instagram = await igReel(m.video, text, coverUrl);
     if (fb) ergebnis.facebook = await fbReel(m.video, text);
   }
   return ergebnis;

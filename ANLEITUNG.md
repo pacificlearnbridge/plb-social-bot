@@ -75,9 +75,16 @@ Dann noch: **Settings** → **Actions** → **General** → ganz unten **Workflo
 
 ## Schritt 7: Testen (5 Minuten)
 
-1. Reiter **Actions** → links **Posts erstellen** → **Run workflow** → bei *Datum* das heutige Datum eintragen (z. B. `2026-12-01`), bei *Format* `tipp` → **Run workflow**. Nach ca. 3 Minuten ist im Ordner `queue/` der Post zu sehen.
-2. Gefällt er dir: **Actions** → **Posts veröffentlichen** → **Run workflow** → bei *sofort* `2026-12-01/1200` eintragen → **Run workflow**.
-3. Nach 1 bis 2 Minuten ist der Post auf Instagram und Facebook. Fertig, ab jetzt läuft alles automatisch.
+1. Reiter **Actions** → links **Posts erstellen** → **Run workflow** → bei *Datum* das heutige Datum eintragen (z. B. `2026-12-05`), bei *Format* `bild` → **Run workflow**. Nach ca. 5 bis 10 Minuten gibt es im Reiter **Issues** ein neues Issue „Freigabe Posts …“ mit Vorschau, Profilraster und Bewertung der Qualitätskontrolle.
+2. Gefällt dir der Post: im Issue rechts bei **Labels** das Label **freigegeben** setzen. Er erscheint dann zur geplanten Uhrzeit.
+3. Sofort testen: **Actions** → **Posts veröffentlichen** → **Run workflow** → bei *sofort* z. B. `2026-12-05/1200` eintragen.
+
+## Im Alltag: nur freigeben
+
+Jeden Abend kommt ein Freigabe-Issue. Label **freigegeben** = wird gepostet, Issue schließen = wird nicht gepostet.
+Posts, die die Qualitätskontrolle nicht bestanden haben, stehen mit Begründung im Issue und werden nie gepostet.
+Wenn du irgendwann ohne Freigabe posten lassen willst, setze in `config.json` `"freigabe_noetig": false`. Das ist bewusst
+deine Entscheidung und sollte erst passieren, wenn die Posts über einige Wochen durchgehend gut waren.
 
 ## Wenn etwas nicht klappt
 

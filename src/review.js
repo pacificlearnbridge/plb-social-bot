@@ -16,16 +16,18 @@ async function gh(method, url, body) {
 const titel = datum => `Freigabe Posts ${datum}`;
 const bildUrl = p => `https://github.com/${REPO}/blob/${BRANCH}/${p}?raw=true`;
 
-async function erstelleFreigabeIssue(datum, posts) {
+async function erstelleFreigabeIssue(datum, posts, raster) {
   if (!REPO || !TOKEN) { console.log('Kein GITHUB_TOKEN, Freigabe-Issue übersprungen'); return; }
   const teile = posts.map(p => {
-    const m = p.medien;
-    const bilder = m.typ === 'reel' ? `![Reel-Titelbild](${bildUrl(m.cover)})\n\n[Video ansehen](${bildUrl(m.video)})`
+    const m = p.medien, q = p.qc;
+    const bilder = m.typ === 'reel' ? `<img src="${bildUrl(m.cover)}" width="220"> <img src="${bildUrl(q.kontaktbogen)}" width="520">\n\n[Video ansehen](${bildUrl(m.video)})`
       : m.typ === 'karussell' ? m.bilder.map(b => `<img src="${bildUrl(b)}" width="220">`).join(' ')
       : `<img src="${bildUrl(m.bild)}" width="360">`;
-    return `## ${p.slot} Uhr · ${p.format}\n\n${bilder}\n\n**Text:**\n\n${p.caption}`;
+    const kopf = p.status === 'geplant' ? `## ${p.slot} Uhr · ${p.format} (${p.vorlage}) · Qualität ${q.gesamt}/100 ✅`
+      : `## ${p.slot} Uhr · NICHT eingeplant · Qualität ${q.gesamt}/100 ❌\n\nDie Qualitätskontrolle hat diesen Post nach ${q.runde} Versuchen abgelehnt. Gründe: ${[...q.blocker, ...(q.anweisungen?.texter || [])].join('; ')}`;
+    return `${kopf}\n\n**Idee:** ${p.idee} (Säule: ${p.saeule})\n\n${bilder}\n\n<details><summary>Bewertung</summary>\n\n${Object.entries(q.punkte).map(([k, v]) => `${k}: ${v}`).join(' · ')}\n\n${q.begruendung}\n\n${q.hinweise?.length ? 'Hinweise: ' + q.hinweise.join('; ') : ''}\n</details>\n\n**Text:**\n\n${p.caption}`;
   });
-  const body = `Hier sind die Posts für **${datum}**.\n\n✅ Passt alles? Rechts bei **Labels** das Label **freigegeben** setzen.\n❌ Nicht posten? Issue einfach schließen.\n\n` + teile.join('\n\n---\n\n');
+  const body = `Hier sind die Posts für **${datum}**.\n\n${raster ? `**So sieht das Profil danach aus:**\n\n<img src="${bildUrl(raster)}" width="540">\n\n` : ''}✅ Passt alles? Rechts bei **Labels** das Label **freigegeben** setzen.\n❌ Nicht posten? Issue einfach schließen.\n\n` + teile.join('\n\n---\n\n');
   try { await gh('POST', `/repos/${REPO}/labels`, { name: 'freigegeben', color: '0d9488' }); } catch { /* existiert schon */ }
   const issue = await gh('POST', `/repos/${REPO}/issues`, { title: titel(datum), body });
   console.log('Freigabe-Issue:', issue.html_url);
