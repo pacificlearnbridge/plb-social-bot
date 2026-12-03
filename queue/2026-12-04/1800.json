@@ -1,47 +1,17 @@
 {
   "datum": "2026-12-04",
   "slot": "18:00",
-  "format": "angebot",
-  "zielgruppe": "Familien (Eltern mit Kindern)",
-  "thema": "Familien-Sprachreise in den Sommerferien schon im Advent planen",
-  "caption": "Was wäre, wenn eure Familie nächsten Sommer gemeinsam Englisch lernt, unter Palmen? 🌴\n\nWährend draußen der Advent beginnt, ist jetzt der perfekte Moment, um den Sommer zu planen. Kekse backen, Kalender aufmachen und gemeinsam träumen ✨\n\nAuf den Philippinen ist Englisch neben Filipino Amtssprache. Ihr hört und sprecht es also nicht nur im Unterricht, sondern den ganzen Tag.\n\nDas erwartet euch in Cebu oder Boracay:\n📚 Einzelunterricht (1:1) und Kleingruppen, für alle Altersgruppen\n🏡 Zimmer direkt am Campus, einzeln oder geteilt\n🍽️ 3 Mahlzeiten am Tag als Buffet, 7 Tage die Woche\n🏊 Pool, Gym, Freizeitraum, Bibliothek und Krankenstation kostenlos nutzen\n📝 Studienerlaubnis und Visumverlängerung werden für euch erledigt\n\nUnd am Wochenende? Strände, tropische Natur und Ausflüge, gemeinsam mit Mitschülern aus der ganzen Welt 🌏\n\nStart ist das ganze Jahr möglich, ab 4 Wochen. Ideal also für die Sommerferien.\n\nBahar berät euch persönlich, auf Deutsch und kostenlos. Welche Schule passt zu euren Kindern, welcher Kurs zu euch?\n\n👉 Kommentiere FAMILIE oder schreib uns über den Link in Bio. Und speichern nicht vergessen, für den nächsten Familienrat! 💛\n\n#Sprachreise #EnglischLernen #Familienurlaub #SprachreiseFamilie #Philippinen #Cebu #Boracay #Auslandsaufenthalt #Sommerferien",
+  "format": "moment",
+  "zielgruppe": "Gap Year nach der Matura (18 bis 21 Jahre)",
+  "thema": "Gap Year auf den Philippinen: was dich erwartet",
+  "caption": "Manche Entscheidungen fühlen sich zuerst verrückt an und später wie das Beste, was du je gemacht hast. 🌅\n\nEin Gap Year auf den Philippinen heißt: morgens Englisch lernen, nachmittags Inseln entdecken und abends mit Menschen aus der ganzen Welt den Sonnenuntergang anschauen.\n\nDu wirst mutiger, offener und sprichst plötzlich ganz selbstverständlich Englisch. ✨\n\n🔖 Speichern für später\n📤 Schick das der Person, die mitkommen würde\n\nMehr über Cebu und Boracay: Link in Bio\n\n#GapYear #Fernweh #Sprachreise #EnglischLernen #Philippinen #Boracay #Cebu #Auslandsjahr #NachDerMatura",
   "medien": {
     "typ": "bild",
     "bild": "queue/2026-12-04/1800.jpg"
   },
   "fotos": [
-    "cebu-cg-sparta-pool-gruppe"
+    "boracay-sonnenuntergang"
   ],
   "status": "geplant",
-  "erstellt": "2026-12-03T07:02:48.605Z",
-  "tokens": {
-    "input_tokens": 7163,
-    "cache_creation_input_tokens": 0,
-    "cache_read_input_tokens": 0,
-    "cache_creation": {
-      "ephemeral_5m_input_tokens": 0,
-      "ephemeral_1h_input_tokens": 0
-    },
-    "iterations": [
-      {
-        "input_tokens": 7163,
-        "output_tokens": 1441,
-        "cache_read_input_tokens": 0,
-        "cache_creation_input_tokens": 0,
-        "cache_creation": {
-          "ephemeral_5m_input_tokens": 0,
-          "ephemeral_1h_input_tokens": 0
-        },
-        "type": "message",
-        "model": null
-      }
-    ],
-    "output_tokens": 1441,
-    "output_tokens_details": {
-      "thinking_tokens": 529
-    },
-    "service_tier": "standard",
-    "inference_geo": "global",
-    "speed": "standard"
-  }
+  "erstellt": "2026-12-03T07:02:48.605Z"
 }

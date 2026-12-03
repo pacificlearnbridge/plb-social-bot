@@ -20,6 +20,14 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
+      - name: Schlüssel prüfen
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: |
+          if [ -z "$ANTHROPIC_API_KEY" ] && [ -z "$PLB_DEMO" ]; then
+            echo "::error title=Secret ANTHROPIC_API_KEY fehlt::Im Repo unter Settings > Secrets and variables > Actions das Secret ANTHROPIC_API_KEY anlegen (siehe ANLEITUNG.md, Schritt 1 und 6)."
+            exit 1
+          fi
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
