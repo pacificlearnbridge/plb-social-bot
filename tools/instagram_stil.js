@@ -15,6 +15,10 @@ async function laden(url, ziel) { const r = await fetch(url); if (!r.ok) throw n
 const ff = args => execFileSync('ffmpeg', ['-y', '-loglevel', 'error', ...args]);
 
 (async () => {
+  if (!process.env.META_TOKEN || !process.env.IG_USER_ID) {
+    console.log('::warning title=Meta-Secrets fehlen::META_TOKEN und IG_USER_ID sind noch nicht eingetragen (ANLEITUNG.md, Schritte 2 bis 6). Nichts geholt.');
+    return;
+  }
   const anzahl = Number(process.argv[2] || 25);
   fs.mkdirSync(OUT, { recursive: true });
   const fields = 'id,caption,media_type,media_product_type,media_url,thumbnail_url,permalink,timestamp,like_count,comments_count';
