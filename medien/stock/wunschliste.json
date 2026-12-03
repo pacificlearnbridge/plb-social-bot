@@ -1,0 +1,21 @@
+[
+  { "url": "https://www.pexels.com/video/idyllic-turquoise-waters-of-boracay-beach-36658255/", "ort": "Boracay", "beschreibung": "Türkises Wasser am Strand von Boracay (laut Pexels-Titel)", "kategorie": "insel" },
+  { "url": "https://www.pexels.com/video/aerial-view-of-tropical-boats-on-crystal-waters-36658257/", "ort": "Boracay", "beschreibung": "Drohne: Auslegerboote auf klarem Wasser", "kategorie": "insel" },
+  { "url": "https://www.pexels.com/video/a-beach-with-several-sailboats-on-it-28399621/", "ort": "Boracay", "beschreibung": "Strand mit mehreren Segelbooten (Paraw)", "kategorie": "insel" },
+  { "url": "https://www.pexels.com/video/a-sail-boat-on-a-clear-water-4096040/", "ort": "Philippinen", "beschreibung": "Segelboot auf klarem Wasser", "kategorie": "insel" },
+  { "url": "https://www.pexels.com/video/tropical-beachfront-resort-view-from-boat-35659845/", "ort": "Philippinen", "beschreibung": "Blick vom Boot auf einen tropischen Strand", "kategorie": "ausflug" },
+  { "url": "https://www.pexels.com/video/a-view-of-the-ocean-from-a-beach-28160201/", "ort": "Philippinen", "beschreibung": "Blick vom Strand aufs Meer", "kategorie": "insel" },
+  { "url": "https://www.pexels.com/video/stunning-aerial-view-of-malapascua-island-38126391/", "ort": "Cebu", "ort_bestaetigt": true, "beschreibung": "Drohne: Malapascua (Insel vor Cebu)", "kategorie": "insel" },
+  { "url": "https://www.pexels.com/video/aerial-view-of-moalboal-s-beautiful-coastline-38506234/", "ort": "Cebu", "ort_bestaetigt": true, "beschreibung": "Drohne: Küste von Moalboal (Cebu)", "kategorie": "insel" },
+  { "url": "https://www.pexels.com/video/waterfalls-in-cebu-19128130/", "ort": "Cebu", "ort_bestaetigt": true, "beschreibung": "Wasserfall auf Cebu", "kategorie": "natur" },
+  { "url": "https://www.pexels.com/video/drone-view-of-cebu-city-in-the-republic-of-the-philippines-13390651/", "ort": "Cebu", "ort_bestaetigt": true, "beschreibung": "Drohne: Cebu City", "kategorie": "sonstiges" },
+  { "url": "https://www.pexels.com/video/the-port-of-cebu-at-sunset-11153513/", "ort": "Cebu", "ort_bestaetigt": true, "beschreibung": "Hafen von Cebu im Sonnenuntergang", "kategorie": "sonstiges" },
+  { "url": "https://www.pexels.com/video/boat-chasing-19128114/", "ort": "Cebu", "beschreibung": "Fahrt im Boot, Boot hinterher", "kategorie": "ausflug" },
+  { "url": "https://www.pexels.com/video/authentic-philippine-jeepney-and-street-scene-36306510/", "ort": "Philippinen", "beschreibung": "Jeepney und Straßenszene", "kategorie": "sonstiges", "personen": true },
+  { "url": "https://www.pexels.com/video/aerial-view-of-philippines-coastal-landscape-at-sunset-36758176/", "ort": "Philippinen", "beschreibung": "Drohne: Küste im Sonnenuntergang", "kategorie": "insel" },
+  { "url": "https://www.pexels.com/video/view-from-sailboat-near-shore-11306952/", "ort": "Philippinen", "beschreibung": "Blick vom Segelboot auf die Küste", "kategorie": "ausflug" },
+  { "url": "https://www.pexels.com/video/aerial-view-of-clouds-through-airplane-window-34467289/", "ort": "unterwegs", "beschreibung": "Wolken durchs Flugzeugfenster", "kategorie": "sonstiges" },
+  { "url": "https://www.pexels.com/video/view-of-sunset-from-an-airplane-in-flight-3740041/", "ort": "unterwegs", "beschreibung": "Sonnenuntergang aus dem Flugzeug", "kategorie": "sonstiges" },
+  { "url": "https://www.pexels.com/video/airplane-takeoff-view-with-rain-on-window-35839565/", "ort": "unterwegs", "beschreibung": "Start bei Regen, Tropfen am Fenster (Abflug aus dem grauen Winter)", "kategorie": "sonstiges" },
+  { "url": "https://www.pexels.com/video/raindrops-on-a-plane-window-during-a-flight-13879888/", "ort": "unterwegs", "beschreibung": "Regentropfen am Flugzeugfenster", "kategorie": "sonstiges" }
+]
