@@ -3,11 +3,15 @@
   "private": true,
   "description": "Automatischer Instagram/Facebook-Bot für Pacific Learn Bridge",
   "scripts": {
-    "erstellen": "node src/generate.js",
+    "erstellen": "node src/pipeline.js",
     "posten": "node src/publish.js",
-    "vorschau": "node src/generate.js --vorschau"
+    "vorschau": "node src/pipeline.js --vorschau",
+    "testlauf": "node tools/testlauf.js",
+    "analyse": "node src/agenten/analyse.js"
   },
-  "engines": { "node": ">=20" },
+  "engines": {
+    "node": ">=20"
+  },
   "dependencies": {
     "@anthropic-ai/sdk": "latest",
     "playwright": "latest"

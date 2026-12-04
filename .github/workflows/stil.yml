@@ -1,0 +1,28 @@
+name: Instagram-Stil holen
+# Holt die bereits veröffentlichten Instagram-Posts nach stil/instagram/, damit der Bot sich am eigenen Stil orientiert.
+on:
+  workflow_dispatch:
+  push:
+    branches: ["claude/**"]
+    paths: ["tools/instagram_stil.js", ".github/workflows/stil.yml"]
+permissions:
+  contents: write
+jobs:
+  holen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - name: Posts holen
+        env:
+          META_TOKEN: ${{ secrets.META_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+        run: node tools/instagram_stil.js 25
+      - name: Speichern
+        run: |
+          git config user.name "plb-bot" && git config user.email "bot@users.noreply.github.com"
+          git add stil && git commit -m "Instagram-Stil geholt" || echo "nichts Neues"
+          git pull --rebase && git push

@@ -1,19 +1,44 @@
 {
   "zeitzone": "Europe/Vienna",
-  "slots": ["12:00", "18:00"],
+  "slots": [
+    "12:00",
+    "18:00"
+  ],
   "wochenplan": {
-    "montag":     ["reel", "tipp"],
-    "dienstag":   ["karussell", "destination"],
-    "mittwoch":   ["reel", "fakt"],
-    "donnerstag": ["karussell", "campus"],
-    "freitag":    ["reel", "angebot"],
-    "samstag":    ["karussell", "destination"],
-    "sonntag":    ["reel", "tipp"]
+    "montag": [
+      "reel",
+      "karussell"
+    ],
+    "dienstag": [
+      "bild",
+      "reel"
+    ],
+    "mittwoch": [
+      "reel",
+      "karussell"
+    ],
+    "donnerstag": [
+      "karussell",
+      "reel"
+    ],
+    "freitag": [
+      "reel",
+      "bild"
+    ],
+    "samstag": [
+      "bild",
+      "reel"
+    ],
+    "sonntag": [
+      "reel",
+      "karussell"
+    ]
   },
-  "freigabe_noetig": false,
+  "freigabe_noetig": true,
   "instagram": true,
   "facebook": true,
   "modell": "claude-opus-5-5",
   "graph_version": "v23.0",
-  "website": "pacificlearnbridge.com"
+  "website": "pacificlearnbridge.com",
+  "_hinweis": "freigabe_noetig erst auf false setzen, wenn Bahar autonomes Posten ausdrücklich freigibt (siehe brand-guidelines.md, Abschnitt 5)."
 }

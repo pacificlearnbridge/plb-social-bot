@@ -1,0 +1,90 @@
+{
+  "_hinweis": "Testinhalte im Format des Texter-Agenten (von Claude im Umbau-Thread geschrieben, nicht vom laufenden Bot). Rendern: npm run testlauf",
+  "posts": [
+    {
+      "brief": { "slot": "A", "saeule": "lifestyle", "format": "bild", "vorlage": "titelbild", "idee": "Lernen und Inselleben fühlen sich nicht wie zwei Welten an." },
+      "inhalt": {
+        "layout": "titelbild", "label": "Philippinen · Wochenende", "titel": "Irgendwo zwischen *Vokabeln* und Inselhopping.", "text": "", "notiz": "", "quelle": "", "ton": "hell",
+        "foto_id": "boracay-luftbild", "fokus_x": 0.62, "fokus_y": 0.5,
+        "hook": "Irgendwo zwischen Vokabeln und Inselhopping.",
+        "caption": "Unter der Woche: Vokabeln, Grammatik, 1:1-Unterricht.\nAm Wochenende: Sandbank, Auslegerboot, Salzwasser in den Haaren.\n\nDas Schöne an einem Sprachaufenthalt auf den Philippinen: Es fühlt sich nicht wie zwei Welten an. Du bestellst dein Mittagessen auf Englisch, fragst auf Englisch nach dem Weg, lachst auf Englisch mit Leuten aus anderen Ländern. Und irgendwann merkst du, dass du nicht mehr übersetzt.\n\nSpeichern für die Gap-Year-Planung 🌴\n\n#GapYear #EnglischLernen #Philippinen #Sprachreise #Auslandsaufenthalt"
+      }
+    },
+    {
+      "brief": { "slot": "B", "saeule": "bildung", "format": "karussell", "vorlage": "lektion-karussell", "idee": "Typische Fehler von Deutschsprachigen, mit Humor und ohne Belehrung." },
+      "inhalt": {
+        "folien": [
+          { "layout": "statement", "label": "Englisch · Selbsttest", "titel": "Fünf Sätze, die dich auf Englisch *sofort* verraten.", "text": "Keine Sorge, die sagen fast alle. Wisch dich durch.", "falsch": "", "richtig": "", "warum": "", "notiz": "", "quelle": "", "ton": "dunkel", "foto_id": "cebu-cg-banilad-tafel", "fokus_x": 0.55, "fokus_y": 0.4 },
+          { "layout": "lektion", "label": "", "titel": "", "text": "", "falsch": "I become a coffee.", "richtig": "Can I *get* a coffee?", "warum": "„become“ heißt „werden“. Im Café verwandelst du dich damit gerade selbst in einen Kaffee.", "notiz": "", "quelle": "", "ton": "hell", "foto_id": "", "fokus_x": 0.5, "fokus_y": 0.5 },
+          { "layout": "lektion", "label": "", "titel": "", "text": "", "falsch": "I'm here since two weeks.", "richtig": "I've *been* here for two weeks.", "warum": "Zeitraum: for (for two weeks). Zeitpunkt: since (since Monday). Und dazu das Present Perfect.", "notiz": "", "quelle": "", "ton": "hell", "foto_id": "", "fokus_x": 0.5, "fokus_y": 0.5 },
+          { "layout": "lektion", "label": "", "titel": "", "text": "", "falsch": "Can you borrow me your charger?", "richtig": "Can you *lend* me your charger?", "warum": "borrow = sich etwas ausleihen. lend = jemandem etwas leihen.", "notiz": "", "quelle": "", "ton": "hell", "foto_id": "", "fokus_x": 0.5, "fokus_y": 0.5 },
+          { "layout": "lektion", "label": "", "titel": "", "text": "", "falsch": "Let me make a photo.", "richtig": "Let me *take* a photo.", "warum": "Fotos werden auf Englisch „genommen“: take a photo, take a picture.", "notiz": "", "quelle": "", "ton": "hell", "foto_id": "", "fokus_x": 0.5, "fokus_y": 0.5 },
+          { "layout": "lektion", "label": "", "titel": "", "text": "", "falsch": "How do you call this?", "richtig": "*What* do you call this?", "warum": "Nach einem Namen fragst du mit „what“. „How do you call this?“ klingt, als wolltest du es anrufen.", "notiz": "", "quelle": "", "ton": "hell", "foto_id": "", "fokus_x": 0.5, "fokus_y": 0.5 },
+          { "layout": "schluss", "label": "", "titel": "Speichern. Und beim nächsten Gespräch *ausprobieren.*", "text": "Am schnellsten lernt man Englisch dort, wo man es jeden Tag braucht.", "falsch": "", "richtig": "", "warum": "", "notiz": "", "quelle": "", "ton": "dunkel", "foto_id": "cebu-cia-campus", "fokus_x": 0.5, "fokus_y": 0.6 }
+        ],
+        "hook": "Fünf Sätze, die dich auf Englisch sofort verraten.",
+        "caption": "Fünf Sätze, die fast alle Deutschsprachigen schon mal gesagt haben. Ehrlich.\n\nDas sind keine dummen Fehler, sondern deutsche Grammatik in englischen Wörtern. Im Unterricht fallen sie selten auf, im echten Gespräch sofort.\n\nSpeichern und an jemanden schicken, der immer noch „I become a coffee“ sagt.\n\n#EnglischLernen #Englisch #Sprachreise #GapYear"
+      }
+    },
+    {
+      "brief": { "slot": "C", "saeule": "vertrauen", "format": "bild", "vorlage": "rahmen", "idee": "Echter Abschlusstag an einer Partnerschule: was bleibt, ist mehr als das Zertifikat." },
+      "inhalt": {
+        "layout": "rahmen", "label": "Boracay · Abschlusstag", "titel": "Ein Zertifikat in der Hand. *Und ganz viele Geschichten im Kopf.*", "text": "", "notiz": "echter Moment", "quelle": "Foto: Partnerschule Boracay Coco", "ton": "hell",
+        "foto_id": "boracay-coco-abschluss", "fokus_x": 0.5, "fokus_y": 0.3,
+        "hook": "Ein Zertifikat in der Hand. Und ganz viele Geschichten im Kopf.",
+        "caption": "Abschlusstag an unserer Partnerschule auf Boracay.\n\nAm Ende eines Sprachaufenthalts gibt es ein Zertifikat, und das kommt in den Lebenslauf. Was nicht in den Lebenslauf passt: die erste Unterhaltung ohne Nachdenken, die Leute aus anderen Ländern, die plötzlich Freunde sind, und das Gefühl, das allein geschafft zu haben.\n\nMehr über die Schulen auf Cebu und Boracay: Link in Bio\n\n#Sprachreise #Boracay #EnglischLernen #Auslandserfahrung"
+      }
+    },
+    {
+      "brief": { "slot": "D", "saeule": "lifestyle", "format": "reel", "vorlage": "tagebuch", "idee": "POV: ein ganz normaler Tag auf den Philippinen, in Zeitstempeln." },
+      "inhalt": {
+        "bpm": 100, "stimmung": "warm",
+        "szenen": [
+          { "beats": 3, "darstellung": "breit", "foto_id": "boracay-luftbild", "fokus_x": 0.6, "fokus_y": 0.5, "kamera": "push-in", "rein": "schnitt",
+            "texte": [ { "art": "hook", "text": "POV: Dein Wecker klingelt. *Auf den Philippinen.*", "ab_beats": 0 } ] },
+          { "beats": 2, "darstellung": "rahmen", "foto_id": "cebu-cia-mensa2", "fokus_x": 0.5, "fokus_y": 0.5, "kamera": "drift", "rein": "whip",
+            "texte": [ { "art": "zeit", "text": "07:30", "ab_beats": 0 }, { "art": "zeile", "text": "Frühstück. Smalltalk auf Englisch.", "ab_beats": 0.5 } ] },
+          { "beats": 3, "darstellung": "rahmen", "foto_id": "cebu-cg-banilad-tafel", "fokus_x": 0.55, "fokus_y": 0.4, "kamera": "push-in", "rein": "schnitt",
+            "texte": [ { "art": "zeit", "text": "09:00", "ab_beats": 0 }, { "art": "zeile", "text": "1:1-Unterricht. Keine Ausreden.", "ab_beats": 0.5 } ] },
+          { "beats": 2, "darstellung": "breit", "foto_id": "cebu-cia-pool", "fokus_x": 0.45, "fokus_y": 0.6, "kamera": "pan-rechts", "rein": "whip",
+            "texte": [ { "art": "zeit", "text": "12:30", "ab_beats": 0 }, { "art": "zeile", "text": "Mittagspause am Pool.", "ab_beats": 0.5 } ] },
+          { "beats": 3, "darstellung": "rahmen", "foto_id": "cebu-cg-sparta-pool-gruppe", "fokus_x": 0.5, "fokus_y": 0.45, "kamera": "drift", "rein": "schnitt",
+            "texte": [ { "art": "zeit", "text": "16:00", "ab_beats": 0 }, { "art": "zeile", "text": "Neue Freunde. Von überall.", "ab_beats": 0.5 } ] },
+          { "beats": 1, "darstellung": "rahmen", "foto_id": "cebu-felsbucht", "kamera": "drift", "rein": "zoom", "texte": [ { "art": "zeit", "text": "Samstag", "ab_beats": 0 } ] },
+          { "beats": 1, "darstellung": "rahmen", "foto_id": "cebu-walhaie", "kamera": "drift", "rein": "schnitt", "texte": [ { "art": "zeit", "text": "Samstag", "ab_beats": 0 } ] },
+          { "beats": 1, "darstellung": "rahmen", "foto_id": "cebu-wasserfall", "kamera": "drift", "rein": "schnitt", "texte": [ { "art": "zeit", "text": "Samstag", "ab_beats": 0 } ] },
+          { "beats": 1, "darstellung": "rahmen", "foto_id": "cebu-lagune", "kamera": "drift", "rein": "schnitt", "texte": [ { "art": "zeit", "text": "Samstag", "ab_beats": 0 } ] },
+          { "beats": 4, "darstellung": "rahmen", "foto_id": "boracay-sonnenuntergang", "fokus_x": 0.5, "fokus_y": 0.5, "kamera": "push-in", "rein": "blitz",
+            "texte": [ { "art": "zeit", "text": "18:04", "ab_beats": 0 }, { "art": "gross", "text": "Und irgendwann denkst du *auf Englisch.*", "ab_beats": 0.5 } ] },
+          { "beats": 4, "darstellung": "ende", "foto_id": "", "kamera": "drift", "rein": "schnitt",
+            "texte": [ { "art": "abschluss", "text": "Wie würde *dein* Tag aussehen?", "ab_beats": 0 }, { "art": "label", "text": "Cebu & Boracay · Link in Bio", "ab_beats": 1 } ] }
+        ],
+        "hook": "POV: Dein Wecker klingelt. Auf den Philippinen.",
+        "caption": "So sieht ein ganz normaler Tag aus, wenn du Englisch auf den Philippinen lernst.\n\nVormittags 1:1-Unterricht, mittags Pool, nachmittags Leute aus aller Welt. Und am Wochenende nur eine Frage: Wasserfall oder Insel?\n\nWie würde dein Tag aussehen? Mehr dazu: Link in Bio\n\n#GapYear #EnglischLernen #Cebu #Philippinen #Sprachreise"
+      }
+    },
+    {
+      "brief": { "slot": "E", "saeule": "bildung", "format": "reel", "vorlage": "lektion", "idee": "Drei Sätze, an denen man Deutschsprachige erkennt: falsch wird durchgestrichen, richtig steigt auf." },
+      "inhalt": {
+        "bpm": 96, "stimmung": "leicht",
+        "szenen": [
+          { "beats": 3, "darstellung": "breit", "foto_id": "cebu-cg-banilad-gruppe2", "fokus_x": 0.5, "fokus_y": 0.4, "kamera": "push-in", "rein": "schnitt",
+            "texte": [ { "art": "hook", "text": "3 Sätze, die dich auf Englisch *sofort* verraten.", "ab_beats": 0 } ] },
+          { "beats": 6, "darstellung": "unscharf", "foto_id": "cebu-cg-banilad-cafe", "kamera": "drift", "rein": "zoom",
+            "texte": [ { "art": "label", "text": "01 / 03", "ab_beats": 0 }, { "art": "falsch", "text": "I become a coffee.", "ab_beats": 0 },
+                       { "art": "richtig", "text": "Can I *get* a coffee?", "ab_beats": 2 }, { "art": "zeile", "text": "„become“ heißt „werden“, nicht „bekommen“.", "ab_beats": 3.5 } ] },
+          { "beats": 6, "darstellung": "unscharf", "foto_id": "cebu-cg-sparta-klasse", "kamera": "drift", "rein": "whip",
+            "texte": [ { "art": "label", "text": "02 / 03", "ab_beats": 0 }, { "art": "falsch", "text": "I'm here since two weeks.", "ab_beats": 0 },
+                       { "art": "richtig", "text": "I've *been* here for two weeks.", "ab_beats": 2 }, { "art": "zeile", "text": "Zeitraum: for. Zeitpunkt: since.", "ab_beats": 3.5 } ] },
+          { "beats": 6, "darstellung": "unscharf", "foto_id": "cebu-cia-lounge", "kamera": "drift", "rein": "whip",
+            "texte": [ { "art": "label", "text": "03 / 03", "ab_beats": 0 }, { "art": "falsch", "text": "Can you borrow me your charger?", "ab_beats": 0 },
+                       { "art": "richtig", "text": "Can you *lend* me your charger?", "ab_beats": 2 }, { "art": "zeile", "text": "borrow = sich etwas leihen. lend = jemandem etwas leihen.", "ab_beats": 3.5 } ] },
+          { "beats": 4, "darstellung": "ende", "foto_id": "", "kamera": "drift", "rein": "schnitt",
+            "texte": [ { "art": "abschluss", "text": "Speichern. Und beim nächsten Gespräch *ausprobieren.*", "ab_beats": 0 }, { "art": "label", "text": "Englisch lernen auf Cebu & Boracay · Link in Bio", "ab_beats": 1 } ] }
+        ],
+        "hook": "3 Sätze, die dich auf Englisch sofort verraten.",
+        "caption": "Drei Sätze, die fast alle Deutschsprachigen schon mal gesagt haben.\n\nKein Grund zur Panik: Das ist deutsche Grammatik in englischen Wörtern. Wer sie einmal bemerkt hat, hört sie überall. Am schnellsten verschwinden sie übrigens dort, wo man den ganzen Tag Englisch spricht.\n\nSpeichern für dein nächstes Gespräch auf Englisch.\n\n#EnglischLernen #Englisch #Sprachreise #GapYear"
+      }
+    }
+  ]
+}

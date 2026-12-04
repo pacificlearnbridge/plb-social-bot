@@ -1,0 +1,243 @@
+{
+ "_hinweis": "Creator-Look (04.12.2026): rohe Handy-Clips, App-Text, kein Logo-Abspann. Du-Perspektive, keine erfundene Schülerin.",
+ "posts": [
+  {
+   "brief": {
+    "slot": "C1-pov-meme",
+    "saeule": "trends",
+    "format": "reel",
+    "vorlage": "pov",
+    "idee": "POV-Meme: das Gap Year, in dem man 'nur kurz Englisch lernen' wollte."
+   },
+   "inhalt": {
+    "look": "creator",
+    "bpm": 120,
+    "stimmung": "energie",
+    "szenen": [
+     {
+      "beats": 6,
+      "darstellung": "vollbild",
+      "foto_id": "coco-img2122",
+      "rein": "schnitt",
+      "texte": [
+       {
+        "art": "kasten",
+        "text": "pov: du wolltest im gap year „nur kurz“ englisch lernen",
+        "ab_beats": 0
+       }
+      ]
+     },
+     {
+      "beats": 4,
+      "darstellung": "vollbild",
+      "foto_id": "coco-rundgang",
+      "von_s": 3.8,
+      "rein": "schnitt",
+      "texte": [
+       {
+        "art": "kasten",
+        "text": "tag 1: okay… das ist die schule??",
+        "ab_beats": 0
+       }
+      ]
+     },
+     {
+      "beats": 4,
+      "darstellung": "vollbild",
+      "foto_id": "coco-img5106",
+      "von_s": 1.5,
+      "rein": "schnitt",
+      "texte": [
+       {
+        "art": "kasten",
+        "text": "mittagspause: hase streicheln am koi-teich",
+        "ab_beats": 0
+       }
+      ]
+     },
+     {
+      "beats": 4,
+      "darstellung": "vollbild",
+      "foto_id": "coco-tauchen",
+      "von_s": 6,
+      "rein": "schnitt",
+      "texte": [
+       {
+        "art": "kasten",
+        "text": "wochenende: tauchen am wrack",
+        "ab_beats": 0
+       }
+      ]
+     },
+     {
+      "beats": 4,
+      "darstellung": "vollbild",
+      "foto_id": "coco-img5464",
+      "rein": "schnitt",
+      "texte": [
+       {
+        "art": "kasten",
+        "text": "nach dem unterricht einfach raus",
+        "ab_beats": 0
+       }
+      ]
+     },
+     {
+      "beats": 7,
+      "darstellung": "vollbild",
+      "foto_id": "coco-rundgang",
+      "von_s": 23.8,
+      "rein": "schnitt",
+      "texte": [
+       {
+        "art": "kasten",
+        "text": "woche 6: wie storniert man nochmal einen rückflug 🫠",
+        "ab_beats": 0
+       }
+      ],
+      "tempo": 0.5
+     }
+    ],
+    "hook": "pov: du wolltest im gap year nur kurz englisch lernen",
+    "caption": "der plan war: 4 wochen englisch. der plan hat nicht überlebt 🌴\n\nvormittags unterricht auf boracay, nachmittags alles andere.\n\ninfos: link in bio\n\n#gapyear #boracay #englischlernen"
+   }
+  },
+  {
+   "brief": {
+    "slot": "C2-tages-vlog",
+    "saeule": "lifestyle",
+    "format": "reel",
+    "vorlage": "tagebuch",
+    "idee": "Ein ganz normaler Dienstag, Vlog mit Uhrzeit-Untertiteln, schnelle Handy-Schnitte."
+   },
+   "inhalt": {
+    "look": "creator",
+    "bpm": 116,
+    "stimmung": "warm",
+    "szenen": [
+     {
+      "beats": 5,
+      "darstellung": "vollbild",
+      "foto_id": "coco-rundgang",
+      "von_s": 12.8,
+      "rein": "schnitt",
+      "texte": [
+       {
+        "art": "kasten",
+        "text": "ein ganz normaler dienstag in deiner sprachschule auf boracay",
+        "ab_beats": 0
+       },
+       {
+        "art": "untertitel",
+        "text": "7:00 aufwachen",
+        "ab_beats": 1
+       }
+      ],
+      "tempo": 0.5
+     },
+     {
+      "beats": 3,
+      "darstellung": "vollbild",
+      "foto_id": "coco-rundgang",
+      "von_s": 14.0,
+      "rein": "schnitt",
+      "texte": [
+       {
+        "art": "untertitel",
+        "text": "7:30 frühstück",
+        "ab_beats": 0
+       }
+      ]
+     },
+     {
+      "beats": 3,
+      "darstellung": "vollbild",
+      "foto_id": "coco-rundgang",
+      "von_s": 8.5,
+      "rein": "schnitt",
+      "texte": [
+       {
+        "art": "untertitel",
+        "text": "8:30 ab zum unterricht",
+        "ab_beats": 0
+       }
+      ]
+     },
+     {
+      "beats": 3,
+      "darstellung": "vollbild",
+      "foto_id": "coco-img5106",
+      "von_s": 3,
+      "rein": "schnitt",
+      "texte": [
+       {
+        "art": "untertitel",
+        "text": "12:30 mittagspause",
+        "ab_beats": 0
+       }
+      ]
+     },
+     {
+      "beats": 3,
+      "darstellung": "vollbild",
+      "foto_id": "coco-rundgang",
+      "von_s": 5.2,
+      "rein": "schnitt",
+      "texte": [
+       {
+        "art": "untertitel",
+        "text": "15:00 pool",
+        "ab_beats": 0
+       }
+      ]
+     },
+     {
+      "beats": 3,
+      "darstellung": "vollbild",
+      "foto_id": "coco-rundgang",
+      "von_s": 18.3,
+      "rein": "schnitt",
+      "texte": [
+       {
+        "art": "untertitel",
+        "text": "16:30 gym (manchmal)",
+        "ab_beats": 0
+       }
+      ]
+     },
+     {
+      "beats": 3,
+      "darstellung": "vollbild",
+      "foto_id": "coco-img5464",
+      "von_s": 1,
+      "rein": "schnitt",
+      "texte": [
+       {
+        "art": "untertitel",
+        "text": "18:00 raus auf die insel",
+        "ab_beats": 0
+       }
+      ]
+     },
+     {
+      "beats": 6,
+      "darstellung": "vollbild",
+      "foto_id": "coco-rundgang",
+      "von_s": 23.8,
+      "rein": "schnitt",
+      "texte": [
+       {
+        "art": "untertitel",
+        "text": "und morgen? same.",
+        "ab_beats": 0
+       }
+      ],
+      "tempo": 0.55
+     }
+    ],
+    "hook": "ein ganz normaler dienstag in deiner sprachschule auf boracay",
+    "caption": "so sieht ein dienstag aus, wenn deine sprachschule auf boracay ist ☀️\n\nwelche uhrzeit wäre deine?\n\ninfos: link in bio\n\n#boracay #sprachreise #dayinmylife"
+   }
+  }
+ ]
+}

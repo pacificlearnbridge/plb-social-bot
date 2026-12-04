@@ -2,51 +2,24 @@
   "datum": "2026-12-04",
   "slot": "12:00",
   "format": "reel",
-  "zielgruppe": "Schüler/Gap Year (16 bis 20 Jahre)",
-  "thema": "Gap Year nach der Matura jetzt im Winter planen",
-  "caption": "Draußen grau und kalt, und du träumst schon vom Sommer nach der Matura? ☀️\n\nGenau jetzt ist die perfekte Zeit, dein Gap Year zu planen. Die Weihnachtsferien sind ideal, um mit deiner Familie in Ruhe darüber zu reden.\n\nStell dir vor: Englisch lernen auf den Philippinen, wo Englisch neben Filipino Amtssprache ist. In Cebu oder auf Boracay, im Einzelunterricht (1:1) oder in Kleingruppen. 🌴\n\nDu wohnst direkt am Campus, bekommst 3 Mahlzeiten am Tag als Buffet und kannst Pool, Gym und Freizeitraum kostenlos nutzen. Studienerlaubnis und Visumverlängerung werden für dich erledigt.\n\nAm Wochenende: Ausflüge, Strände, tropische Natur und Freundschaften mit Leuten aus der ganzen Welt. 🌍\n\nDu kannst das ganze Jahr starten, ab 4 Wochen. Bahar und das Team beraten dich persönlich, kostenlos und auf Deutsch.\n\n👉 Kommentiere GAPYEAR für Infos oder schau über den Link in Bio vorbei. Markiere deine Gap-Year-Begleitung! 👇\n\n#GapYear #Matura2027 #Sprachreise #EnglischLernen #Philippinen #Cebu #Boracay #Auslandsaufenthalt #NachDerMatura",
+  "zielgruppe": "Gap Year nach der Matura (18 bis 21 Jahre)",
+  "thema": "Gap Year auf den Philippinen in 15 Sekunden",
+  "caption": "Stell dir vor, dein nächster Montag fängt so an. 🌊\n\nKein Hörsaal, kein grauer Himmel. Stattdessen Boot, Meer und eine Insel, deren Namen du gestern noch nicht aussprechen konntest.\n\nVormittags lernst du Englisch mit Leuten aus Korea, Brasilien und Japan. Nachmittags springst du in eine Bucht, die auf keiner Postkarte zu sehen ist. Und irgendwann merkst du: Du denkst plötzlich auf Englisch.\n\nDas ist kein Urlaub. Das ist dein Gap Year. 🌴\n\n🔖 Speichern für deine Gap-Year-Liste\n📤 Schick das der Person, mit der du losziehen würdest\n\nMehr über Cebu und Boracay: Link in Bio\n\n#GapYear #Auslandsjahr #Fernweh #Backpacking #EnglischLernen #Philippinen #Cebu #Boracay #NachDerMatura",
   "medien": {
     "typ": "reel",
     "video": "queue/2026-12-04/1200.mp4",
-    "cover": "queue/2026-12-04/1200-cover.jpg"
+    "cover": "queue/2026-12-04/1200-cover.jpg",
+    "musik": "assets/musik/sonnig.m4a"
   },
   "fotos": [
     "boracay-luftbild",
+    "cebu-felsbucht",
     "cebu-cg-banilad-gruppe2",
-    "cebu-cg-sparta-pool",
+    "cebu-wasserfall",
+    "cebu-walhaie",
     "cebu-cg-sparta-selfie",
-    "cebu-cg-sparta-schild"
+    "boracay-bucht"
   ],
   "status": "geplant",
-  "erstellt": "2026-12-03T07:02:28.190Z",
-  "tokens": {
-    "input_tokens": 7134,
-    "cache_creation_input_tokens": 0,
-    "cache_read_input_tokens": 0,
-    "cache_creation": {
-      "ephemeral_5m_input_tokens": 0,
-      "ephemeral_1h_input_tokens": 0
-    },
-    "iterations": [
-      {
-        "input_tokens": 7134,
-        "output_tokens": 1527,
-        "cache_read_input_tokens": 0,
-        "cache_creation_input_tokens": 0,
-        "cache_creation": {
-          "ephemeral_5m_input_tokens": 0,
-          "ephemeral_1h_input_tokens": 0
-        },
-        "type": "message",
-        "model": null
-      }
-    ],
-    "output_tokens": 1527,
-    "output_tokens_details": {
-      "thinking_tokens": 630
-    },
-    "service_tier": "standard",
-    "inference_geo": "global",
-    "speed": "standard"
-  }
+  "erstellt": "2026-12-03T07:02:28.190Z"
 }

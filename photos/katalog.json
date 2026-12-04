@@ -6,7 +6,10 @@
   "kategorie": "insel",
   "beschreibung": "Luftaufnahme: türkises Meer, weiße Sandbank, grüne Insel, Boote",
   "groesse": "1600x1066",
-  "hd": true
+  "hd": true,
+  "personen": false,
+  "quelle": "Website pacificlearnbridge.com (Fotograf/Lizenz unbekannt, zu klären)",
+  "ort_bestaetigt": false
  },
  {
   "id": "boracay-strand-segelboot",
@@ -15,7 +18,10 @@
   "kategorie": "insel",
   "beschreibung": "Weißer Sandstrand mit Palmen und Segelboot, blauer Himmel",
   "groesse": "465x700",
-  "hd": false
+  "hd": false,
+  "personen": false,
+  "quelle": "Website pacificlearnbridge.com (Fotograf/Lizenz unbekannt, zu klären)",
+  "ort_bestaetigt": false
  },
  {
   "id": "boracay-kueste",
@@ -24,7 +30,10 @@
   "kategorie": "insel",
   "beschreibung": "Luftbild Küste mit Sandstrand und klarem Wasser",
   "groesse": "467x700",
-  "hd": false
+  "hd": false,
+  "personen": false,
+  "quelle": "Website pacificlearnbridge.com (Fotograf/Lizenz unbekannt, zu klären)",
+  "ort_bestaetigt": false
  },
  {
   "id": "boracay-i-love",
@@ -33,7 +42,10 @@
   "kategorie": "insel",
   "beschreibung": "Palme am Strand, Surfbrett mit 'I love Boracay'",
   "groesse": "525x700",
-  "hd": false
+  "hd": false,
+  "personen": false,
+  "quelle": "Website pacificlearnbridge.com (Fotograf/Lizenz unbekannt, zu klären)",
+  "ort_bestaetigt": false
  },
  {
   "id": "boracay-bucht",
@@ -42,7 +54,10 @@
   "kategorie": "insel",
   "beschreibung": "Bucht mit Sandstrand, Felsen und Sonnenuntergang",
   "groesse": "467x700",
-  "hd": false
+  "hd": false,
+  "personen": false,
+  "quelle": "Website pacificlearnbridge.com (Fotograf/Lizenz unbekannt, zu klären)",
+  "ort_bestaetigt": false
  },
  {
   "id": "boracay-sonnenuntergang",
@@ -51,7 +66,10 @@
   "kategorie": "insel",
   "beschreibung": "Sonnenuntergang mit Palmen und Segelbooten, Menschen am Strand",
   "groesse": "560x700",
-  "hd": false
+  "hd": false,
+  "personen": false,
+  "quelle": "Website pacificlearnbridge.com (Fotograf/Lizenz unbekannt, zu klären)",
+  "ort_bestaetigt": false
  },
  {
   "id": "boracay-abend",
@@ -60,7 +78,10 @@
   "kategorie": "insel",
   "beschreibung": "Strand am Abend mit Lichtern und leuchtendem Wasser",
   "groesse": "394x700",
-  "hd": false
+  "hd": false,
+  "personen": false,
+  "quelle": "Website pacificlearnbridge.com (Fotograf/Lizenz unbekannt, zu klären)",
+  "ort_bestaetigt": false
  },
  {
   "id": "cebu-walhaie",
@@ -69,7 +90,10 @@
   "kategorie": "natur",
   "beschreibung": "Walhaie von oben mit Schnorchlern und Auslegerboot (Oslob)",
   "groesse": "721x900",
-  "hd": false
+  "hd": false,
+  "personen": false,
+  "quelle": "Website pacificlearnbridge.com (Fotograf/Lizenz unbekannt, zu klären)",
+  "ort_bestaetigt": false
  },
  {
   "id": "cebu-strand",
@@ -78,7 +102,10 @@
   "kategorie": "insel",
   "beschreibung": "Klares flaches Wasser, Palmen, Strand",
   "groesse": "675x900",
-  "hd": false
+  "hd": false,
+  "personen": false,
+  "quelle": "Website pacificlearnbridge.com (Fotograf/Lizenz unbekannt, zu klären)",
+  "ort_bestaetigt": false
  },
  {
   "id": "cebu-lagune",
@@ -87,7 +114,10 @@
   "kategorie": "natur",
   "beschreibung": "Lagune mit Dschungel und Felsen",
   "groesse": "600x900",
-  "hd": false
+  "hd": false,
+  "personen": false,
+  "quelle": "Website pacificlearnbridge.com (Fotograf/Lizenz unbekannt, zu klären)",
+  "ort_bestaetigt": false
  },
  {
   "id": "cebu-felsbucht",
@@ -96,7 +126,10 @@
   "kategorie": "natur",
   "beschreibung": "Felsbucht mit türkisem Wasser und Boot",
   "groesse": "630x900",
-  "hd": false
+  "hd": false,
+  "personen": false,
+  "quelle": "Website pacificlearnbridge.com (Fotograf/Lizenz unbekannt, zu klären)",
+  "ort_bestaetigt": false
  },
  {
   "id": "cebu-koboldmaki",
@@ -105,7 +138,10 @@
   "kategorie": "natur",
   "beschreibung": "Koboldmaki (Tarsier) auf Ast, Nahaufnahme",
   "groesse": "720x900",
-  "hd": false
+  "hd": false,
+  "personen": false,
+  "quelle": "Website pacificlearnbridge.com (Fotograf/Lizenz unbekannt, zu klären)",
+  "ort_bestaetigt": false
  },
  {
   "id": "cebu-wasserfall",
@@ -114,7 +150,10 @@
   "kategorie": "natur",
   "beschreibung": "Wasserfall in Schlucht mit türkisem Becken",
   "groesse": "600x900",
-  "hd": false
+  "hd": false,
+  "personen": false,
+  "quelle": "Website pacificlearnbridge.com (Fotograf/Lizenz unbekannt, zu klären)",
+  "ort_bestaetigt": false
  },
  {
   "id": "cebu-cia-campus",
@@ -123,7 +162,10 @@
   "kategorie": "campus",
   "beschreibung": "Campus mit großem Pool und Hochhaus, Palmen",
   "groesse": "1600x1200",
-  "hd": true
+  "hd": true,
+  "personen": false,
+  "quelle": "Foto: Partnerschule CIA (Cebu International Academy)",
+  "ort_bestaetigt": true
  },
  {
   "id": "cebu-cia-pool",
@@ -132,7 +174,10 @@
   "kategorie": "campus",
   "beschreibung": "Pool am Campus mit Gebäude und Palmen",
   "groesse": "1024x768",
-  "hd": true
+  "hd": true,
+  "personen": false,
+  "quelle": "Foto: Partnerschule CIA (Cebu International Academy)",
+  "ort_bestaetigt": true
  },
  {
   "id": "cebu-cia-pool-oben",
@@ -141,7 +186,10 @@
   "kategorie": "campus",
   "beschreibung": "Pool von oben, Liegen, Garten",
   "groesse": "1024x768",
-  "hd": true
+  "hd": true,
+  "personen": false,
+  "quelle": "Foto: Partnerschule CIA (Cebu International Academy)",
+  "ort_bestaetigt": true
  },
  {
   "id": "cebu-cia-gym",
@@ -150,7 +198,10 @@
   "kategorie": "campus",
   "beschreibung": "Fitnessraum mit Laufbändern und Fensterfront",
   "groesse": "1024x768",
-  "hd": true
+  "hd": true,
+  "personen": false,
+  "quelle": "Foto: Partnerschule CIA (Cebu International Academy)",
+  "ort_bestaetigt": true
  },
  {
   "id": "cebu-cia-gym2",
@@ -159,7 +210,10 @@
   "kategorie": "campus",
   "beschreibung": "Großer Fitnessraum mit Geräten",
   "groesse": "1024x768",
-  "hd": true
+  "hd": true,
+  "personen": false,
+  "quelle": "Foto: Partnerschule CIA (Cebu International Academy)",
+  "ort_bestaetigt": true
  },
  {
   "id": "cebu-cia-mensa",
@@ -168,7 +222,10 @@
   "kategorie": "essen",
   "beschreibung": "Moderne Mensa mit Holztischen",
   "groesse": "1024x768",
-  "hd": true
+  "hd": true,
+  "personen": false,
+  "quelle": "Foto: Partnerschule CIA (Cebu International Academy)",
+  "ort_bestaetigt": true
  },
  {
   "id": "cebu-cia-mensa2",
@@ -177,7 +234,10 @@
   "kategorie": "essen",
   "beschreibung": "Mensa mit Buffet-Theke und Licht",
   "groesse": "1024x768",
-  "hd": true
+  "hd": true,
+  "personen": false,
+  "quelle": "Foto: Partnerschule CIA (Cebu International Academy)",
+  "ort_bestaetigt": true
  },
  {
   "id": "cebu-cia-essen",
@@ -186,7 +246,10 @@
   "kategorie": "essen",
   "beschreibung": "Teller mit Mittagessen: Reis, Gemüse, Fleisch, Suppe, Obst",
   "groesse": "1024x682",
-  "hd": false
+  "hd": false,
+  "personen": false,
+  "quelle": "Foto: Partnerschule CIA (Cebu International Academy)",
+  "ort_bestaetigt": true
  },
  {
   "id": "cebu-cia-lounge",
@@ -195,7 +258,10 @@
   "kategorie": "campus",
   "beschreibung": "Lounge mit Fernseher und Sitzsäcken",
   "groesse": "1024x682",
-  "hd": false
+  "hd": false,
+  "personen": false,
+  "quelle": "Foto: Partnerschule CIA (Cebu International Academy)",
+  "ort_bestaetigt": true
  },
  {
   "id": "cebu-cia-tischtennis",
@@ -204,7 +270,10 @@
   "kategorie": "campus",
   "beschreibung": "Freizeitraum mit Tischtennis und Billard",
   "groesse": "1024x682",
-  "hd": false
+  "hd": false,
+  "personen": false,
+  "quelle": "Foto: Partnerschule CIA (Cebu International Academy)",
+  "ort_bestaetigt": true
  },
  {
   "id": "cebu-cia-lernsaal",
@@ -213,7 +282,10 @@
   "kategorie": "unterricht",
   "beschreibung": "Lernsaal mit langen Holztischen",
   "groesse": "1024x768",
-  "hd": true
+  "hd": true,
+  "personen": false,
+  "quelle": "Foto: Partnerschule CIA (Cebu International Academy)",
+  "ort_bestaetigt": true
  },
  {
   "id": "cebu-cg-banilad-einzel",
@@ -222,7 +294,11 @@
   "kategorie": "unterricht",
   "beschreibung": "Einzelunterricht: Schülerin und Lehrerin am Tisch, gelbe Wand",
   "groesse": "642x482",
-  "hd": false
+  "hd": false,
+  "personen": true,
+  "quelle": "Foto: Partnerschule CG Banilad",
+  "ort_bestaetigt": true,
+  "einverstaendnis": "Bahar am 03.12.2026: Nutzung erlaubt, Einwilligungen liegen vor"
  },
  {
   "id": "cebu-cg-banilad-tafel",
@@ -231,7 +307,11 @@
   "kategorie": "unterricht",
   "beschreibung": "Lehrerin und Schülerin an der Tafel, lachend",
   "groesse": "1368x912",
-  "hd": true
+  "hd": true,
+  "personen": true,
+  "quelle": "Foto: Partnerschule CG Banilad",
+  "ort_bestaetigt": true,
+  "einverstaendnis": "Bahar am 03.12.2026: Nutzung erlaubt, Einwilligungen liegen vor"
  },
  {
   "id": "cebu-cg-banilad-gruppe",
@@ -240,7 +320,11 @@
   "kategorie": "unterricht",
   "beschreibung": "Kleingruppe am Tisch mit Lehrerin",
   "groesse": "1368x864",
-  "hd": true
+  "hd": true,
+  "personen": true,
+  "quelle": "Foto: Partnerschule CG Banilad",
+  "ort_bestaetigt": true,
+  "einverstaendnis": "Bahar am 03.12.2026: Nutzung erlaubt, Einwilligungen liegen vor"
  },
  {
   "id": "cebu-cg-banilad-gruppe2",
@@ -249,7 +333,11 @@
   "kategorie": "unterricht",
   "beschreibung": "Kleingruppe diskutiert am Tisch, junge Männer und Frauen",
   "groesse": "1368x912",
-  "hd": true
+  "hd": true,
+  "personen": true,
+  "quelle": "Foto: Partnerschule CG Banilad",
+  "ort_bestaetigt": true,
+  "einverstaendnis": "Bahar am 03.12.2026: Nutzung erlaubt, Einwilligungen liegen vor"
  },
  {
   "id": "cebu-cg-banilad-pool",
@@ -258,7 +346,10 @@
   "kategorie": "campus",
   "beschreibung": "Pool mit CG-Logo, lila Gebäude",
   "groesse": "1156x867",
-  "hd": true
+  "hd": true,
+  "personen": false,
+  "quelle": "Foto: Partnerschule CG Banilad",
+  "ort_bestaetigt": true
  },
  {
   "id": "cebu-cg-banilad-pool2",
@@ -267,7 +358,10 @@
   "kategorie": "campus",
   "beschreibung": "Pool und CG-Buchstaben im Garten",
   "groesse": "1092x728",
-  "hd": false
+  "hd": false,
+  "personen": false,
+  "quelle": "Foto: Partnerschule CG Banilad",
+  "ort_bestaetigt": true
  },
  {
   "id": "cebu-cg-banilad-gebaeude",
@@ -276,7 +370,10 @@
   "kategorie": "campus",
   "beschreibung": "Schulgebäude lila, blauer Himmel",
   "groesse": "1008x756",
-  "hd": true
+  "hd": true,
+  "personen": false,
+  "quelle": "Foto: Partnerschule CG Banilad",
+  "ort_bestaetigt": true
  },
  {
   "id": "cebu-cg-banilad-gym",
@@ -285,7 +382,10 @@
   "kategorie": "campus",
   "beschreibung": "Fitnessraum",
   "groesse": "1008x756",
-  "hd": true
+  "hd": true,
+  "personen": false,
+  "quelle": "Foto: Partnerschule CG Banilad",
+  "ort_bestaetigt": true
  },
  {
   "id": "cebu-cg-banilad-zimmer",
@@ -294,7 +394,10 @@
   "kategorie": "zimmer",
   "beschreibung": "Mehrbettzimmer, hell",
   "groesse": "1368x912",
-  "hd": true
+  "hd": true,
+  "personen": false,
+  "quelle": "Foto: Partnerschule CG Banilad",
+  "ort_bestaetigt": true
  },
  {
   "id": "cebu-cg-banilad-cafe",
@@ -303,7 +406,10 @@
   "kategorie": "essen",
   "beschreibung": "Café/Aufenthaltsraum mit Holztischen",
   "groesse": "1008x756",
-  "hd": true
+  "hd": true,
+  "personen": false,
+  "quelle": "Foto: Partnerschule CG Banilad",
+  "ort_bestaetigt": true
  },
  {
   "id": "cebu-cg-sparta-schild",
@@ -312,7 +418,11 @@
   "kategorie": "menschen",
   "beschreibung": "Studierende vor großen CG-Buchstaben und lila Häusern",
   "groesse": "1420x844",
-  "hd": true
+  "hd": true,
+  "personen": true,
+  "quelle": "Foto: Partnerschule CG Sparta",
+  "ort_bestaetigt": true,
+  "einverstaendnis": "Bahar am 03.12.2026: Nutzung erlaubt, Einwilligungen liegen vor"
  },
  {
   "id": "cebu-cg-sparta-daumen",
@@ -321,7 +431,11 @@
   "kategorie": "menschen",
   "beschreibung": "Gruppe junger Leute mit Daumen hoch vor Palmen",
   "groesse": "1325x606",
-  "hd": false
+  "hd": false,
+  "personen": true,
+  "quelle": "Foto: Partnerschule CG Sparta",
+  "ort_bestaetigt": true,
+  "einverstaendnis": "Bahar am 03.12.2026: Nutzung erlaubt, Einwilligungen liegen vor"
  },
  {
   "id": "cebu-cg-sparta-selfie",
@@ -330,7 +444,11 @@
   "kategorie": "menschen",
   "beschreibung": "Fröhliches Gruppenfoto internationaler Studierender",
   "groesse": "1500x844",
-  "hd": true
+  "hd": true,
+  "personen": true,
+  "quelle": "Foto: Partnerschule CG Sparta",
+  "ort_bestaetigt": true,
+  "einverstaendnis": "Bahar am 03.12.2026: Nutzung erlaubt, Einwilligungen liegen vor"
  },
  {
   "id": "cebu-cg-sparta-pool-gruppe",
@@ -339,7 +457,11 @@
   "kategorie": "menschen",
   "beschreibung": "Studierende und Lehrer am Pool, lachend",
   "groesse": "1368x912",
-  "hd": true
+  "hd": true,
+  "personen": true,
+  "quelle": "Foto: Partnerschule CG Sparta",
+  "ort_bestaetigt": true,
+  "einverstaendnis": "Bahar am 03.12.2026: Nutzung erlaubt, Einwilligungen liegen vor"
  },
  {
   "id": "cebu-cg-sparta-klasse",
@@ -348,7 +470,11 @@
   "kategorie": "unterricht",
   "beschreibung": "Kleingruppe mit Lehrerin, bunte Wand",
   "groesse": "1156x867",
-  "hd": true
+  "hd": true,
+  "personen": true,
+  "quelle": "Foto: Partnerschule CG Sparta",
+  "ort_bestaetigt": true,
+  "einverstaendnis": "Bahar am 03.12.2026: Nutzung erlaubt, Einwilligungen liegen vor"
  },
  {
   "id": "cebu-cg-sparta-einzel",
@@ -357,7 +483,11 @@
   "kategorie": "unterricht",
   "beschreibung": "Einzelunterricht an der Tafel",
   "groesse": "1008x756",
-  "hd": true
+  "hd": true,
+  "personen": true,
+  "quelle": "Foto: Partnerschule CG Sparta",
+  "ort_bestaetigt": true,
+  "einverstaendnis": "Bahar am 03.12.2026: Nutzung erlaubt, Einwilligungen liegen vor"
  },
  {
   "id": "cebu-cg-sparta-haeuser",
@@ -366,7 +496,10 @@
   "kategorie": "campus",
   "beschreibung": "Lila Wohnhäuser und Weg mit Palmen",
   "groesse": "1020x765",
-  "hd": true
+  "hd": true,
+  "personen": false,
+  "quelle": "Foto: Partnerschule CG Sparta",
+  "ort_bestaetigt": true
  },
  {
   "id": "cebu-cg-sparta-pool",
@@ -375,7 +508,10 @@
   "kategorie": "campus",
   "beschreibung": "Pool vor lila Häusern",
   "groesse": "1020x765",
-  "hd": true
+  "hd": true,
+  "personen": false,
+  "quelle": "Foto: Partnerschule CG Sparta",
+  "ort_bestaetigt": true
  },
  {
   "id": "cebu-cg-sparta-liegen",
@@ -384,7 +520,10 @@
   "kategorie": "campus",
   "beschreibung": "Sonnenliegen und Tische unter Dach",
   "groesse": "1020x765",
-  "hd": true
+  "hd": true,
+  "personen": false,
+  "quelle": "Foto: Partnerschule CG Sparta",
+  "ort_bestaetigt": true
  },
  {
   "id": "cebu-cg-sparta-zimmer",
@@ -393,7 +532,10 @@
   "kategorie": "zimmer",
   "beschreibung": "Einzelzimmer mit Doppelbett, warmes Licht",
   "groesse": "1000x750",
-  "hd": true
+  "hd": true,
+  "personen": false,
+  "quelle": "Foto: Partnerschule CG Sparta",
+  "ort_bestaetigt": true
  },
  {
   "id": "boracay-coco-gebaeude",
@@ -402,7 +544,10 @@
   "kategorie": "campus",
   "beschreibung": "Weißes Schulgebäude mit Pool und Rutsche",
   "groesse": "800x533",
-  "hd": false
+  "hd": false,
+  "personen": false,
+  "quelle": "Foto: Partnerschule Boracay Coco",
+  "ort_bestaetigt": true
  },
  {
   "id": "boracay-coco-pool",
@@ -411,7 +556,10 @@
   "kategorie": "campus",
   "beschreibung": "Pool vor weißem Gebäude, blauer Himmel",
   "groesse": "900x600",
-  "hd": false
+  "hd": false,
+  "personen": false,
+  "quelle": "Foto: Partnerschule Boracay Coco",
+  "ort_bestaetigt": true
  },
  {
   "id": "boracay-coco-garten",
@@ -420,7 +568,10 @@
   "kategorie": "campus",
   "beschreibung": "Garten mit Palmen und Gartenmöbeln",
   "groesse": "900x675",
-  "hd": false
+  "hd": false,
+  "personen": false,
+  "quelle": "Foto: Partnerschule Boracay Coco",
+  "ort_bestaetigt": true
  },
  {
   "id": "boracay-coco-yoga",
@@ -429,7 +580,11 @@
   "kategorie": "menschen",
   "beschreibung": "Yoga auf der Wiese am Campus, Palmen",
   "groesse": "900x675",
-  "hd": false
+  "hd": false,
+  "personen": true,
+  "quelle": "Foto: Partnerschule Boracay Coco",
+  "ort_bestaetigt": true,
+  "einverstaendnis": "Bahar am 03.12.2026: Nutzung erlaubt, Einwilligungen liegen vor"
  },
  {
   "id": "boracay-coco-abschluss",
@@ -438,7 +593,11 @@
   "kategorie": "menschen",
   "beschreibung": "Zwei Absolventinnen mit Hut und Zertifikat, lachend (Hochformat)",
   "groesse": "900x1350",
-  "hd": true
+  "hd": true,
+  "personen": true,
+  "quelle": "Foto: Partnerschule Boracay Coco",
+  "ort_bestaetigt": true,
+  "einverstaendnis": "Bahar am 03.12.2026: Nutzung erlaubt, Einwilligungen liegen vor"
  },
  {
   "id": "boracay-coco-abschluss2",
@@ -447,7 +606,11 @@
   "kategorie": "menschen",
   "beschreibung": "Absolventin mit Zertifikat",
   "groesse": "900x600",
-  "hd": false
+  "hd": false,
+  "personen": true,
+  "quelle": "Foto: Partnerschule Boracay Coco",
+  "ort_bestaetigt": true,
+  "einverstaendnis": "Bahar am 03.12.2026: Nutzung erlaubt, Einwilligungen liegen vor"
  },
  {
   "id": "boracay-coco-empfang",
@@ -456,7 +619,11 @@
   "kategorie": "campus",
   "beschreibung": "Empfang mit zwei Mitarbeiterinnen",
   "groesse": "900x600",
-  "hd": false
+  "hd": false,
+  "personen": true,
+  "quelle": "Foto: Partnerschule Boracay Coco",
+  "ort_bestaetigt": true,
+  "einverstaendnis": "Bahar am 03.12.2026: Nutzung erlaubt, Einwilligungen liegen vor"
  },
  {
   "id": "boracay-coco-zimmer",
@@ -465,7 +632,10 @@
   "kategorie": "zimmer",
   "beschreibung": "Zimmer mit Meerblick-Fenster und Schreibtisch",
   "groesse": "900x675",
-  "hd": false
+  "hd": false,
+  "personen": false,
+  "quelle": "Foto: Partnerschule Boracay Coco",
+  "ort_bestaetigt": true
  },
  {
   "id": "boracay-coco-zimmer2",
@@ -474,7 +644,10 @@
   "kategorie": "zimmer",
   "beschreibung": "Zweibettzimmer, hell",
   "groesse": "900x600",
-  "hd": false
+  "hd": false,
+  "personen": false,
+  "quelle": "Foto: Partnerschule Boracay Coco",
+  "ort_bestaetigt": true
  },
  {
   "id": "boracay-coco-klasse",
@@ -483,6 +656,557 @@
   "kategorie": "unterricht",
   "beschreibung": "Klassenraum mit Tischen und Whiteboard",
   "groesse": "900x600",
-  "hd": false
+  "hd": false,
+  "personen": false,
+  "quelle": "Foto: Partnerschule Boracay Coco",
+  "ort_bestaetigt": true
+ },
+ {
+  "id": "cia-drone-pool-reveal",
+  "datei": "medien/schulen/clips/cia-drone-pool-reveal.mp4",
+  "typ": "video",
+  "von": 0,
+  "ort": "Cebu (CIA)",
+  "kategorie": "pool",
+  "beschreibung": "Drohne von oben über dem großen Pool mit Wellenmuster, zieht zurück und zeigt Gebäude und Palmen",
+  "groesse": "1920x1080",
+  "hd": true,
+  "personen": false,
+  "quelle": "Video: Cebu International Academy (CIA), Drive 'For Agents: Video footage'",
+  "ort_bestaetigt": true,
+  "einverstaendnis": "Bahar am 03.12.2026: Nutzung erlaubt, Einwilligungen liegen vor",
+  "echt": true
+ },
+ {
+  "id": "cia-drone-pool-topdown",
+  "datei": "medien/schulen/clips/cia-drone-pool-topdown.mp4",
+  "typ": "video",
+  "von": 0,
+  "ort": "Cebu (CIA)",
+  "kategorie": "pool",
+  "beschreibung": "Drohne senkrecht über dem Pool: türkis-blaue Wellenformen, Palmeninsel",
+  "groesse": "1920x1080",
+  "hd": true,
+  "personen": false,
+  "quelle": "Video: Cebu International Academy (CIA), Drive 'For Agents: Video footage'",
+  "ort_bestaetigt": true,
+  "einverstaendnis": "Bahar am 03.12.2026: Nutzung erlaubt, Einwilligungen liegen vor",
+  "echt": true
+ },
+ {
+  "id": "cia-drone-night",
+  "datei": "medien/schulen/clips/cia-drone-night.mp4",
+  "typ": "video",
+  "von": 0,
+  "ort": "Cebu (CIA)",
+  "kategorie": "campus",
+  "beschreibung": "Drohne bei Nacht: beleuchtetes Hotelgebäude und blau leuchtender Pool, Stadtlichter",
+  "groesse": "1920x1080",
+  "hd": true,
+  "personen": false,
+  "quelle": "Video: Cebu International Academy (CIA), Drive 'For Agents: Video footage'",
+  "ort_bestaetigt": true,
+  "einverstaendnis": "Bahar am 03.12.2026: Nutzung erlaubt, Einwilligungen liegen vor",
+  "echt": true
+ },
+ {
+  "id": "cia-pool-glide",
+  "datei": "medien/schulen/clips/cia-pool-glide.mp4",
+  "typ": "video",
+  "von": 0,
+  "ort": "Cebu (CIA)",
+  "kategorie": "pool",
+  "beschreibung": "Tiefe Gimbal-Fahrt am Pool entlang, Palmen, blauer Himmel, Gebäude",
+  "groesse": "1920x1080",
+  "hd": true,
+  "personen": false,
+  "quelle": "Video: Cebu International Academy (CIA), Drive 'For Agents: Video footage'",
+  "ort_bestaetigt": true,
+  "einverstaendnis": "Bahar am 03.12.2026: Nutzung erlaubt, Einwilligungen liegen vor",
+  "echt": true
+ },
+ {
+  "id": "cia-facade-walk",
+  "datei": "medien/schulen/clips/cia-facade-walk.mp4",
+  "typ": "video",
+  "von": 0,
+  "ort": "Cebu (CIA)",
+  "kategorie": "campus",
+  "beschreibung": "Gehende Kamera vor der weißen Campus-Fassade mit Palmen und Garten",
+  "groesse": "1920x1080",
+  "hd": true,
+  "personen": false,
+  "quelle": "Video: Cebu International Academy (CIA), Drive 'For Agents: Video footage'",
+  "ort_bestaetigt": true,
+  "einverstaendnis": "Bahar am 03.12.2026: Nutzung erlaubt, Einwilligungen liegen vor",
+  "echt": true
+ },
+ {
+  "id": "cia-buffet-food",
+  "datei": "medien/schulen/clips/cia-buffet-food.mp4",
+  "typ": "video",
+  "von": 0,
+  "ort": "Cebu (CIA)",
+  "kategorie": "essen",
+  "beschreibung": "Buffet: frittierte Bällchen und Curry, Hände des Personals mit Zange",
+  "groesse": "1920x1080",
+  "hd": true,
+  "personen": false,
+  "quelle": "Video: Cebu International Academy (CIA), Drive 'For Agents: Video footage'",
+  "ort_bestaetigt": true,
+  "einverstaendnis": "Bahar am 03.12.2026: Nutzung erlaubt, Einwilligungen liegen vor",
+  "echt": true
+ },
+ {
+  "id": "cia-dining-hall",
+  "datei": "medien/schulen/clips/cia-dining-hall.mp4",
+  "typ": "video",
+  "von": 0,
+  "ort": "Cebu (CIA)",
+  "kategorie": "essen",
+  "beschreibung": "Leerer heller Speisesaal mit Holztischen und Fensterfront",
+  "groesse": "1920x1080",
+  "hd": true,
+  "personen": false,
+  "quelle": "Video: Cebu International Academy (CIA), Drive 'For Agents: Video footage'",
+  "ort_bestaetigt": true,
+  "einverstaendnis": "Bahar am 03.12.2026: Nutzung erlaubt, Einwilligungen liegen vor",
+  "echt": true
+ },
+ {
+  "id": "cia-gym-weights",
+  "datei": "medien/schulen/clips/cia-gym-weights.mp4",
+  "typ": "video",
+  "von": 0,
+  "ort": "Cebu (CIA)",
+  "kategorie": "freizeit",
+  "beschreibung": "Fitnessraum: Hantelreihen, bunte Kettlebells, Geräte, hell",
+  "groesse": "1920x1080",
+  "hd": true,
+  "personen": false,
+  "quelle": "Video: Cebu International Academy (CIA), Drive 'For Agents: Video footage'",
+  "ort_bestaetigt": true,
+  "einverstaendnis": "Bahar am 03.12.2026: Nutzung erlaubt, Einwilligungen liegen vor",
+  "echt": true
+ },
+ {
+  "id": "cia-foosball",
+  "datei": "medien/schulen/clips/cia-foosball.mp4",
+  "typ": "video",
+  "von": 0,
+  "ort": "Cebu (CIA)",
+  "kategorie": "freizeit",
+  "beschreibung": "Kickertisch in Nahaufnahme, rote und blaue Figuren, geringe Schärfentiefe",
+  "groesse": "1920x1080",
+  "hd": true,
+  "personen": false,
+  "quelle": "Video: Cebu International Academy (CIA), Drive 'For Agents: Video footage'",
+  "ort_bestaetigt": true,
+  "einverstaendnis": "Bahar am 03.12.2026: Nutzung erlaubt, Einwilligungen liegen vor",
+  "echt": true
+ },
+ {
+  "id": "stock-36658255",
+  "datei": "medien/stock/stock-36658255.mp4",
+  "typ": "video",
+  "von": 0,
+  "dauer": 12,
+  "ort": "Boracay",
+  "ort_bestaetigt": false,
+  "kategorie": "insel",
+  "beschreibung": "Türkises Wasser am Strand von Boracay (laut Pexels-Titel)",
+  "groesse": "1920x1080",
+  "hd": true,
+  "personen": false,
+  "quelle": "Pexels (https://www.pexels.com/video/idyllic-turquoise-waters-of-boracay-beach-36658255/), Pexels-Lizenz",
+  "stock": true
+ },
+ {
+  "id": "stock-36658257",
+  "datei": "medien/stock/stock-36658257.mp4",
+  "typ": "video",
+  "von": 0,
+  "dauer": 12,
+  "ort": "Boracay",
+  "ort_bestaetigt": false,
+  "kategorie": "insel",
+  "beschreibung": "Drohne: Auslegerboote auf klarem Wasser",
+  "groesse": "1920x1080",
+  "hd": true,
+  "personen": false,
+  "quelle": "Pexels (https://www.pexels.com/video/aerial-view-of-tropical-boats-on-crystal-waters-36658257/), Pexels-Lizenz",
+  "stock": true
+ },
+ {
+  "id": "stock-28399621",
+  "datei": "medien/stock/stock-28399621.mp4",
+  "typ": "video",
+  "von": 0,
+  "dauer": 5.6,
+  "ort": "Boracay",
+  "ort_bestaetigt": false,
+  "kategorie": "insel",
+  "beschreibung": "Strand mit mehreren Segelbooten (Paraw)",
+  "groesse": "1920x1080",
+  "hd": true,
+  "personen": false,
+  "quelle": "Pexels (https://www.pexels.com/video/a-beach-with-several-sailboats-on-it-28399621/), Pexels-Lizenz",
+  "stock": true
+ },
+ {
+  "id": "stock-4096040",
+  "datei": "medien/stock/stock-4096040.mp4",
+  "typ": "video",
+  "von": 0,
+  "dauer": 12,
+  "ort": "Philippinen",
+  "ort_bestaetigt": false,
+  "kategorie": "insel",
+  "beschreibung": "Segelboot auf klarem Wasser",
+  "groesse": "1920x1080",
+  "hd": true,
+  "personen": false,
+  "quelle": "Pexels (https://www.pexels.com/video/a-sail-boat-on-a-clear-water-4096040/), Pexels-Lizenz",
+  "stock": true
+ },
+ {
+  "id": "stock-35659845",
+  "datei": "medien/stock/stock-35659845.mp4",
+  "typ": "video",
+  "von": 0,
+  "dauer": 12,
+  "ort": "Philippinen",
+  "ort_bestaetigt": false,
+  "kategorie": "ausflug",
+  "beschreibung": "Blick vom Boot auf einen tropischen Strand",
+  "groesse": "1920x1080",
+  "hd": true,
+  "personen": false,
+  "quelle": "Pexels (https://www.pexels.com/video/tropical-beachfront-resort-view-from-boat-35659845/), Pexels-Lizenz",
+  "stock": true
+ },
+ {
+  "id": "stock-28160201",
+  "datei": "medien/stock/stock-28160201.mp4",
+  "typ": "video",
+  "von": 0,
+  "dauer": 12,
+  "ort": "Philippinen",
+  "ort_bestaetigt": false,
+  "kategorie": "insel",
+  "beschreibung": "Blick vom Strand aufs Meer",
+  "groesse": "2320x1080",
+  "hd": true,
+  "personen": false,
+  "quelle": "Pexels (https://www.pexels.com/video/a-view-of-the-ocean-from-a-beach-28160201/), Pexels-Lizenz",
+  "stock": true
+ },
+ {
+  "id": "stock-38126391",
+  "datei": "medien/stock/stock-38126391.mp4",
+  "typ": "video",
+  "von": 0,
+  "dauer": 12,
+  "ort": "Cebu",
+  "ort_bestaetigt": true,
+  "kategorie": "insel",
+  "beschreibung": "Drohne: Malapascua (Insel vor Cebu)",
+  "groesse": "1920x1080",
+  "hd": true,
+  "personen": false,
+  "quelle": "Pexels (https://www.pexels.com/video/stunning-aerial-view-of-malapascua-island-38126391/), Pexels-Lizenz",
+  "stock": true
+ },
+ {
+  "id": "stock-38506234",
+  "datei": "medien/stock/stock-38506234.mp4",
+  "typ": "video",
+  "von": 0,
+  "dauer": 12,
+  "ort": "Cebu",
+  "ort_bestaetigt": true,
+  "kategorie": "insel",
+  "beschreibung": "Drohne: Küste von Moalboal (Cebu)",
+  "groesse": "1920x1080",
+  "hd": true,
+  "personen": false,
+  "quelle": "Pexels (https://www.pexels.com/video/aerial-view-of-moalboal-s-beautiful-coastline-38506234/), Pexels-Lizenz",
+  "stock": true
+ },
+ {
+  "id": "stock-19128130",
+  "datei": "medien/stock/stock-19128130.mp4",
+  "typ": "video",
+  "von": 0,
+  "dauer": 12,
+  "ort": "Cebu",
+  "ort_bestaetigt": true,
+  "kategorie": "natur",
+  "beschreibung": "Wasserfall auf Cebu",
+  "groesse": "1920x1080",
+  "hd": true,
+  "personen": false,
+  "quelle": "Pexels (https://www.pexels.com/video/waterfalls-in-cebu-19128130/), Pexels-Lizenz",
+  "stock": true
+ },
+ {
+  "id": "stock-13390651",
+  "datei": "medien/stock/stock-13390651.mp4",
+  "typ": "video",
+  "von": 0,
+  "dauer": 12,
+  "ort": "Cebu",
+  "ort_bestaetigt": true,
+  "kategorie": "sonstiges",
+  "beschreibung": "Drohne: Cebu City",
+  "groesse": "1920x1080",
+  "hd": true,
+  "personen": false,
+  "quelle": "Pexels (https://www.pexels.com/video/drone-view-of-cebu-city-in-the-republic-of-the-philippines-13390651/), Pexels-Lizenz",
+  "stock": true
+ },
+ {
+  "id": "stock-11153513",
+  "datei": "medien/stock/stock-11153513.mp4",
+  "typ": "video",
+  "von": 0,
+  "dauer": 12,
+  "ort": "Cebu",
+  "ort_bestaetigt": true,
+  "kategorie": "sonstiges",
+  "beschreibung": "Hafen von Cebu im Sonnenuntergang",
+  "groesse": "1920x1080",
+  "hd": true,
+  "personen": false,
+  "quelle": "Pexels (https://www.pexels.com/video/the-port-of-cebu-at-sunset-11153513/), Pexels-Lizenz",
+  "stock": true
+ },
+ {
+  "id": "stock-19128114",
+  "datei": "medien/stock/stock-19128114.mp4",
+  "typ": "video",
+  "von": 0,
+  "dauer": 12,
+  "ort": "Cebu",
+  "ort_bestaetigt": false,
+  "kategorie": "ausflug",
+  "beschreibung": "Fahrt im Boot, Boot hinterher",
+  "groesse": "1920x1080",
+  "hd": true,
+  "personen": false,
+  "quelle": "Pexels (https://www.pexels.com/video/boat-chasing-19128114/), Pexels-Lizenz",
+  "stock": true
+ },
+ {
+  "id": "stock-36306510",
+  "datei": "medien/stock/stock-36306510.mp4",
+  "typ": "video",
+  "von": 0,
+  "dauer": 12,
+  "ort": "Philippinen",
+  "ort_bestaetigt": false,
+  "kategorie": "sonstiges",
+  "beschreibung": "Jeepney und Straßenszene",
+  "groesse": "1920x1080",
+  "hd": true,
+  "personen": true,
+  "quelle": "Pexels (https://www.pexels.com/video/authentic-philippine-jeepney-and-street-scene-36306510/), Pexels-Lizenz",
+  "stock": true,
+  "einverstaendnis": "Stock-Model-Release laut Pexels; nie als Schüler*innen darstellen"
+ },
+ {
+  "id": "stock-36758176",
+  "datei": "medien/stock/stock-36758176.mp4",
+  "typ": "video",
+  "von": 0,
+  "dauer": 12,
+  "ort": "Philippinen",
+  "ort_bestaetigt": false,
+  "kategorie": "insel",
+  "beschreibung": "Drohne: Küste im Sonnenuntergang",
+  "groesse": "1920x1080",
+  "hd": true,
+  "personen": false,
+  "quelle": "Pexels (https://www.pexels.com/video/aerial-view-of-philippines-coastal-landscape-at-sunset-36758176/), Pexels-Lizenz",
+  "stock": true
+ },
+ {
+  "id": "stock-11306952",
+  "datei": "medien/stock/stock-11306952.mp4",
+  "typ": "video",
+  "von": 0,
+  "dauer": 12,
+  "ort": "Philippinen",
+  "ort_bestaetigt": false,
+  "kategorie": "ausflug",
+  "beschreibung": "Blick vom Segelboot auf die Küste",
+  "groesse": "1920x1080",
+  "hd": true,
+  "personen": false,
+  "quelle": "Pexels (https://www.pexels.com/video/view-from-sailboat-near-shore-11306952/), Pexels-Lizenz",
+  "stock": true
+ },
+ {
+  "id": "stock-34467289",
+  "datei": "medien/stock/stock-34467289.mp4",
+  "typ": "video",
+  "von": 0,
+  "dauer": 12,
+  "ort": "unterwegs",
+  "ort_bestaetigt": false,
+  "kategorie": "sonstiges",
+  "beschreibung": "Wolken durchs Flugzeugfenster",
+  "groesse": "1080x1920",
+  "hd": true,
+  "personen": false,
+  "quelle": "Pexels (https://www.pexels.com/video/aerial-view-of-clouds-through-airplane-window-34467289/), Pexels-Lizenz",
+  "stock": true
+ },
+ {
+  "id": "stock-3740041",
+  "datei": "medien/stock/stock-3740041.mp4",
+  "typ": "video",
+  "von": 0,
+  "dauer": 10.5,
+  "ort": "unterwegs",
+  "ort_bestaetigt": false,
+  "kategorie": "sonstiges",
+  "beschreibung": "Sonnenuntergang aus dem Flugzeug",
+  "groesse": "1920x1080",
+  "hd": true,
+  "personen": false,
+  "quelle": "Pexels (https://www.pexels.com/video/view-of-sunset-from-an-airplane-in-flight-3740041/), Pexels-Lizenz",
+  "stock": true
+ },
+ {
+  "id": "stock-35839565",
+  "datei": "medien/stock/stock-35839565.mp4",
+  "typ": "video",
+  "von": 0,
+  "dauer": 12,
+  "ort": "unterwegs",
+  "ort_bestaetigt": false,
+  "kategorie": "sonstiges",
+  "beschreibung": "Start bei Regen, Tropfen am Fenster (Abflug aus dem grauen Winter)",
+  "groesse": "1080x1920",
+  "hd": true,
+  "personen": false,
+  "quelle": "Pexels (https://www.pexels.com/video/airplane-takeoff-view-with-rain-on-window-35839565/), Pexels-Lizenz",
+  "stock": true
+ },
+ {
+  "id": "stock-13879888",
+  "datei": "medien/stock/stock-13879888.mp4",
+  "typ": "video",
+  "von": 0,
+  "dauer": 12,
+  "ort": "unterwegs",
+  "ort_bestaetigt": false,
+  "kategorie": "sonstiges",
+  "beschreibung": "Regentropfen am Flugzeugfenster",
+  "groesse": "1080x1920",
+  "hd": true,
+  "personen": false,
+  "quelle": "Pexels (https://www.pexels.com/video/raindrops-on-a-plane-window-during-a-flight-13879888/), Pexels-Lizenz",
+  "stock": true
+ },
+ {
+  "id": "coco-rundgang",
+  "datei": "medien/schulen/clips/coco-rundgang.mp4",
+  "typ": "video",
+  "von": 0,
+  "dauer": 25.5,
+  "ort": "Boracay (Coco)",
+  "kategorie": "campus",
+  "beschreibung": "Hochkant-Rundgang (Zeiten exakt): Schilder 0–1,5 s, Garten 2–3, Brunnen 4, Garten mit Pool 5–5,5, Pool und Rasen 6–7, Blick durchs Fenster 8, Unterrichtsraum mit Laptop 8,5–9, Raum mit Whiteboard 9,5–10, Flur 10,5–11, leerer Raum mit Teppich 11,5–12, Zweibettzimmer 12,5–13,5, Speisesaal 14–15, Bücherregale 15,5–16,5, Gym-Schild 17–18, Gym 18,5–19,5, Meerblick vom Dach 20–20,5 und 24–25 (21–22 blaues Dach, 22,5–23,5 Antenne)",
+  "groesse": "1080x1920",
+  "hd": true,
+  "personen": false,
+  "quelle": "Video: Boracay Coco English Academy, Drive-Ordner der Schule",
+  "ort_bestaetigt": true,
+  "echt": true
+ },
+ {
+  "id": "coco-tauchen",
+  "datei": "medien/schulen/clips/coco-tauchen.mp4",
+  "typ": "video",
+  "von": 0,
+  "dauer": 30,
+  "ort": "Boracay (Coco)",
+  "kategorie": "abenteuer",
+  "beschreibung": "Tauchgang am Wrack, Taucher von hinten (6–9 s), Wrackluke (15 s), Wrack (21–27 s); keine Gesichter",
+  "groesse": "1920x1080",
+  "hd": true,
+  "personen": false,
+  "quelle": "Video: Boracay Coco English Academy, Drive-Ordner der Schule",
+  "ort_bestaetigt": true,
+  "echt": true
+ },
+ {
+  "id": "coco-img2122",
+  "datei": "medien/schulen/clips/coco-img2122.mp4",
+  "typ": "video",
+  "von": 0,
+  "dauer": 3.2,
+  "ort": "Boracay (Coco)",
+  "kategorie": "campus",
+  "beschreibung": "Hochkant: zwei junge Erwachsene gehen durch die Glastür hinaus in den grünen Campus-Garten (Ankommen)",
+  "groesse": "1080x1920",
+  "hd": true,
+  "personen": true,
+  "quelle": "Video: Boracay Coco English Academy, Drive-Ordner der Schule",
+  "ort_bestaetigt": true,
+  "echt": true,
+  "einverstaendnis": "Bahar am 03.12.2026: Nutzung erlaubt, Einwilligungen liegen vor"
+ },
+ {
+  "id": "coco-img5464",
+  "datei": "medien/schulen/clips/coco-img5464.mp4",
+  "typ": "video",
+  "von": 0,
+  "dauer": 6.6,
+  "ort": "Boracay (Coco)",
+  "kategorie": "insel",
+  "beschreibung": "Hochkant: Spaziergang durch eine belebte Einkaufsstraße auf Boracay, Menschen von hinten",
+  "groesse": "1080x1920",
+  "hd": true,
+  "personen": true,
+  "quelle": "Video: Boracay Coco English Academy, Drive-Ordner der Schule",
+  "ort_bestaetigt": true,
+  "echt": true,
+  "einverstaendnis": "Bahar am 03.12.2026: Nutzung erlaubt, Einwilligungen liegen vor"
+ },
+ {
+  "id": "coco-img5106",
+  "datei": "medien/schulen/clips/coco-img5106.mp4",
+  "typ": "video",
+  "von": 0,
+  "dauer": 10.7,
+  "ort": "Boracay (Coco)",
+  "kategorie": "campus",
+  "beschreibung": "Hochkant: Hände halten ein weißes Kaninchen über dem Koi-Teich am Campus",
+  "groesse": "1080x1920",
+  "hd": true,
+  "personen": false,
+  "quelle": "Video: Boracay Coco English Academy, Drive-Ordner der Schule",
+  "ort_bestaetigt": true,
+  "echt": true
+ },
+ {
+  "id": "coco-img2094",
+  "datei": "medien/schulen/clips/coco-img2094.mp4",
+  "typ": "video",
+  "von": 0,
+  "dauer": 8.4,
+  "ort": "Boracay (Coco)",
+  "kategorie": "pool",
+  "beschreibung": "Hochkant: Pool mit roter Rutsche und Palmen; in den ersten 5 s Kinder am Beckenrand, ab 5 s fast leer",
+  "groesse": "1080x1920",
+  "hd": true,
+  "personen": true,
+  "quelle": "Video: Boracay Coco English Academy, Drive-Ordner der Schule",
+  "ort_bestaetigt": true,
+  "echt": true,
+  "einverstaendnis": "Bahar am 03.12.2026: Nutzung erlaubt, Einwilligungen liegen vor"
  }
 ]

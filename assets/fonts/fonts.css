@@ -1,0 +1,5 @@
+/* Marken-Schriften (Google Fonts, SIL Open Font License), lokal eingebunden für reproduzierbare Renderings */
+@font-face{font-family:'Instrument Serif';font-style:normal;font-weight:400;font-display:block;src:url('InstrumentSerif-normal-400.woff2') format('woff2')}
+@font-face{font-family:'Instrument Serif';font-style:italic;font-weight:400;font-display:block;src:url('InstrumentSerif-italic-400.woff2') format('woff2')}
+@font-face{font-family:'Inter Tight';font-style:normal;font-weight:300 800;font-display:block;src:url('InterTight-variabel.woff2') format('woff2')}
+@font-face{font-family:'Caveat';font-style:normal;font-weight:500;font-display:block;src:url('Caveat-normal-500.woff2') format('woff2')}

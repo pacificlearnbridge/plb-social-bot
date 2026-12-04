@@ -1,0 +1,207 @@
+{
+  "id": "cia-pool-hook-de",
+  "lang": "de",
+  "bpm": 120,
+  "dropFrame": 105,
+  "shots": [
+    {
+      "id": "reveal",
+      "kind": "video",
+      "src": "footage/clips/drone-pool-reveal.mp4",
+      "durationFrames": 45,
+      "trimStartSec": 0,
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "zoom": [
+        1.0,
+        1.1
+      ],
+      "enter": "cut"
+    },
+    {
+      "id": "pool-glide",
+      "kind": "video",
+      "src": "footage/clips/pool-glide.mp4",
+      "durationFrames": 30,
+      "trimStartSec": 0.5,
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "zoom": [
+        1.0,
+        1.12
+      ],
+      "enter": "punch"
+    },
+    {
+      "id": "pool-top",
+      "kind": "video",
+      "src": "footage/clips/drone-pool-topdown.mp4",
+      "durationFrames": 30,
+      "trimStartSec": 0,
+      "focus": [
+        0.55,
+        0.5
+      ],
+      "zoom": [
+        1.0,
+        1.1
+      ],
+      "enter": "whip",
+      "whipDir": 1
+    },
+    {
+      "id": "buffet",
+      "kind": "video",
+      "src": "footage/clips/buffet-food.mp4",
+      "durationFrames": 30,
+      "trimStartSec": 0.2,
+      "focus": [
+        0.4,
+        0.5
+      ],
+      "zoom": [
+        1.0,
+        1.12
+      ],
+      "enter": "whip",
+      "whipDir": -1
+    },
+    {
+      "id": "gym",
+      "kind": "video",
+      "src": "footage/clips/gym-weights.mp4",
+      "durationFrames": 30,
+      "trimStartSec": 0.3,
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "zoom": [
+        1.12,
+        1.0
+      ],
+      "enter": "punch"
+    },
+    {
+      "id": "foosball",
+      "kind": "video",
+      "src": "footage/clips/foosball.mp4",
+      "durationFrames": 30,
+      "trimStartSec": 0.5,
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "zoom": [
+        1.0,
+        1.15
+      ],
+      "enter": "punch"
+    },
+    {
+      "id": "facade",
+      "kind": "video",
+      "src": "footage/clips/facade-walk.mp4",
+      "durationFrames": 45,
+      "trimStartSec": 0,
+      "focus": [
+        0.55,
+        0.5
+      ],
+      "zoom": [
+        1.0,
+        1.1
+      ],
+      "enter": "whip",
+      "whipDir": 1
+    },
+    {
+      "id": "night",
+      "kind": "video",
+      "src": "footage/clips/drone-night.mp4",
+      "durationFrames": 90,
+      "trimStartSec": 0,
+      "focus": [
+        0.4,
+        0.5
+      ],
+      "zoom": [
+        1.0,
+        1.12
+      ],
+      "enter": "whip",
+      "whipDir": -1
+    }
+  ],
+  "texts": [
+    {
+      "text": "Dein\nKlassenzimmer\nhat einen Pool.",
+      "fromFrame": 0,
+      "durationFrames": 98,
+      "style": "hook"
+    },
+    {
+      "text": "3 Mahlzeiten\ntäglich",
+      "fromFrame": 105,
+      "durationFrames": 30,
+      "style": "chip",
+      "index": "01"
+    },
+    {
+      "text": "Gym\nam Campus",
+      "fromFrame": 135,
+      "durationFrames": 30,
+      "style": "chip",
+      "index": "02"
+    },
+    {
+      "text": "Freizeit nach\ndem Unterricht",
+      "fromFrame": 165,
+      "durationFrames": 30,
+      "style": "chip",
+      "index": "03"
+    },
+    {
+      "text": "Cebu\nInternational\nAcademy",
+      "fromFrame": 195,
+      "durationFrames": 45,
+      "style": "chip",
+      "index": "04"
+    },
+    {
+      "text": "Ganzjährige\nAbreise",
+      "fromFrame": 240,
+      "durationFrames": 85,
+      "style": "chip",
+      "index": "05"
+    }
+  ],
+  "endCard": {
+    "durationFrames": 120,
+    "headline": "Englisch lernen\nauf Cebu",
+    "sub": "Sprachreise Philippinen",
+    "cta": "Link in Bio",
+    "url": "pacificlearnbridge.com",
+    "backdrop": {
+      "id": "night-end",
+      "kind": "video",
+      "src": "footage/clips/drone-night.mp4",
+      "durationFrames": 120,
+      "trimStartSec": 3,
+      "focus": [
+        0.4,
+        0.5
+      ],
+      "zoom": [
+        1.0,
+        1.12
+      ],
+      "enter": "cut"
+    }
+  },
+  "audio": "audio/cia-pool-hook-de.wav"
+}
