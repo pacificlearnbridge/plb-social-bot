@@ -33,6 +33,7 @@
       else if (t.art === 'falsch') { d.innerHTML = `<span class="satz">${esc(t.text)}</span>`; if (t.text.length > 24) d.classList.add('lang'); }
       else if (t.art === 'notiz') d.innerHTML = `<span>${esc(t.text)}</span>`;
       else if (t.art === 'label') d.innerHTML = esc(t.text);
+      else if (t.art === 'kasten' || t.art === 'untertitel') d.innerHTML = `<span class="box">${esc(t.text)}</span>`;
       else d.innerHTML = woerter(t.text);
       el.appendChild(d); return { def: t, el: d, ws: [...d.querySelectorAll('.w')] };
     });

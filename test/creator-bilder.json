@@ -1,0 +1,20 @@
+{
+  "_hinweis": "Creator-Bildposts (04.12.2026). Bilder sind Standbilder aus den Schulvideos (Boracay Coco), Du-Perspektive.",
+  "posts": [
+    { "slot": "B1-meme", "caption": "technisch gesehen ist das auch englischunterricht 🤿\n\ninfos: link in bio\n\n#boracay #gapyear #englischlernen",
+      "folien": [{ "layout": "meme", "titel": "wenn deine freunde fragen, wie der englischkurs so läuft", "bild": "medien/schulen/frames/coco-tauchen-7.2.jpg", "fokus": "50% 50%" }] },
+    { "slot": "B2-notizen", "caption": "speichern für später 📌 welcher punkt stimmt bei dir?\n\ninfos: link in bio\n\n#sprachreise #gapyear #englischlernen",
+      "folien": [{ "layout": "notizen", "datum": "4. Dezember 2026 um 09:41", "titel": "dinge, die dir vor der sprachreise keiner sagt",
+        "punkte": ["nach zwei wochen träumst du auf englisch", "„how are you?“ ist keine echte frage", "dein lieblingswort wird „actually“", "nach dem unterricht ist die insel dein klassenzimmer", "heimweh: kurz. fernweh danach: lang."] }] },
+    { "slot": "B3-pov", "caption": "14:00, unterricht vorbei. und jetzt? 🌴\n\ninfos: link in bio\n\n#boracay #sprachreise #gapyear",
+      "folien": [{ "layout": "pov", "titel": "pov: der unterricht ist vorbei und es ist erst 14 uhr", "bild": "medien/schulen/frames/coco-rundgang-6.5.jpg", "fokus": "50% 60%" }] },
+    { "slot": "B4-dump", "caption": "eine woche sprachschule auf boracay, ungefiltert 📸\n\ninfos: link in bio\n\n#boracay #photodump #gapyear",
+      "folien": [
+        { "layout": "pov", "titel": "photo dump: eine woche sprachschule auf boracay", "bild": "medien/schulen/frames/coco-rundgang-2.4.jpg" },
+        { "layout": "pov", "bild": "medien/schulen/frames/coco-img5106-2.5.jpg" },
+        { "layout": "pov", "bild": "medien/schulen/frames/coco-rundgang-12.8.jpg" },
+        { "layout": "pov", "bild": "medien/schulen/frames/coco-img5464-2.jpg" },
+        { "layout": "pov", "bild": "medien/schulen/frames/coco-rundgang-24.4.jpg" }
+      ] }
+  ]
+}

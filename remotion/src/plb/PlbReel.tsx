@@ -87,6 +87,11 @@ const TextEl = ({t, lokal, dauer}: {t: Text; lokal: number; dauer: number}) => {
     );
   }
   if (t.art === 'notiz') return <div className={cls} data-qc="text" style={style}><span style={{clipPath: `inset(0 ${100 - easeOut(k / 0.7) * 100}% 0 0)`}}>{t.text}</span></div>;
+  // Creator-Look: Text ploppt wie in der IG/TikTok-App auf (kein Motion-Design)
+  if (t.art === 'kasten' || t.art === 'untertitel') {
+    const e = expoOut(k / 0.12);
+    return <div className={cls} data-qc="text" style={{...style, transform: `scale(${lerp(0.9, 1, e)})`, opacity: Math.min(aus, clamp(k / 0.05))}}><span className="box">{t.text}</span></div>;
+  }
   if (t.art === 'label') return <div className={cls} data-qc="text" style={{...style, opacity: Math.min(aus, clamp(k / 0.2))}}>{t.text}</div>;
   // Motion-Typo: Wörter steigen gestaffelt aus der Unschärfe auf
   return (
@@ -162,13 +167,14 @@ export const PlbReel = (p: PlbReelProps) => {
     <AbsoluteFill style={{background: '#0d1514'}}>
       <style>{css}</style>
       <div id="reel">{ebenen}</div>
+      {p.plan.look === 'creator' ? null : <>
       <div id="blitz" style={{opacity: blitz * 0.85}} />
       <div id="vignette" />
       {/* Filmkorn: pro Frame neues Rauschen (Seed = Frame) */}
       <svg style={{position: 'absolute', inset: 0, zIndex: 902, opacity: 0.07, mixBlendMode: 'overlay', pointerEvents: 'none'}} width="1080" height="1920">
         <filter id="korn"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves={2} seed={frame % 97} stitchTiles="stitch" /><feColorMatrix type="saturate" values="0" /></filter>
         <rect width="100%" height="100%" filter="url(#korn)" />
-      </svg>
+      </svg></>}
     </AbsoluteFill>
   );
 };

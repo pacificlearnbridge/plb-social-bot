@@ -3,7 +3,8 @@
 // Kamerabewegung (Push-in, Pan, Handkamera), Übergänge mit Bewegungsunschärfe und Beat-Akzente.
 const fs = require('fs'), path = require('path'), os = require('os');
 const { execFileSync } = require('child_process');
-const { REEL_CSS } = require('../design/reel-stil');
+const { REEL_CSS: BASIS_REEL_CSS, CREATOR_CSS } = require('../design/reel-stil');
+const cssFuer = plan => BASIS_REEL_CSS + (plan.look === 'creator' ? CREATOR_CSS : '');
 const { LOGO, REEL_SICHER, ROOT } = require('../design/marke');
 const { MESSEN } = require('../design/renderer');
 
@@ -16,7 +17,8 @@ function zeitachse(plan) {
   const szenen = plan.szenen.map(s => { const o = { ...s, start: +t.toFixed(3) }; t += s.dauer; return o; });
   const dauer = +t.toFixed(3);
   const beat = 60 / plan.bpm;
-  const akzente = szenen.slice(1).filter(s => (s.rein || 'schnitt') === 'schnitt').map(s => s.start);
+  const creator = plan.look === 'creator'; // roh: keine Beat-Punches, kein Impact-Sound
+  const akzente = creator ? [] : szenen.slice(1).filter(s => (s.rein || 'schnitt') === 'schnitt').map(s => s.start);
   const sfx = [];
   szenen.forEach((s, i) => {
     if (i > 0 && s.rein === 'whip') sfx.push({ art: 'whoosh', t: s.start });
@@ -27,7 +29,7 @@ function zeitachse(plan) {
     }
   });
   const drop = szenen[1] ? szenen[1].start : 0;
-  if (drop) sfx.push({ art: 'impact', t: drop });
+  if (drop && !creator) sfx.push({ art: 'impact', t: drop });
   return { szenen, dauer, beat, akzente, sfx, drop };
 }
 
@@ -80,7 +82,7 @@ function messMedien(szenen, tmp) {
   });
 }
 
-async function messen(renderer, za, tmp) {
+async function messen(renderer, za, tmp, REEL_CSS) {
   const PLAN = { szenen: messMedien(za.szenen, tmp), fps: FPS, akzente: za.akzente, sicher: REEL_SICHER, logo: LOGO };
   const html = `<style>${REEL_CSS}</style><div id="reel"></div><div id="blitz"></div><div id="vignette"></div>
     <canvas id="korn" width="360" height="640"></canvas>
@@ -106,14 +108,15 @@ async function messen(renderer, za, tmp) {
 async function rendereReel(renderer, plan, out) {
   const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'plb-reel-'));
   const za = zeitachse(plan);
-  const messungen = await messen(renderer, za, tmp);
+  const REEL_CSS = cssFuer(plan);
+  const messungen = await messen(renderer, za, tmp, REEL_CSS);
 
   // Bild: Remotion rendert die Komposition PlbReel (H.264, ohne Ton)
   const stumm = path.join(tmp, 'bild.mp4');
   const bundle = await remotionBundle();
   const job = 'job-' + path.basename(tmp);
   const inputProps = {
-    plan: { fps: FPS, dauer: za.dauer, akzente: za.akzente, szenen: medienFuerRemotion(za.szenen, bundle, job) },
+    plan: { fps: FPS, dauer: za.dauer, akzente: za.akzente, look: plan.look, szenen: medienFuerRemotion(za.szenen, bundle, job) },
     css: REEL_CSS.split('file://' + ROOT + '/').join('__STATIC__/'), logo: LOGO,
   };
   const { selectComposition, renderMedia } = rq('@remotion/renderer');

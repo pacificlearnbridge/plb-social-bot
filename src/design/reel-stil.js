@@ -57,4 +57,16 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#0d1514}
 #korn{position:absolute;inset:0;width:1080px;height:1920px;z-index:902;opacity:.06;mix-blend-mode:overlay;pointer-events:none;image-rendering:pixelated}
 `;
 
-module.exports = { REEL_CSS };
+// Creator-Look: wie ein Handy-Video aus der IG/TikTok-App. Kein Grading-Verlauf, kein Korn, keine Vignette,
+// kein Serif-Motion-Design. Text als weiße App-Kästen (kasten) oder Kontur-Untertitel (untertitel).
+const CREATOR_CSS = `
+#vignette,#blitz,#korn,.dimmer{display:none}
+.txt::before{display:none!important}
+.kasten,.untertitel{left:110px;right:170px;text-align:center;font-family:'Inter Tight',sans-serif;text-shadow:none;transform-origin:50% 50%}
+.kasten{font-weight:600;font-size:58px;line-height:1.36;letter-spacing:-.005em}
+.kasten .box{background:#fff;color:#0b0b0b;padding:4px 18px 6px;border-radius:12px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.untertitel{font-weight:800;font-size:68px;line-height:1.12;letter-spacing:-.01em;color:#fff}
+.untertitel .box{-webkit-text-stroke:11px #000;paint-order:stroke fill}
+`;
+
+module.exports = { REEL_CSS, CREATOR_CSS };

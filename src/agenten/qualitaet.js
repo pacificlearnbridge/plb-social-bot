@@ -62,7 +62,9 @@ function technisch(post, ergebnis, katalog) {
     if (daneben.length) warn(`${daneben.length} Schnitte nicht auf dem Beat`);
     // Hook ab Frame 1
     const f0 = m.frames.find(f => f.t === 0);
-    if (!f0 || !f0.texte.some(t => t.schrift >= 80)) blocker('Kein großer Hook-Text im ersten Frame');
+    // Creator-Look: App-Text ist kleiner (ab 44 px), dafür als Kasten oder Kontur gut lesbar
+    const minHook = (post.look || ergebnis.plan?.look) === 'creator' ? 44 : 80;
+    if (!f0 || !f0.texte.some(t => t.schrift >= minHook)) blocker('Kein Hook-Text im ersten Frame');
     for (const f of m.frames) {
       for (const t of f.texte) {
         if (t.y < REEL_SICHER.oben - 10 || t.y + t.h > 1920 - REEL_SICHER.unten + 10) blocker(`Text außerhalb der Safe Zone bei ${f.t}s: "${t.text.slice(0, 40)}"`);

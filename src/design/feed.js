@@ -5,13 +5,45 @@
 //   statement  – Text zuerst, ein großer Satz, kleines Foto als Stempel (Trends, Gedanken, Karussell-Titel)
 //   lektion    – Karussell-Folie für Englisch-Wissen (falsch/richtig, Erklärung)
 //   schluss    – letzte Karussell-Folie, leise und ohne Verkauf
+// Creator-Look (seit 04.12.2026, Bahar: "wirkt nach Firmenwerbung"): ohne Logo, ohne Serif, wie aus der App
+//   meme       – weißer Textbalken oben, echtes Foto darunter (Meme-/Tweet-Format)
+//   pov        – Foto randlos, weißer App-Textkasten im oberen Drittel; ohne Text = reines Foto (Photo Dump)
+//   notizen    – Liste im Look der Notizen-App
 // Jedes Textelement trägt data-qc="text", damit die Qualitätskontrolle Lage und Größe messen kann.
 const { BASIS_CSS, escHtml: esc, betont, marke } = require('./marke');
 
 const seite = (css, body) => `<style>${BASIS_CSS}html,body{width:1080px;height:1350px;overflow:hidden;position:relative}${css}</style>${body}<div class="korn"></div>`;
 const foto = (url, fokus = '50% 50%', extra = '') => `<div class="grade-wrap" ${extra}><img class="grade" src="${url}" style="width:100%;height:100%;object-fit:cover;object-position:${fokus}" data-qc="foto"></div>`;
 
+const roh = (url, fokus = '50% 50%') => `<img src="${url}" style="width:100%;height:100%;object-fit:cover;object-position:${fokus};display:block" data-qc="foto">`;
+const app = css => `<style>${BASIS_CSS}html,body{width:1080px;height:1350px;overflow:hidden;position:relative;font-family:'Inter Tight',sans-serif}${css}</style>`;
+
 const layouts = {
+  meme: (d, img) => app(`
+    body{background:#fff}
+    .kopf{position:absolute;left:0;right:0;top:0;height:${d.titel.length > 70 ? 330 : 270}px;display:flex;align-items:center;padding:0 64px}
+    .kopf p{font-size:${d.titel.length > 70 ? 50 : 56}px;line-height:1.2;font-weight:500;color:#0b0b0b;letter-spacing:-.01em}
+    .bild{position:absolute;left:0;right:0;bottom:0;top:${d.titel.length > 70 ? 330 : 270}px;overflow:hidden}`)
+    + `<div class="kopf"><p data-qc="text">${esc(d.titel)}</p></div><div class="bild">${roh(img, d.fokus)}</div>`,
+
+  pov: (d, img) => app(`
+    .bild{position:absolute;inset:0}
+    .kasten{position:absolute;left:110px;right:110px;top:${d.y || 300}px;text-align:center;font-size:52px;line-height:1.38;font-weight:600}
+    .kasten span{background:#fff;color:#0b0b0b;padding:5px 20px 7px;border-radius:13px;-webkit-box-decoration-break:clone;box-decoration-break:clone}`)
+    + `<div class="bild">${roh(img, d.fokus)}</div>${d.titel ? `<div class="kasten" data-qc="text"><span>${esc(d.titel)}</span></div>` : ''}`,
+
+  notizen: (d) => app(`
+    body{background:#fbfaf7;color:#1c1c1e}
+    .leiste{position:absolute;top:70px;left:56px;right:56px;display:flex;justify-content:space-between;color:#d9a400;font-size:38px;font-weight:500}
+    .datum{position:absolute;top:170px;left:0;right:0;text-align:center;color:#8e8e93;font-size:26px}
+    h1{position:absolute;top:240px;left:72px;right:72px;font-size:64px;line-height:1.12;font-weight:700;letter-spacing:-.015em}
+    ol{position:absolute;top:${d.titel.length > 34 ? 470 : 400}px;left:72px;right:80px;font-size:44px;line-height:1.3;padding-left:56px}
+    li{margin-bottom:30px;padding-left:8px}
+    li::marker{font-weight:600}`)
+    + `<div class="leiste"><span>‹ Notizen</span><span>Fertig</span></div><div class="datum" data-qc="text">${esc(d.datum || '')}</div>
+    <h1 data-qc="text">${esc(d.titel)}</h1><ol>${(d.punkte || []).map(x => `<li data-qc="text">${esc(x)}</li>`).join('')}</ol>`,
+
+
   titelbild: (d, img) => seite(`
     .foto{position:absolute;inset:0}
     .verlauf{position:absolute;left:0;right:0;bottom:0;height:58%;background:linear-gradient(180deg,rgba(20,32,31,0) 0%,rgba(20,32,31,.28) 38%,rgba(20,32,31,.74) 100%)}
